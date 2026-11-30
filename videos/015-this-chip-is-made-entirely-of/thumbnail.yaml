@@ -1,10 +1,10 @@
 variants:
   - template: equation
-    text: "MADE OF STRAIGHT LINES?"
+    text: "STRAIGHT LINES IN A CHIP?"
     highlight: ["STRAIGHT"]
     tex: "z = x^2 - y^2"
     note: "it's all lines!"
   - template: photo
     image: chip.jpg
-    text: "This Chip Is All Straight Lines"
+    text: "Straight Lines in a Curve?"
     highlight: ["Straight"]

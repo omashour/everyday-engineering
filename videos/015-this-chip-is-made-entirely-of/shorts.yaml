@@ -1,81 +1,84 @@
 shorts:
-  - title: "This curved chip is made of straight lines #shorts"
-    hook: "Curved chip, straight lines?!"
+  - title: "The straight lines hidden in a Pringle #shorts"
+    hook: "Straight lines in a curve?!"
     end: "Full video on the channel"
-    description: "A saddle-shaped chip curves two ways at once, yet it's made entirely of straight lines. Here's the string-art trick that shows it.\n\nFull video: [paste the main video's link]"
+    description: "A Pringle's shape is close to a mathematical saddle, and that ideal saddle is made entirely of straight lines. Here's the string-art trick that shows it.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: A1
         component: photo-overlay
         say: >-
-          This chip curves two ways at once. Yet it's made entirely of straight lines.
+          A Pringle curves two ways at once. Its shape is close to a mathematical saddle,
+          and that ideal saddle is made entirely of straight lines.
         params:
           src: chip.jpg
           credit: "Image: AI-generated"
           overlays:
             - {type: label, pos: [50, 30], text: "curved…", cue: "curves two ways"}
-            - {type: label, pos: [50, 82], text: "…straight lines?", cue: "straight lines"}
+            - {type: label, pos: [50, 82], text: "…straight lines?", cue: "entirely of straight lines"}
       - id: A2
         component: diagram
         say: >-
-          Take two straight sticks, tilted against each other. Stretch straight threads
-          between them. Together, the threads build a curved saddle. Do the same with the
-          other two sides, and a second set of straight lines appears. Through every point
-          on this shape, two straight lines cross.
+          Raise one corner of a rectangle and keep the four edges straight. Stretch threads
+          between matching points on opposite edges. Then connect the other pair of edges.
+          Both sets of threads are straight, but together they trace a saddle.
         params:
-          view: [1000, 600]
+          view: [1000, 640]
           items:
-            - {type: line, from: [500, 110], to: [800, 410], color: navy, width: 6, cue: "two straight sticks"}
-            - {type: line, from: [200, 410], to: [500, 350], color: navy, width: 6, cue: "two straight sticks"}
-            - {type: line, from: [575, 185], to: [275, 395], color: blue, width: 3, cue: "Stretch straight threads"}
-            - {type: line, from: [650, 260], to: [350, 380], color: blue, width: 3, cue: "Stretch straight threads"}
-            - {type: line, from: [725, 335], to: [425, 365], color: blue, width: 3, cue: "Stretch straight threads"}
-            - {type: line, from: [500, 110], to: [200, 410], color: navy, width: 6, cue: "other two sides"}
-            - {type: line, from: [800, 410], to: [500, 350], color: navy, width: 6, cue: "other two sides"}
-            - {type: line, from: [425, 185], to: [725, 395], color: red, width: 3, cue: "second set"}
-            - {type: line, from: [350, 260], to: [650, 380], color: red, width: 3, cue: "second set"}
-            - {type: line, from: [275, 335], to: [575, 365], color: red, width: 3, cue: "second set"}
+            - {type: line, from: [150, 480], to: [650, 480], color: navy, width: 6, cue: "Raise one corner"}
+            - {type: line, from: [150, 480], to: [350, 260], color: navy, width: 6, cue: "Raise one corner"}
+            - {type: line, from: [650, 480], to: [850, 60], color: navy, width: 6, cue: "Raise one corner"}
+            - {type: line, from: [350, 260], to: [850, 60], color: navy, width: 6, cue: "Raise one corner"}
+            - {type: line, from: [275, 480], to: [475, 210], color: blue, width: 3, cue: "Stretch threads"}
+            - {type: line, from: [400, 480], to: [600, 160], color: blue, width: 3, cue: "Stretch threads"}
+            - {type: line, from: [525, 480], to: [725, 110], color: blue, width: 3, cue: "Stretch threads"}
+            - {type: line, from: [200, 425], to: [700, 375], color: red, width: 3, cue: "other pair of edges"}
+            - {type: line, from: [250, 370], to: [750, 270], color: red, width: 3, cue: "other pair of edges"}
+            - {type: line, from: [300, 315], to: [800, 165], color: red, width: 3, cue: "other pair of edges"}
       - id: A3
         component: big-fact
         say: >-
-          Engineers use this to build curved concrete roofs from straight wooden boards.
-          The full video shows the one line of algebra behind it.
+          Engineers use those lines to build curved molds from straight wooden boards,
+          then cast thin concrete roofs on them. The full video shows the one line of
+          algebra behind it.
         params:
           value: "2"
           label: "straight lines through every point"
-          cue: "curved concrete roofs"
-  - title: "This concrete roof is only 4 cm thick #shorts"
-    hook: "A roof only 4 cm thick?"
+          cue: "curved molds"
+  - title: "This Concrete Shell Is Just 4 cm Thick #shorts"
+    hook: "A roof just 4 cm thick?"
     end: "Full video on the channel"
-    description: "Félix Candela's 1958 roof in Mexico City is a concrete shell about 4 cm thick. The saddle shape is the secret.\n\nFull video: [paste the main video's link]"
+    description: "Between its reinforced joints, Félix Candela's 1958 roof in Mexico City is a concrete shell about 4 cm thick. The saddle shape is the secret.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: B1
         component: big-fact
         say: >-
-          This concrete roof is only four centimeters thick. That's about an inch and a half.
+          This concrete roof is only about four centimeters thick. That's between its
+          reinforced joints, about an inch and a half.
         params:
           value: "4 cm"
-          label: "concrete roof shell"
+          label: "concrete shell, between joints"
           sub: "about 1.5 inches"
           cue: "four centimeters"
       - id: B2
         component: diagram
         say: >-
           The secret is a saddle shape. One direction humps up like an arch, so the load
-          squeezes it. The other direction sags like a hanging cable, so the load pulls it
-          tight. The shell carries weight through its surface and barely has to bend.
+          squeezes it. The other sags like a hanging cable, so the load pulls on it, and
+          steel bars inside carry that pull. A well-designed shell carries much of its
+          load along its surface, with little bending.
         params:
           view: [1000, 600]
           items:
             - {type: path, d: "M 80 400 Q 250 100 420 400", color: blue, width: 6, cue: "like an arch"}
             - {type: text, pos: [250, 480], text: "arch: squeezed", cue: "squeezes it"}
             - {type: path, d: "M 580 200 Q 750 500 920 200", color: red, width: 6, cue: "hanging cable"}
-            - {type: text, pos: [750, 480], text: "cable: pulled", cue: "pulls it tight"}
+            - {type: text, pos: [750, 480], text: "cable: pulled", cue: "pulls on it"}
       - id: B3
         component: big-fact
         say: >-
-          Félix Candela built it in Mexico City in nineteen fifty eight, with molds made
-          from straight wooden boards. The full video shows how a curve can be made of
-          straight lines.
+          Félix Candela completed it in Mexico City in nineteen fifty eight, on molds made
+          from straight wooden boards. The full video shows how a curve can hide straight
+          lines.
         params:
           value: "1958"
           label: "Los Manantiales, Mexico City"
