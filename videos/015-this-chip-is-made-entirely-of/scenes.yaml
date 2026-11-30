@@ -1,25 +1,272 @@
-# Narration (say) and visuals for every scene. Written by Claude, checked by `npm run validate -- 015`.
 video:
-  id: "015"
-  topic: T45
+  id: "009"
+  topic: T42
   title: "This Chip Is Made Entirely of Straight Lines"
-  style: ""            # e.g. "B hook + A body"
+  style: "B hook + A body"
   playlist: math-for-engineers
-  voice_note: ""
-  pronounce: {}
+  phase: math
+  series: null
+  voice_note: "Playful wonder in the hook and string-art reveal; calm and clear in the algebra."
+  pronounce: {paraboloid: puh-RAB-uh-loyd, hypar: HY-par, Candela: kan-DEH-lah, Manantiales: mah-nahn-tee-AH-lehs, Saddledome: SAD-ul-dohm}
 
 scenes:
   - id: S01
-    component: title-card
-    chapter: "Intro"
+    component: photo-overlay
+    chapter: "Curved, but straight?"
     say: >-
-      Replace me with the hook.
+      This chip curves up one way and down the other. Yet it's built entirely from
+      straight lines. So are some of the thinnest concrete roofs ever made. One line
+      of algebra explains how.
     params:
-      title: "This Chip Is Made Entirely of Straight Lines"
+      src: chip.jpg
+      credit: "Image: AI-generated"
+      title: "Curved… but made of straight lines?"
+      focus: [50, 58]
+      overlays:
+        - {type: callout, pos: [27, 52], text: "curves up", side: left, cue: "curves up"}
+        - {type: callout, pos: [73, 70], text: "curves down", side: right, cue: "down the other"}
+        - {type: label, pos: [50, 88], text: "only straight lines?", cue: "entirely from straight lines"}
 
-  - id: S99
-    component: end-card
+  - id: S02
+    component: title-card
+    say: Let's find the straight lines hiding inside a curve.
+    params: {kicker: "Everyday Engineering · Geometry", title: "This Chip Is Made Entirely of Straight Lines"}
+
+  - id: S03
+    component: graph
+    chapter: "A saddle shape"
     say: >-
-      See you in the next one.
+      Let's describe the shape first. Put the center of the chip at zero, and call its
+      height z. Walk from front to back through the center, and the chip curves up, like
+      a smile. That curve is z equals x squared. Now walk side to side instead. The chip
+      curves down, like a frown. That curve is z equals minus y squared. Up one way,
+      down the other. That's a saddle, like the one you sit on when you ride a horse.
     params:
-      line: ""
+      heading: "Two slices through the center"
+      x_range: [-2, 2]
+      y_range: [-4, 4]
+      x_label: "distance from center"
+      y_label: "height $z$"
+      functions:
+        - {expr: "x^2", label: "$z = x^2$", color: blue, cue: "like a smile"}
+        - {expr: "-x^2", label: "$z = -y^2$", color: red, cue: "like a frown"}
+
+  - id: S04
+    component: equation-steps
+    say: >-
+      Mathematicians glue those two slices into one equation. z equals x squared minus
+      y squared. Its name is a mouthful: a hyperbolic paraboloid. Engineers just call
+      it a hypar. Slice it front to back, and the y part is zero, so you get the smiling
+      parabola. Slice it side to side, and the x part is zero, so you get the frowning one.
+    params:
+      heading: "One equation for the saddle"
+      size: l
+      lines:
+        - {tex: "z = x^2 - y^2", mark: true, cue: "one equation"}
+        - {text: "hyperbolic paraboloid (\"hypar\")", cue: "a mouthful"}
+        - {tex: "y = 0:\\quad z = x^2", cue: "the y part"}
+        - {tex: "x = 0:\\quad z = -y^2", cue: "the x part"}
+
+  - id: S05
+    component: table
+    say: >-
+      Let's plug in a few points so it feels real. At x equals one and y equals zero,
+      z is one. The surface is above the center. At x equals zero and y equals one,
+      z is minus one. Below the center. At one and one, the two parts cancel, and z is
+      zero. And at two and one, z is four minus one, which is three.
+    params:
+      heading: "Plugging in points"
+      headers: ["$x$", "$y$", "$z = x^2 - y^2$"]
+      rows:
+        - ["1", "0", "1"]
+        - ["0", "1", "$-1$"]
+        - ["1", "1", "0"]
+        - ["2", "1", "3"]
+      row_cues: ["x equals one", "x equals zero", "one and one", "two and one"]
+      highlight: {row: 2, cue: "cancel"}
+
+  - id: S06
+    component: diagram
+    chapter: "The string-art trick"
+    say: >-
+      Now the surprise. Take two straight sticks and hold them so they're tilted against
+      each other, not parallel. Stretch straight threads from one stick to the other,
+      evenly spaced. Every thread is perfectly straight. But together, they trace out a
+      curved surface. It's this saddle. Now do the same with the other two sides. You get
+      a second set of straight threads, crossing the first. Each thread is tilted a little
+      more than its neighbor, and that steady twist is what makes the curve.
+    params:
+      heading: "Straight threads, curved surface"
+      view: [1000, 600]
+      items:
+        - {type: line, from: [500, 110], to: [800, 410], color: navy, width: 6, cue: "two straight sticks"}
+        - {type: line, from: [200, 410], to: [500, 350], color: navy, width: 6, cue: "tilted against each other"}
+        - {type: line, from: [575, 185], to: [275, 395], color: blue, width: 2, cue: "Stretch straight threads"}
+        - {type: line, from: [650, 260], to: [350, 380], color: blue, width: 2, cue: "Stretch straight threads"}
+        - {type: line, from: [725, 335], to: [425, 365], color: blue, width: 2, cue: "Stretch straight threads"}
+        - {type: text, pos: [500, 480], text: "only straight lines", hand: true, cue: "curved surface"}
+        - {type: line, from: [500, 110], to: [200, 410], color: navy, width: 6, cue: "other two sides"}
+        - {type: line, from: [800, 410], to: [500, 350], color: navy, width: 6, cue: "other two sides"}
+        - {type: line, from: [425, 185], to: [725, 395], color: red, width: 2, cue: "second set"}
+        - {type: line, from: [350, 260], to: [650, 380], color: red, width: 2, cue: "second set"}
+        - {type: line, from: [275, 335], to: [575, 365], color: red, width: 2, cue: "second set"}
+        - {type: text, pos: [500, 540], text: "each one twisted a little more", size: s, cue: "steady twist"}
+
+  - id: S07
+    component: big-fact
+    say: >-
+      Mathematicians call this a doubly ruled surface. Through every single point on it,
+      two straight lines cross, and both lie completely on the surface.
+    params:
+      value: "2"
+      label: "straight lines through every point"
+      sub: "a doubly ruled surface"
+      cue: "two straight lines"
+
+  - id: S08
+    component: equation-steps
+    chapter: "The one-line proof"
+    say: >-
+      Here's why the algebra agrees. Start with z equals x squared minus y squared.
+      That's a difference of squares, so it factors into x minus y, times x plus y.
+      Now pick one family of lines: keep x minus y fixed at some number. Call it c.
+      Then z is just c times x plus y. No squares left. The height changes at a steady
+      rate as you move along. That's a straight line.
+    params:
+      heading: "Where the straight lines come from"
+      lines:
+        - {tex: "z = x^2 - y^2", cue: "Start with"}
+        - {tex: "z = (x-y)(x+y)", cue: "difference of squares"}
+        - {tex: "x - y = c", note: "keep it fixed", cue: "Call it c"}
+        - {tex: "z = c\\,(x+y)", mark: true, box: true, note: "no squares!", cue: "No squares left"}
+
+  - id: S09
+    component: table
+    say: >-
+      Let's test it with c equal to one. Walk along the line where x minus y is one.
+      Start at one, zero. Height one. Step to two, one. Height three. Then three, two.
+      Height five. Then four, three. Height seven. Every step moves you the same distance
+      across and lifts you by exactly two. Equal steps, equal climbs. Straight. The other
+      family works the same way: keep x plus y fixed, and the height is that number times
+      x minus y.
+    params:
+      heading: "Walking along $x - y = 1$"
+      headers: ["$x$", "$y$", "$x - y$", "$z$"]
+      rows:
+        - ["1", "0", "1", "1"]
+        - ["2", "1", "1", "3"]
+        - ["3", "2", "1", "5"]
+        - ["4", "3", "1", "7"]
+      row_cues: ["one, zero", "two, one", "three, two", "four, three"]
+      highlight: {row: 3, col: 3, cue: "exactly two"}
+
+  - id: S10
+    component: bullets
+    chapter: "Why engineers love it"
+    say: >-
+      So why do engineers care? Because building curves is hard, and building with
+      straight pieces is easy. Wood comes in straight boards. Steel comes in straight
+      beams. Cables pull tight into straight lines. With a hypar, you can make a sweeping
+      curved roof out of nothing but straight parts. Line up boards along one family of
+      lines, and you have the mold for a curved concrete shell.
+    params:
+      heading: "Curves from straight parts"
+      items:
+        - {text: "Wood: straight boards", icon: ruler, cue: "Wood comes"}
+        - {text: "Steel: straight beams", icon: building-bridge, cue: "Steel comes"}
+        - {text: "Cables: pulled straight", icon: line, cue: "Cables pull"}
+        - {text: "==Curved roof, straight parts==", icon: home, cue: "sweeping curved roof"}
+
+  - id: S11
+    component: diagram
+    chapter: "Why it's so stiff"
+    say: >-
+      There's a second gift. A saddle is very stiff for its weight. Press down on the
+      shell. In the direction that humps up, it works like an arch. The load squeezes it,
+      and concrete is very strong when squeezed. In the direction that sags down, it works
+      like a hanging cable. The load pulls it tight, and thin steel bars inside the
+      concrete take that pull. Squeezed one way and pulled the other, the shell carries
+      weight through its own surface, with very little bending. That's why it can be
+      astonishingly thin.
+    params:
+      heading: "Arch one way, cable the other"
+      view: [1000, 600]
+      items:
+        - {type: path, d: "M 80 400 Q 250 100 420 400", color: blue, width: 5, cue: "works like an arch"}
+        - {type: arrow, from: [250, 120], to: [250, 235], color: red, cue: "Press down"}
+        - {type: text, pos: [250, 470], text: "up-curve acts like an arch", cue: "squeezes it"}
+        - {type: text, pos: [250, 520], text: "squeezed (compression)", size: s, cue: "squeezes it"}
+        - {type: path, d: "M 580 200 Q 750 500 920 200", color: red, width: 5, cue: "hanging cable"}
+        - {type: arrow, from: [750, 230], to: [750, 335], color: red, cue: "hanging cable"}
+        - {type: text, pos: [750, 470], text: "down-curve acts like a cable", cue: "pulls it tight"}
+        - {type: text, pos: [750, 520], text: "pulled (tension)", size: s, cue: "pulls it tight"}
+
+  - id: S12
+    component: timeline
+    chapter: "Real roofs"
+    say: >-
+      Engineers have built this for real. In nineteen fifty eight, Félix Candela built the
+      Los Manantiales restaurant in Mexico City. Its roof is made of intersecting hypar
+      shells only about four centimeters thick. That's about an inch and a half of
+      concrete. The molds were built from straight wooden boards. In nineteen eighty three,
+      Calgary opened the Saddledome, an arena whose saddle-shaped hypar roof is made of
+      precast concrete panels hung on steel cables. Five years later, it hosted hockey and
+      figure skating at the Winter Olympics.
+    params:
+      heading: "Hypar roofs in the real world"
+      events:
+        - {when: "1958", text: "Los Manantiales, Mexico City: 4 cm shell", cue: "nineteen fifty eight"}
+        - {when: "1983", text: "Saddledome opens in Calgary", cue: "nineteen eighty three"}
+        - {when: "1988", text: "Olympic hockey and figure skating", cue: "Five years later"}
+
+  - id: S13
+    component: big-fact
+    say: >-
+      Four centimeters of concrete, curving over a whole restaurant. Straight lines and a
+      saddle shape make that possible.
+    params:
+      value: "4 cm"
+      label: "Candela's shell thickness"
+      sub: "about 1.5 inches of concrete"
+      cue: "Four centimeters"
+
+  - id: S14
+    component: photo-overlay
+    chapter: "Back to the chip"
+    say: >-
+      Now look at the chip again. On a perfect saddle, a straight edge laid across at the
+      right angle touches it along its whole length. Turn it the other way, and there's a
+      second line. The chip is only close to a perfect saddle, but the idea is the same.
+      And the same two-way curve that stiffens a concrete roof helps the chip keep its
+      shape in a stack.
+    params:
+      src: chip.jpg
+      credit: "Image: AI-generated"
+      title: "Two straight lines on a curve"
+      focus: [50, 58]
+      overlays:
+        - {type: arrow, from: [25, 47], to: [75, 67], cue: "straight edge"}
+        - {type: label, pos: [22, 40], text: "line 1", cue: "whole length"}
+        - {type: arrow, from: [25, 67], to: [75, 47], cue: "Turn it"}
+        - {type: label, pos: [78, 40], text: "line 2", cue: "second line"}
+
+  - id: S15
+    component: bullets
+    chapter: "Remember this"
+    say: >-
+      Here's what to remember. A hyperbolic paraboloid curves up one way and down the
+      other. Its equation is z equals x squared minus y squared. It factors, so two
+      straight lines run through every point. That lets engineers build curved, thin,
+      stiff shells out of straight pieces.
+    params:
+      heading: "Remember this"
+      items:
+        - {text: "Up one way, down the other", icon: arrows-up-down, cue: "curves up one way"}
+        - {text: "$z = x^2 - y^2$", icon: math, cue: "Its equation"}
+        - {text: "2 straight lines through every point", icon: line, cue: "It factors"}
+        - {text: "Curved shells from straight pieces", icon: building, cue: "curved, thin, stiff"}
+
+  - id: S16
+    component: end-card
+    say: If you enjoyed this one, please give it a like and subscribe for more everyday engineering. Thanks for watching!
+    params: {line: "Thanks for watching"}
