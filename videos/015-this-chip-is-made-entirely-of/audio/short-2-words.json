@@ -1,0 +1,497 @@
+[
+  {
+    "text": "This",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "text": "concrete",
+    "start": 0.24,
+    "end": 0.72
+  },
+  {
+    "text": "roof",
+    "start": 0.72,
+    "end": 1.12
+  },
+  {
+    "text": "is",
+    "start": 1.12,
+    "end": 1.28
+  },
+  {
+    "text": "only",
+    "start": 1.28,
+    "end": 1.52
+  },
+  {
+    "text": "about",
+    "start": 1.52,
+    "end": 1.76
+  },
+  {
+    "text": "four",
+    "start": 1.76,
+    "end": 2.08
+  },
+  {
+    "text": "centimeters",
+    "start": 2.08,
+    "end": 2.8
+  },
+  {
+    "text": "thick.",
+    "start": 2.8,
+    "end": 3.44
+  },
+  {
+    "text": "That's",
+    "start": 3.44,
+    "end": 3.76
+  },
+  {
+    "text": "between",
+    "start": 3.76,
+    "end": 4.16
+  },
+  {
+    "text": "its",
+    "start": 4.16,
+    "end": 4.32
+  },
+  {
+    "text": "reinforced",
+    "start": 4.32,
+    "end": 4.96
+  },
+  {
+    "text": "joints,",
+    "start": 4.96,
+    "end": 5.36
+  },
+  {
+    "text": "about",
+    "start": 5.36,
+    "end": 5.6
+  },
+  {
+    "text": "an",
+    "start": 5.6,
+    "end": 5.68
+  },
+  {
+    "text": "inch",
+    "start": 5.68,
+    "end": 5.92
+  },
+  {
+    "text": "and",
+    "start": 5.92,
+    "end": 6.08
+  },
+  {
+    "text": "a",
+    "start": 6.08,
+    "end": 6.16
+  },
+  {
+    "text": "half.",
+    "start": 6.16,
+    "end": 6.88
+  },
+  {
+    "text": "The",
+    "start": 6.88,
+    "end": 7.12
+  },
+  {
+    "text": "secret",
+    "start": 7.12,
+    "end": 7.68
+  },
+  {
+    "text": "is",
+    "start": 7.68,
+    "end": 7.84
+  },
+  {
+    "text": "a",
+    "start": 7.84,
+    "end": 8
+  },
+  {
+    "text": "saddle",
+    "start": 8,
+    "end": 8.64
+  },
+  {
+    "text": "shape.",
+    "start": 8.64,
+    "end": 9.12
+  },
+  {
+    "text": "One",
+    "start": 9.12,
+    "end": 9.36
+  },
+  {
+    "text": "direction",
+    "start": 9.36,
+    "end": 9.76
+  },
+  {
+    "text": "humps",
+    "start": 9.76,
+    "end": 10.32
+  },
+  {
+    "text": "up",
+    "start": 10.32,
+    "end": 10.48
+  },
+  {
+    "text": "like",
+    "start": 10.48,
+    "end": 10.64
+  },
+  {
+    "text": "an",
+    "start": 10.64,
+    "end": 10.72
+  },
+  {
+    "text": "arch,",
+    "start": 10.72,
+    "end": 11.12
+  },
+  {
+    "text": "so",
+    "start": 11.12,
+    "end": 11.28
+  },
+  {
+    "text": "the",
+    "start": 11.28,
+    "end": 11.36
+  },
+  {
+    "text": "load",
+    "start": 11.36,
+    "end": 11.68
+  },
+  {
+    "text": "squeezes",
+    "start": 11.68,
+    "end": 12.32
+  },
+  {
+    "text": "it,",
+    "start": 12.32,
+    "end": 12.72
+  },
+  {
+    "text": "the",
+    "start": 12.72,
+    "end": 12.88
+  },
+  {
+    "text": "other",
+    "start": 12.88,
+    "end": 13.2
+  },
+  {
+    "text": "sags",
+    "start": 13.2,
+    "end": 13.84
+  },
+  {
+    "text": "like",
+    "start": 13.84,
+    "end": 14
+  },
+  {
+    "text": "a",
+    "start": 14,
+    "end": 14.08
+  },
+  {
+    "text": "hanging",
+    "start": 14.08,
+    "end": 14.48
+  },
+  {
+    "text": "cable,",
+    "start": 14.48,
+    "end": 14.96
+  },
+  {
+    "text": "so",
+    "start": 14.96,
+    "end": 15.12
+  },
+  {
+    "text": "the",
+    "start": 15.12,
+    "end": 15.2
+  },
+  {
+    "text": "load",
+    "start": 15.2,
+    "end": 15.6
+  },
+  {
+    "text": "pulls",
+    "start": 15.6,
+    "end": 16
+  },
+  {
+    "text": "on",
+    "start": 16,
+    "end": 16.08
+  },
+  {
+    "text": "it,",
+    "start": 16.08,
+    "end": 16.4
+  },
+  {
+    "text": "and",
+    "start": 16.4,
+    "end": 16.64
+  },
+  {
+    "text": "steel",
+    "start": 16.64,
+    "end": 16.96
+  },
+  {
+    "text": "bars",
+    "start": 16.96,
+    "end": 17.36
+  },
+  {
+    "text": "inside",
+    "start": 17.36,
+    "end": 17.84
+  },
+  {
+    "text": "carry",
+    "start": 17.84,
+    "end": 18.24
+  },
+  {
+    "text": "that",
+    "start": 18.24,
+    "end": 18.48
+  },
+  {
+    "text": "pull.",
+    "start": 18.48,
+    "end": 19.2
+  },
+  {
+    "text": "A",
+    "start": 19.2,
+    "end": 19.36
+  },
+  {
+    "text": "well-designed",
+    "start": 19.36,
+    "end": 20.16
+  },
+  {
+    "text": "shell",
+    "start": 20.16,
+    "end": 20.56
+  },
+  {
+    "text": "carries",
+    "start": 20.56,
+    "end": 20.96
+  },
+  {
+    "text": "much",
+    "start": 20.96,
+    "end": 21.12
+  },
+  {
+    "text": "of",
+    "start": 21.12,
+    "end": 21.2
+  },
+  {
+    "text": "its",
+    "start": 21.2,
+    "end": 21.36
+  },
+  {
+    "text": "load",
+    "start": 21.36,
+    "end": 21.68
+  },
+  {
+    "text": "along",
+    "start": 21.68,
+    "end": 22
+  },
+  {
+    "text": "its",
+    "start": 22,
+    "end": 22.16
+  },
+  {
+    "text": "surface",
+    "start": 22.16,
+    "end": 22.56
+  },
+  {
+    "text": "with",
+    "start": 22.64,
+    "end": 22.88
+  },
+  {
+    "text": "little",
+    "start": 22.88,
+    "end": 23.2
+  },
+  {
+    "text": "bending.",
+    "start": 23.2,
+    "end": 24
+  },
+  {
+    "text": "Felix",
+    "start": 24,
+    "end": 24.56
+  },
+  {
+    "text": "Candela",
+    "start": 24.56,
+    "end": 25.44
+  },
+  {
+    "text": "completed",
+    "start": 25.44,
+    "end": 25.76
+  },
+  {
+    "text": "it",
+    "start": 25.76,
+    "end": 25.92
+  },
+  {
+    "text": "in",
+    "start": 25.92,
+    "end": 26.08
+  },
+  {
+    "text": "Mexico",
+    "start": 26.08,
+    "end": 26.64
+  },
+  {
+    "text": "City",
+    "start": 26.64,
+    "end": 26.96
+  },
+  {
+    "text": "in",
+    "start": 26.96,
+    "end": 27.12
+  },
+  {
+    "text": "1958",
+    "start": 27.12,
+    "end": 28
+  },
+  {
+    "text": "on",
+    "start": 28.24,
+    "end": 28.48
+  },
+  {
+    "text": "molds",
+    "start": 28.48,
+    "end": 28.88
+  },
+  {
+    "text": "made",
+    "start": 29.04,
+    "end": 29.28
+  },
+  {
+    "text": "from",
+    "start": 29.28,
+    "end": 29.44
+  },
+  {
+    "text": "straight",
+    "start": 29.44,
+    "end": 29.84
+  },
+  {
+    "text": "wooden",
+    "start": 29.84,
+    "end": 30.24
+  },
+  {
+    "text": "boards.",
+    "start": 30.24,
+    "end": 30.96
+  },
+  {
+    "text": "The",
+    "start": 30.96,
+    "end": 31.12
+  },
+  {
+    "text": "full",
+    "start": 31.12,
+    "end": 31.44
+  },
+  {
+    "text": "video",
+    "start": 31.44,
+    "end": 31.68
+  },
+  {
+    "text": "shows",
+    "start": 31.68,
+    "end": 32
+  },
+  {
+    "text": "how",
+    "start": 32,
+    "end": 32.16
+  },
+  {
+    "text": "a",
+    "start": 32.16,
+    "end": 32.24
+  },
+  {
+    "text": "curve",
+    "start": 32.24,
+    "end": 32.64
+  },
+  {
+    "text": "can",
+    "start": 32.64,
+    "end": 32.8
+  },
+  {
+    "text": "hide",
+    "start": 32.8,
+    "end": 33.04
+  },
+  {
+    "text": "straight",
+    "start": 33.04,
+    "end": 33.44
+  },
+  {
+    "text": "lines.",
+    "start": 33.44,
+    "end": 33.84
+  }
+]

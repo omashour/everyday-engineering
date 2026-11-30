@@ -1,0 +1,467 @@
+[
+  {
+    "text": "A",
+    "start": 0,
+    "end": 0.16
+  },
+  {
+    "text": "Pringle",
+    "start": 0.16,
+    "end": 0.72
+  },
+  {
+    "text": "curves",
+    "start": 0.96,
+    "end": 1.44
+  },
+  {
+    "text": "two",
+    "start": 1.44,
+    "end": 1.68
+  },
+  {
+    "text": "ways",
+    "start": 1.68,
+    "end": 2
+  },
+  {
+    "text": "at",
+    "start": 2,
+    "end": 2.24
+  },
+  {
+    "text": "once.",
+    "start": 2.24,
+    "end": 2.8
+  },
+  {
+    "text": "Its",
+    "start": 2.8,
+    "end": 3.04
+  },
+  {
+    "text": "shape",
+    "start": 3.04,
+    "end": 3.44
+  },
+  {
+    "text": "is",
+    "start": 3.44,
+    "end": 3.6
+  },
+  {
+    "text": "close",
+    "start": 3.6,
+    "end": 3.92
+  },
+  {
+    "text": "to",
+    "start": 3.92,
+    "end": 4.08
+  },
+  {
+    "text": "a",
+    "start": 4.08,
+    "end": 4.16
+  },
+  {
+    "text": "mathematical",
+    "start": 4.16,
+    "end": 4.88
+  },
+  {
+    "text": "saddle,",
+    "start": 4.88,
+    "end": 5.52
+  },
+  {
+    "text": "and",
+    "start": 5.52,
+    "end": 5.76
+  },
+  {
+    "text": "that",
+    "start": 5.76,
+    "end": 5.92
+  },
+  {
+    "text": "ideal",
+    "start": 5.92,
+    "end": 6.4
+  },
+  {
+    "text": "saddle",
+    "start": 6.4,
+    "end": 6.96
+  },
+  {
+    "text": "is",
+    "start": 6.96,
+    "end": 7.12
+  },
+  {
+    "text": "made",
+    "start": 7.12,
+    "end": 7.44
+  },
+  {
+    "text": "entirely",
+    "start": 7.44,
+    "end": 7.92
+  },
+  {
+    "text": "of",
+    "start": 7.92,
+    "end": 8.08
+  },
+  {
+    "text": "straight",
+    "start": 8.08,
+    "end": 8.56
+  },
+  {
+    "text": "lines.",
+    "start": 8.56,
+    "end": 9.44
+  },
+  {
+    "text": "Raise",
+    "start": 9.44,
+    "end": 9.92
+  },
+  {
+    "text": "one",
+    "start": 9.92,
+    "end": 10.16
+  },
+  {
+    "text": "corner",
+    "start": 10.16,
+    "end": 10.48
+  },
+  {
+    "text": "of",
+    "start": 10.48,
+    "end": 10.64
+  },
+  {
+    "text": "a",
+    "start": 10.64,
+    "end": 10.72
+  },
+  {
+    "text": "rectangle",
+    "start": 10.72,
+    "end": 11.36
+  },
+  {
+    "text": "and",
+    "start": 11.44,
+    "end": 11.6
+  },
+  {
+    "text": "keep",
+    "start": 11.6,
+    "end": 11.76
+  },
+  {
+    "text": "the",
+    "start": 11.76,
+    "end": 11.92
+  },
+  {
+    "text": "four",
+    "start": 11.92,
+    "end": 12.16
+  },
+  {
+    "text": "edges",
+    "start": 12.16,
+    "end": 12.64
+  },
+  {
+    "text": "straight.",
+    "start": 12.64,
+    "end": 13.28
+  },
+  {
+    "text": "Stretch",
+    "start": 13.28,
+    "end": 13.84
+  },
+  {
+    "text": "threads",
+    "start": 13.84,
+    "end": 14.24
+  },
+  {
+    "text": "between",
+    "start": 14.24,
+    "end": 14.56
+  },
+  {
+    "text": "matching",
+    "start": 14.56,
+    "end": 14.96
+  },
+  {
+    "text": "points",
+    "start": 14.96,
+    "end": 15.28
+  },
+  {
+    "text": "on",
+    "start": 15.28,
+    "end": 15.44
+  },
+  {
+    "text": "opposite",
+    "start": 15.44,
+    "end": 15.84
+  },
+  {
+    "text": "edges,",
+    "start": 15.84,
+    "end": 16.48
+  },
+  {
+    "text": "then",
+    "start": 16.48,
+    "end": 16.56
+  },
+  {
+    "text": "connect",
+    "start": 16.72,
+    "end": 17.04
+  },
+  {
+    "text": "the",
+    "start": 17.04,
+    "end": 17.2
+  },
+  {
+    "text": "other",
+    "start": 17.2,
+    "end": 17.36
+  },
+  {
+    "text": "pair",
+    "start": 17.36,
+    "end": 17.52
+  },
+  {
+    "text": "of",
+    "start": 17.52,
+    "end": 17.68
+  },
+  {
+    "text": "edges.",
+    "start": 17.68,
+    "end": 18.32
+  },
+  {
+    "text": "Both",
+    "start": 18.32,
+    "end": 18.56
+  },
+  {
+    "text": "sets",
+    "start": 18.56,
+    "end": 18.88
+  },
+  {
+    "text": "of",
+    "start": 18.88,
+    "end": 18.96
+  },
+  {
+    "text": "threads",
+    "start": 18.96,
+    "end": 19.52
+  },
+  {
+    "text": "straight,",
+    "start": 19.52,
+    "end": 20
+  },
+  {
+    "text": "but",
+    "start": 20,
+    "end": 20.16
+  },
+  {
+    "text": "together",
+    "start": 20.16,
+    "end": 20.64
+  },
+  {
+    "text": "they",
+    "start": 20.64,
+    "end": 20.88
+  },
+  {
+    "text": "trace",
+    "start": 20.88,
+    "end": 21.28
+  },
+  {
+    "text": "a",
+    "start": 21.28,
+    "end": 21.36
+  },
+  {
+    "text": "saddle.",
+    "start": 21.36,
+    "end": 22.32
+  },
+  {
+    "text": "Engineers",
+    "start": 22.32,
+    "end": 23.04
+  },
+  {
+    "text": "use",
+    "start": 23.04,
+    "end": 23.2
+  },
+  {
+    "text": "those",
+    "start": 23.28,
+    "end": 23.44
+  },
+  {
+    "text": "lines",
+    "start": 23.44,
+    "end": 23.76
+  },
+  {
+    "text": "to",
+    "start": 23.76,
+    "end": 23.92
+  },
+  {
+    "text": "build",
+    "start": 23.92,
+    "end": 24.16
+  },
+  {
+    "text": "curved",
+    "start": 24.16,
+    "end": 24.64
+  },
+  {
+    "text": "molds",
+    "start": 24.64,
+    "end": 25.04
+  },
+  {
+    "text": "from",
+    "start": 25.2,
+    "end": 25.36
+  },
+  {
+    "text": "straight",
+    "start": 25.36,
+    "end": 25.68
+  },
+  {
+    "text": "wooden",
+    "start": 25.68,
+    "end": 26.08
+  },
+  {
+    "text": "boards,",
+    "start": 26.08,
+    "end": 26.64
+  },
+  {
+    "text": "then",
+    "start": 26.64,
+    "end": 26.88
+  },
+  {
+    "text": "cast",
+    "start": 26.88,
+    "end": 27.2
+  },
+  {
+    "text": "thin",
+    "start": 27.2,
+    "end": 27.6
+  },
+  {
+    "text": "concrete",
+    "start": 27.6,
+    "end": 28.08
+  },
+  {
+    "text": "roofs",
+    "start": 28.08,
+    "end": 28.48
+  },
+  {
+    "text": "on",
+    "start": 28.48,
+    "end": 28.64
+  },
+  {
+    "text": "them.",
+    "start": 28.64,
+    "end": 29.04
+  },
+  {
+    "text": "The",
+    "start": 29.04,
+    "end": 29.2
+  },
+  {
+    "text": "full",
+    "start": 29.2,
+    "end": 29.52
+  },
+  {
+    "text": "video",
+    "start": 29.52,
+    "end": 29.84
+  },
+  {
+    "text": "shows",
+    "start": 29.84,
+    "end": 30.16
+  },
+  {
+    "text": "the",
+    "start": 30.16,
+    "end": 30.24
+  },
+  {
+    "text": "one",
+    "start": 30.24,
+    "end": 30.48
+  },
+  {
+    "text": "line",
+    "start": 30.48,
+    "end": 30.64
+  },
+  {
+    "text": "of",
+    "start": 30.64,
+    "end": 30.8
+  },
+  {
+    "text": "algebra",
+    "start": 30.8,
+    "end": 31.28
+  },
+  {
+    "text": "behind",
+    "start": 31.28,
+    "end": 31.52
+  },
+  {
+    "text": "it.",
+    "start": 31.52,
+    "end": 31.76
+  }
+]
