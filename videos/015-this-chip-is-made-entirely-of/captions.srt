@@ -1,0 +1,619 @@
+1
+00:00:00,000 --> 00:00:02,640
+A Pringle curves up one way and down the
+
+2
+00:00:02,640 --> 00:00:04,320
+other. Its shape is close to a
+
+3
+00:00:04,320 --> 00:00:05,680
+mathematical saddle.
+
+4
+00:00:05,680 --> 00:00:08,320
+On that ideal saddle, two straight lines
+
+5
+00:00:08,320 --> 00:00:09,680
+pass through every point.
+
+6
+00:00:09,840 --> 00:00:11,680
+Engineers use them to build curved
+
+7
+00:00:11,680 --> 00:00:13,040
+concrete roofs.
+
+8
+00:00:13,040 --> 00:00:15,040
+Let's find the straight lines hiding
+
+9
+00:00:15,040 --> 00:00:16,640
+inside a curve.
+
+10
+00:00:16,640 --> 00:00:18,480
+Let's model the chip with a simple
+
+11
+00:00:18,480 --> 00:00:20,560
+equation. Put the center of the chip at
+
+12
+00:00:20,560 --> 00:00:22,720
+zero, and call its height z.
+
+13
+00:00:22,720 --> 00:00:24,880
+Let x run in the direction where the chip
+
+14
+00:00:24,880 --> 00:00:26,720
+curves up, like a smile.
+
+15
+00:00:26,720 --> 00:00:28,800
+Along that direction, the curve is z
+
+16
+00:00:28,880 --> 00:00:30,480
+equals x squared.
+
+17
+00:00:30,480 --> 00:00:32,800
+Let y run across, where the chip curves
+
+18
+00:00:32,800 --> 00:00:34,080
+down, like a frown.
+
+19
+00:00:34,080 --> 00:00:37,200
+That curve is z equals minus y squared.
+
+20
+00:00:37,200 --> 00:00:38,880
+Up one way, down the other.
+
+21
+00:00:38,880 --> 00:00:40,640
+That's a saddle, like the one you sit on
+
+22
+00:00:40,640 --> 00:00:42,080
+when you ride a horse.
+
+23
+00:00:42,080 --> 00:00:44,400
+One simple surface that gives both slices
+
+24
+00:00:44,560 --> 00:00:47,760
+is z equals x squared minus y squared.
+
+25
+00:00:47,760 --> 00:00:50,240
+Its name is a mouthful: a hyperbolic
+
+26
+00:00:50,240 --> 00:00:52,320
+paraboloid. Engineers just call it a
+
+27
+00:00:52,320 --> 00:00:54,960
+hypar. Set y to zero, and you get the
+
+28
+00:00:54,960 --> 00:00:56,320
+smiling parabola.
+
+29
+00:00:56,320 --> 00:00:58,320
+Set x to zero, and you get the frowning
+
+30
+00:00:58,320 --> 00:00:58,790
+one.
+
+31
+00:00:58,800 --> 00:01:00,720
+Let's plug in a few points so it feels
+
+32
+00:01:00,720 --> 00:01:04,190
+real. At x equals one and y equals zero, z
+
+33
+00:01:04,350 --> 00:01:06,910
+is one. The surface is above the center.
+
+34
+00:01:06,910 --> 00:01:09,870
+At x equals zero and y equals one, z is
+
+35
+00:01:09,870 --> 00:01:12,030
+minus one. Below the center.
+
+36
+00:01:12,030 --> 00:01:14,670
+At one and one, the two parts cancel, and
+
+37
+00:01:14,670 --> 00:01:17,950
+z is zero. And at two and one, z is four
+
+38
+00:01:17,950 --> 00:01:19,630
+minus one, which is three.
+
+39
+00:01:19,630 --> 00:01:21,070
+Now the surprise.
+
+40
+00:01:21,070 --> 00:01:22,430
+Start with a rectangle.
+
+41
+00:01:22,430 --> 00:01:24,990
+Raise one corner, and keep all four edges
+
+42
+00:01:24,990 --> 00:01:27,310
+straight. Mark equal steps along two
+
+43
+00:01:27,310 --> 00:01:29,390
+opposite edges, and stretch a thread
+
+44
+00:01:29,390 --> 00:01:31,150
+between each matching pair.
+
+45
+00:01:31,150 --> 00:01:33,230
+Every thread is perfectly straight.
+
+46
+00:01:33,230 --> 00:01:35,390
+But together, they trace out a curved
+
+47
+00:01:35,390 --> 00:01:37,070
+surface. It's a saddle.
+
+48
+00:01:37,070 --> 00:01:39,310
+Now do the same with the other two edges.
+
+49
+00:01:39,310 --> 00:01:41,310
+You get a second set of straight threads,
+
+50
+00:01:41,310 --> 00:01:42,510
+crossing the first.
+
+51
+00:01:42,510 --> 00:01:44,430
+Each thread is tilted a little more than
+
+52
+00:01:44,430 --> 00:01:46,830
+its neighbor, and that steady twist is
+
+53
+00:01:46,830 --> 00:01:48,190
+what makes the curve.
+
+54
+00:01:48,190 --> 00:01:50,350
+Mathematicians call the ideal shape a
+
+55
+00:01:50,350 --> 00:01:52,030
+doubly ruled surface.
+
+56
+00:01:52,030 --> 00:01:53,870
+Through every single point on it, two
+
+57
+00:01:53,870 --> 00:01:55,870
+straight lines cross, and both lie
+
+58
+00:01:55,870 --> 00:01:57,150
+completely on the surface.
+
+59
+00:01:57,440 --> 00:01:59,280
+Here's why the algebra agrees.
+
+60
+00:01:59,280 --> 00:02:01,920
+Start with z equals x squared minus y
+
+61
+00:02:02,000 --> 00:02:03,840
+squared. That's a difference of squares,
+
+62
+00:02:03,840 --> 00:02:06,640
+so it factors into x minus y, times x plus
+
+63
+00:02:06,640 --> 00:02:09,760
+y. Now pick one family of lines: keep x
+
+64
+00:02:09,920 --> 00:02:11,520
+minus y fixed at some number.
+
+65
+00:02:11,520 --> 00:02:14,880
+Call it c. Then z is just c times the sum
+
+66
+00:02:14,880 --> 00:02:17,040
+of x and y. No squares left.
+
+67
+00:02:17,200 --> 00:02:19,280
+The height changes at a steady rate as you
+
+68
+00:02:19,280 --> 00:02:20,240
+move along.
+
+69
+00:02:20,240 --> 00:02:23,040
+Let's test it with c equal to one.
+
+70
+00:02:23,040 --> 00:02:25,760
+Seen from above, the path where x minus y
+
+71
+00:02:25,840 --> 00:02:27,840
+equals one is already a straight line on
+
+72
+00:02:27,840 --> 00:02:30,400
+the floor. Start at one, zero.
+
+73
+00:02:30,400 --> 00:02:33,040
+Height one. Step to two, one.
+
+74
+00:02:33,040 --> 00:02:34,000
+Height three.
+
+75
+00:02:34,000 --> 00:02:35,680
+Then three, two.
+
+76
+00:02:35,680 --> 00:02:38,160
+Height five. Then four, three.
+
+77
+00:02:38,160 --> 00:02:39,200
+Height seven.
+
+78
+00:02:39,200 --> 00:02:41,280
+Each step moves the same distance across
+
+79
+00:02:41,280 --> 00:02:43,920
+the floor and lifts you by exactly two.
+
+80
+00:02:43,920 --> 00:02:46,240
+A straight path from above, plus equal
+
+81
+00:02:46,240 --> 00:02:48,160
+climbs, means a straight line in three
+
+82
+00:02:48,160 --> 00:02:50,400
+dimensions. The other family works the
+
+83
+00:02:50,400 --> 00:02:53,040
+same way: keep x plus y fixed, and the
+
+84
+00:02:53,040 --> 00:02:54,400
+height is that number times the
+
+85
+00:02:54,400 --> 00:02:56,240
+difference, x minus y.
+
+86
+00:02:56,730 --> 00:02:59,050
+So why do engineers care?
+
+87
+00:02:59,050 --> 00:03:01,770
+Because building curved molds is hard, and
+
+88
+00:03:01,770 --> 00:03:04,010
+building with straight pieces is easy.
+
+89
+00:03:04,010 --> 00:03:05,930
+Lumber comes in straight boards.
+
+90
+00:03:05,930 --> 00:03:07,930
+Line them up along one family of lines,
+
+91
+00:03:07,930 --> 00:03:10,170
+and together they form a curved mold.
+
+92
+00:03:10,170 --> 00:03:12,330
+Pour reinforced concrete onto it, and you
+
+93
+00:03:12,330 --> 00:03:14,810
+get a curved concrete shell cast in a mold
+
+94
+00:03:14,810 --> 00:03:16,410
+made from straight boards.
+
+95
+00:03:16,410 --> 00:03:17,850
+There's a second gift.
+
+96
+00:03:17,850 --> 00:03:20,730
+A saddle can be very stiff for its weight.
+
+97
+00:03:20,730 --> 00:03:22,330
+Press down on the shell.
+
+98
+00:03:22,330 --> 00:03:24,330
+In the direction that humps up, it acts
+
+99
+00:03:24,330 --> 00:03:25,050
+like an arch.
+
+100
+00:03:25,050 --> 00:03:27,130
+The load squeezes it, and concrete is
+
+101
+00:03:27,130 --> 00:03:28,490
+strong when squeezed.
+
+102
+00:03:28,490 --> 00:03:30,650
+In the direction that sags down, it acts
+
+103
+00:03:30,650 --> 00:03:31,850
+like a hanging cable.
+
+104
+00:03:31,850 --> 00:03:34,010
+The load pulls on it, and steel bars
+
+105
+00:03:34,010 --> 00:03:36,090
+inside the concrete carry that pull.
+
+106
+00:03:36,090 --> 00:03:38,090
+A well designed shell carries much of its
+
+107
+00:03:38,090 --> 00:03:40,250
+load through forces along its surface,
+
+108
+00:03:40,250 --> 00:03:42,010
+with relatively little bending.
+
+109
+00:03:42,010 --> 00:03:44,330
+That's why it can be so thin, though real
+
+110
+00:03:44,330 --> 00:03:46,410
+shells also need thicker edges and good
+
+111
+00:03:46,410 --> 00:03:47,290
+supports.
+
+112
+00:03:47,290 --> 00:03:49,370
+Engineers have built this for real.
+
+113
+00:03:49,370 --> 00:03:51,690
+In nineteen fifty eight, Félix Candela
+
+114
+00:03:51,690 --> 00:03:53,610
+completed the Los Manantiales restaurant
+
+115
+00:03:53,610 --> 00:03:55,610
+in Xochimilco, Mexico City.
+
+116
+00:03:55,800 --> 00:03:58,280
+Its roof is four intersecting hypars that
+
+117
+00:03:58,280 --> 00:03:59,960
+form eight curved lobes.
+
+118
+00:03:59,960 --> 00:04:02,200
+Between its reinforced joints, the shell
+
+119
+00:04:02,200 --> 00:04:04,280
+is only about four centimeters thick,
+
+120
+00:04:04,280 --> 00:04:06,440
+about an inch and a half of concrete.
+
+121
+00:04:06,440 --> 00:04:08,600
+At the joints it thickens into V shaped
+
+122
+00:04:08,600 --> 00:04:10,760
+beams. The molds were built from straight
+
+123
+00:04:10,760 --> 00:04:11,880
+wooden boards.
+
+124
+00:04:11,880 --> 00:04:14,200
+In nineteen eighty three, Calgary opened
+
+125
+00:04:14,200 --> 00:04:15,160
+the Saddledome.
+
+126
+00:04:15,160 --> 00:04:16,600
+Its saddle shaped roof is built
+
+127
+00:04:16,600 --> 00:04:18,840
+differently: precast concrete panels
+
+128
+00:04:18,840 --> 00:04:20,920
+supported by a network of steel cables.
+
+129
+00:04:20,920 --> 00:04:22,920
+Five years later, it hosted hockey and
+
+130
+00:04:22,920 --> 00:04:24,840
+figure skating at the Winter Olympics.
+
+131
+00:04:25,080 --> 00:04:27,000
+Four centimeters of concrete between the
+
+132
+00:04:27,000 --> 00:04:29,080
+joints, roofing a whole restaurant.
+
+133
+00:04:29,080 --> 00:04:31,160
+Straight boards and a saddle shape made
+
+134
+00:04:31,160 --> 00:04:32,280
+that possible.
+
+135
+00:04:32,280 --> 00:04:33,880
+Now look at the chip again.
+
+136
+00:04:33,880 --> 00:04:36,200
+On an ideal hyperbolic paraboloid, a
+
+137
+00:04:36,520 --> 00:04:37,800
+straightedge can follow either of two
+
+138
+00:04:37,800 --> 00:04:39,400
+diagonals through the center.
+
+139
+00:04:39,400 --> 00:04:41,800
+Along both, the height stays at zero.
+
+140
+00:04:41,800 --> 00:04:43,640
+The real chip only comes close to that
+
+141
+00:04:43,640 --> 00:04:45,560
+shape. And because the chips are made in
+
+142
+00:04:45,560 --> 00:04:47,720
+one uniform shape, they nest snugly in a
+
+143
+00:04:47,720 --> 00:04:48,440
+stack.
+
+144
+00:04:48,680 --> 00:04:50,120
+Here's what to remember.
+
+145
+00:04:50,120 --> 00:04:52,680
+A hyperbolic paraboloid curves up one way
+
+146
+00:04:52,680 --> 00:04:53,800
+and down the other.
+
+147
+00:04:53,800 --> 00:04:56,840
+Its equation is z equals x squared minus y
+
+148
+00:04:56,840 --> 00:04:59,630
+squared. It factors, so two straight lines
+
+149
+00:04:59,630 --> 00:05:00,830
+run through every point.
+
+150
+00:05:00,830 --> 00:05:03,310
+That lets engineers cast curved, thin,
+
+151
+00:05:03,310 --> 00:05:05,870
+stiff concrete shells on molds made from
+
+152
+00:05:05,870 --> 00:05:07,230
+straight boards.
+
+153
+00:05:07,230 --> 00:05:09,150
+If you enjoyed this one, please give it a
+
+154
+00:05:09,150 --> 00:05:10,670
+like and subscribe for more everyday
+
+155
+00:05:10,670 --> 00:05:12,270
+engineering. Thanks for watching!
