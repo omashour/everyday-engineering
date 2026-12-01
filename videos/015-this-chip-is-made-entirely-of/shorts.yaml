@@ -34,6 +34,10 @@ shorts:
             - {type: line, from: [200, 425], to: [700, 375], color: red, width: 3, cue: "other pair of edges"}
             - {type: line, from: [250, 370], to: [750, 270], color: red, width: 3, cue: "other pair of edges"}
             - {type: line, from: [300, 315], to: [800, 165], color: red, width: 3, cue: "other pair of edges"}
+            - {type: path, d: "M 150 480 Q 500 370 850 60", color: green, width: 6, dashed: true, cue: "other pair of edges"}
+            - {type: text, pos: [860, 330], text: "sags", color: green, cue: "other pair of edges"}
+            - {type: path, d: "M 650 480 Q 500 270 350 260", color: "#8e44ad", width: 6, dashed: true, cue: "Both sets of threads"}
+            - {type: text, pos: [220, 215], text: "humps", color: "#8e44ad", cue: "Both sets of threads"}
       - id: A3
         component: big-fact
         say: >-

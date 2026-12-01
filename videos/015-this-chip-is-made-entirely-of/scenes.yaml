@@ -112,10 +112,10 @@ scenes:
         - {type: line, from: [200, 425], to: [700, 375], color: red, width: 2, cue: "second set"}
         - {type: line, from: [250, 370], to: [750, 270], color: red, width: 2, cue: "second set"}
         - {type: line, from: [300, 315], to: [800, 165], color: red, width: 2, cue: "second set"}
-        - {type: path, d: "M 150 480 Q 500 370 850 60", color: green, width: 5, dashed: true, cue: "tilted a little"}
-        - {type: text, pos: [860, 330], text: "this diagonal sags", size: s, color: green, cue: "tilted a little"}
-        - {type: path, d: "M 650 480 Q 500 270 350 260", color: "#8e44ad", width: 5, dashed: true, cue: "makes the curve"}
-        - {type: text, pos: [220, 215], text: "this one humps", size: s, color: "#8e44ad", cue: "makes the curve"}
+        - {type: path, d: "M 150 480 Q 500 370 850 60", color: green, width: 5, dashed: true, cue: "crossing the first"}
+        - {type: text, pos: [860, 330], text: "this diagonal sags", size: s, color: green, cue: "crossing the first"}
+        - {type: path, d: "M 650 480 Q 500 270 350 260", color: "#8e44ad", width: 5, dashed: true, cue: "Each thread is tilted"}
+        - {type: text, pos: [220, 215], text: "this one humps", size: s, color: "#8e44ad", cue: "Each thread is tilted"}
 
   - id: S07
     component: big-fact
