@@ -21,10 +21,10 @@ scenes:
       src: chip.jpg
       credit: "Image: AI-generated"
       title: "A curve full of straight lines?"
-      focus: [50, 58]
+      focus: [53, 72]
       overlays:
-        - {type: callout, pos: [27, 52], text: "curves up", side: left, cue: "curves up"}
-        - {type: callout, pos: [73, 70], text: "curves down", side: right, cue: "down the other"}
+        - {type: callout, pos: [20, 65], text: "curves up", side: left, cue: "curves up"}
+        - {type: callout, pos: [74, 76], text: "curves down", side: right, cue: "down the other"}
         - {type: label, pos: [50, 88], text: "2 straight lines per point", cue: "two straight lines"}
 
   - id: S02
@@ -46,11 +46,11 @@ scenes:
       heading: "Two slices through the center"
       x_range: [-2, 2]
       y_range: [-4, 4]
-      x_label: "distance from center ($x$ or $y$)"
-      y_label: "height $z$"
+      x_label: "distance from center (x or y)"
+      y_label: "height z"
       functions:
-        - {expr: "x^2", label: "$z = x^2$", color: blue, cue: "like a smile"}
-        - {expr: "-(x^2)", label: "$z = -y^2$", color: red, cue: "like a frown"}
+        - {expr: "x^2", label: "z = x²", color: blue, cue: "like a smile"}
+        - {expr: "-(x^2)", label: "z = −y²", color: red, cue: "like a frown"}
 
   - id: S04
     component: equation-steps
@@ -196,12 +196,12 @@ scenes:
       items:
         - {type: path, d: "M 80 400 Q 250 100 420 400", color: blue, width: 5, cue: "acts like an arch"}
         - {type: arrow, from: [250, 120], to: [250, 235], color: red, cue: "Press down"}
-        - {type: text, pos: [250, 470], text: "up-curve acts like an arch", cue: "squeezes it"}
-        - {type: text, pos: [250, 520], text: "squeezed (compression)", size: s, cue: "squeezes it"}
+        - {type: text, pos: [250, 470], text: "arch: squeezed", cue: "squeezes it"}
+        - {type: text, pos: [250, 520], text: "compression", size: s, cue: "squeezes it"}
         - {type: path, d: "M 580 200 Q 750 500 920 200", color: red, width: 5, cue: "hanging cable"}
         - {type: arrow, from: [750, 230], to: [750, 335], color: red, cue: "hanging cable"}
-        - {type: text, pos: [750, 470], text: "down-curve acts like a cable", cue: "pulls on it"}
-        - {type: text, pos: [750, 520], text: "pulled (tension)", size: s, cue: "pulls on it"}
+        - {type: text, pos: [750, 470], text: "cable: pulled", cue: "pulls on it"}
+        - {type: text, pos: [750, 520], text: "tension", size: s, cue: "pulls on it"}
 
   - id: S12
     component: timeline
@@ -246,12 +246,12 @@ scenes:
       src: chip.jpg
       credit: "Image: AI-generated"
       title: "Two straight lines through the center"
-      focus: [50, 58]
+      focus: [53, 72]
       overlays:
-        - {type: arrow, from: [30, 45], to: [70, 71], cue: "a straightedge"}
-        - {type: label, pos: [22, 38], text: "$x = y$", cue: "a straightedge"}
-        - {type: arrow, from: [30, 71], to: [70, 45], cue: "either of two diagonals"}
-        - {type: label, pos: [78, 38], text: "$x = -y$", cue: "either of two diagonals"}
+        - {type: arrow, from: [40, 67], to: [66, 77], cue: "a straightedge"}
+        - {type: label, pos: [30, 58], text: "$x = y$", cue: "a straightedge"}
+        - {type: arrow, from: [35, 78], to: [71, 66], cue: "either of two diagonals"}
+        - {type: label, pos: [80, 56], text: "$x = -y$", cue: "either of two diagonals"}
         - {type: label, pos: [50, 88], text: "height $z = 0$ on both", cue: "height stays at zero"}
 
   - id: S15
