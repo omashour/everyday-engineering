@@ -21,7 +21,7 @@ scenes:
       src: chip.jpg
       credit: "Image: AI-generated"
       title: "A curve full of straight lines?"
-      focus: [53, 72]
+      zoom: none
       overlays:
         - {type: callout, pos: [20, 65], text: "curves up", side: left, cue: "curves up"}
         - {type: callout, pos: [74, 76], text: "curves down", side: right, cue: "down the other"}
@@ -112,7 +112,10 @@ scenes:
         - {type: line, from: [200, 425], to: [700, 375], color: red, width: 2, cue: "second set"}
         - {type: line, from: [250, 370], to: [750, 270], color: red, width: 2, cue: "second set"}
         - {type: line, from: [300, 315], to: [800, 165], color: red, width: 2, cue: "second set"}
-        - {type: text, pos: [500, 595], text: "each one tilted a little more", size: s, cue: "steady twist"}
+        - {type: path, d: "M 150 480 Q 500 370 850 60", color: green, width: 5, dashed: true, cue: "tilted a little"}
+        - {type: text, pos: [860, 330], text: "this diagonal sags", size: s, color: green, cue: "tilted a little"}
+        - {type: path, d: "M 650 480 Q 500 270 350 260", color: "#8e44ad", width: 5, dashed: true, cue: "makes the curve"}
+        - {type: text, pos: [220, 215], text: "this one humps", size: s, color: "#8e44ad", cue: "makes the curve"}
 
   - id: S07
     component: big-fact
@@ -246,12 +249,12 @@ scenes:
       src: chip.jpg
       credit: "Image: AI-generated"
       title: "Two straight lines through the center"
-      focus: [53, 72]
+      zoom: none
       overlays:
-        - {type: arrow, from: [40, 67], to: [66, 77], cue: "a straightedge"}
-        - {type: label, pos: [30, 58], text: "$x = y$", cue: "a straightedge"}
-        - {type: arrow, from: [35, 78], to: [71, 66], cue: "either of two diagonals"}
-        - {type: label, pos: [80, 56], text: "$x = -y$", cue: "either of two diagonals"}
+        - {type: arrow, from: [34, 68], to: [70, 80], cue: "a straightedge"}
+        - {type: label, pos: [25, 60], text: "$x = y$", cue: "a straightedge"}
+        - {type: arrow, from: [40, 85], to: [64, 63], cue: "either of two diagonals"}
+        - {type: label, pos: [72, 56], text: "$x = -y$", cue: "either of two diagonals"}
         - {type: label, pos: [50, 88], text: "height $z = 0$ on both", cue: "height stays at zero"}
 
   - id: S15
