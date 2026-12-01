@@ -50,7 +50,7 @@ scenes:
       y_label: "height $z$"
       functions:
         - {expr: "x^2", label: "$z = x^2$", color: blue, cue: "like a smile"}
-        - {expr: "-x^2", label: "$z = -y^2$", color: red, cue: "like a frown"}
+        - {expr: "-(x^2)", label: "$z = -y^2$", color: red, cue: "like a frown"}
 
   - id: S04
     component: equation-steps
