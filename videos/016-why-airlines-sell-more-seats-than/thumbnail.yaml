@@ -1,9 +1,10 @@
 variants:
-  - template: equation
-    text: ""
-    highlight: []
-    tex: ""
   - template: photo
-    image: ""
-    text: ""
-    highlight: []
+    image: gate.jpg
+    text: "100 Seats. 108 Tickets."
+    highlight: ["108"]
+  - template: equation
+    text: "OVERBOOKED ON PURPOSE"
+    highlight: ["ON PURPOSE"]
+    tex: "P(\\text{full}) < 20\\%"
+    note: "the 20% rule"

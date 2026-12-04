@@ -1,25 +1,307 @@
-# Narration (say) and visuals for every scene. Written by Claude, checked by `npm run validate -- 016`.
 video:
-  id: "016"
+  id: "009"
   topic: T23
   title: "Why Airlines Sell More Seats Than They Have"
-  style: ""            # e.g. "B hook + A body"
-  playlist: math-for-engineers
+  style: "B hook + C body"
+  playlist: industrial-engineering
+  phase: industrial
+  series: null
   voice_note: ""
   pronounce: {}
 
 scenes:
   - id: S01
-    component: title-card
-    chapter: "Intro"
+    component: photo-overlay
+    chapter: "100 seats, 108 tickets"
     say: >-
-      Replace me with the hook.
+      This plane has one hundred seats. The airline sold one hundred and eight tickets.
+      That's not a mistake. They did it on purpose, and a little probability tells
+      them exactly how many extra tickets to sell.
     params:
+      src: gate.jpg
+      credit: "Image: AI-generated"
+      title: "100 seats. 108 tickets."
+      overlays:
+        - {type: label, pos: [72, 32], text: "100 seats", cue: "one hundred seats"}
+        - {type: callout, pos: [28, 55], text: "108 tickets sold", side: left, cue: "one hundred and eight"}
+        - {type: callout, pos: [28, 75], text: "On purpose", side: left, cue: "on purpose"}
+
+  - id: S02
+    component: title-card
+    say: Let's find that number ourselves, with one curve and one simple rule.
+    params:
+      kicker: "Everyday Engineering · Industrial Engineering"
       title: "Why Airlines Sell More Seats Than They Have"
 
-  - id: S99
-    component: end-card
+  - id: S03
+    component: bullets
+    chapter: "Why seats go empty"
     say: >-
-      See you in the next one.
+      Here's the problem airlines are solving. Not everyone who buys a ticket shows up.
+      Some people miss a connection. Some change their plans. Some have flexible tickets
+      and simply take a later flight. How often this happens depends on the route and the
+      season, so we'll use a round number. We'll assume each ticket holder shows up nine
+      times out of ten, on their own, independent of everyone else.
     params:
-      line: ""
+      heading: "Why seats go empty"
+      items:
+        - {text: "Missed connections", icon: plane-departure, cue: "miss a connection"}
+        - {text: "Changed plans", icon: calendar-x, cue: "change their plans"}
+        - {text: "Flexible tickets, later flight", icon: ticket, cue: "flexible tickets"}
+        - {text: "Assume: **90%** of ticket holders show", icon: percentage, cue: "nine times out of ten"}
+
+  - id: S04
+    component: big-fact
+    say: >-
+      So what happens if the airline plays it safe and sells exactly one hundred tickets?
+      On average, only ninety people show up. That's ten empty seats on every flight.
+      If each seat earns the airline two hundred dollars, that's two thousand dollars
+      flying away empty, every single time.
+    params:
+      label: "Sell exactly 100 tickets"
+      value: "10 empty seats"
+      sub: "≈ $2,000 lost per flight at $200 a seat"
+      cue: "ten empty seats"
+
+  - id: S05
+    component: equation-steps
+    chapter: "Counting who shows up"
+    say: >-
+      To do better, we need to know how many people show up, not just on average, but
+      how it spreads. Each ticket holder is like a weighted coin that lands on show up
+      ninety percent of the time. Flip one hundred of those coins and the count follows
+      a binomial distribution. The chance that exactly k people show up is n choose k,
+      times zero point nine to the k, times zero point one to the n minus k. The average
+      is n times p, which is ninety. And the spread, the standard deviation, is the square
+      root of n p times one minus p. That's the square root of nine, which is three.
+    params:
+      heading: "How many people show up?"
+      lines:
+        - {tex: "P(k \\text{ show}) = \\binom{n}{k}\\,0.9^{k}\\,0.1^{\\,n-k}", cue: "n choose k"}
+        - {tex: "\\text{average} = np = 100 \\times 0.9 = 90", mark: true, cue: "n times p"}
+        - {tex: "\\text{spread} = \\sqrt{np(1-p)} = \\sqrt{9} = 3", circle: true, note: "only ±3", cue: "the square root of nine"}
+
+  - id: S06
+    component: graph
+    chapter: "The bell curve of no-shows"
+    say: >-
+      Here's what that looks like. With one hundred tickets sold, the number who show up
+      piles up around ninety, and almost all flights land between about eighty four and
+      ninety six. Now look at the capacity line at one hundred. The curve barely reaches it.
+      Selling exactly one hundred tickets means the plane is almost never full.
+    params:
+      heading: "100 tickets sold"
+      x_range: [75, 115]
+      y_range: [0, 15]
+      x_label: "people who show up"
+      y_label: "share of flights (%)"
+      functions:
+        - {expr: "100*exp(-((x-90)^2)/18)/7.52", color: blue, cue: "piles up around ninety"}
+      points:
+        - {x: 90, y: 13.3, label: "average 90", cue: "around ninety"}
+      vlines:
+        - {x: 100, label: "100 seats", cue: "capacity line"}
+
+  - id: S07
+    component: graph
+    say: >-
+      So let's get bold and sell one hundred and ten tickets. The whole curve slides right.
+      The average is now ninety nine, almost a full plane. But look at the shaded part
+      past one hundred. That's every flight where more people show up than there are seats.
+      It happens on about one flight in three. That's a lot of angry passengers.
+    params:
+      heading: "110 tickets sold"
+      x_range: [75, 115]
+      y_range: [0, 15]
+      x_label: "people who show up"
+      y_label: "share of flights (%)"
+      functions:
+        - {expr: "100*exp(-((x-90)^2)/18)/7.52", color: muted, dashed: true, cue: "slides right"}
+        - {expr: "100*exp(-((x-99)^2)/19.8)/7.887", color: blue, cue: "The average"}
+      area: {expr: "100*exp(-((x-99)^2)/19.8)/7.887", from: 100.5, to: 115, label: "≈ 1 in 3 flights", cue: "shaded part"}
+      vlines:
+        - {x: 100, label: "100 seats", cue: "past one hundred"}
+
+  - id: S08
+    component: equation-steps
+    chapter: "Empty seat vs bumped passenger"
+    say: >-
+      So the airline faces a trade-off. An empty seat costs the fare it could have earned.
+      We'll say two hundred dollars. A bumped passenger costs much more. The airline pays
+      compensation, books them on another flight, maybe a hotel, and risks losing a customer.
+      We'll say eight hundred dollars. We'll also assume people who don't show up don't pay.
+      Bumping someone is four times as costly as an empty seat, so the airline should be careful.
+      But not too careful.
+    params:
+      heading: "The trade-off"
+      lines:
+        - {text: "Empty seat: lose **$200**", cue: "An empty seat"}
+        - {text: "Bumped passenger: lose **$800**", cue: "A bumped passenger"}
+        - {text: "Assume: no-shows don't pay", cue: "don't show up"}
+        - {tex: "\\$800 = 4 \\times \\$200", circle: true, note: "4× worse", cue: "four times as costly"}
+
+  - id: S09
+    component: table
+    chapter: "Trying every number"
+    say: >-
+      Now we can simply try each number of tickets and work out the average result.
+      At one hundred tickets, the airline nets eighteen thousand dollars per flight.
+      At one hundred and four, a bit more. At one hundred and six, more again.
+      At one hundred and eight, it peaks at about nineteen thousand one hundred and sixty seven.
+      At one hundred and ten, it's already falling. At one hundred and twelve, the bumps
+      eat even more of the gain.
+    params:
+      heading: "Average result per flight (100 seats, 90% show)"
+      headers: ["Tickets sold", "Avg. on board", "Avg. bumped", "Flights with a bump", "Avg. net revenue"]
+      rows:
+        - ["100", "90.0", "0", "0%", "$18,000"]
+        - ["104", "93.6", "0.01", "0.6%", "$18,713"]
+        - ["106", "95.3", "0.06", "4%", "$19,018"]
+        - ["108", "96.9", "0.27", "14%", "$19,167"]
+        - ["110", "98.2", "0.79", "33%", "$19,008"]
+        - ["112", "99.1", "1.71", "55%", "$18,450"]
+      row_cues: ["eighteen thousand dollars", "a bit more", "more again", "it peaks", "already falling", "eat even more"]
+      highlight: {row: 3, cue: "nineteen thousand one hundred"}
+
+  - id: S10
+    component: graph
+    say: >-
+      Plot those results and you get a hill. Sell too few tickets and you fly empty seats.
+      Sell too many and you pay for bumped passengers. The top of the hill is at one hundred
+      and eight tickets. That's the exact number from the start.
+    params:
+      heading: "Average net revenue per flight"
+      x_range: [100, 116]
+      y_range: [16, 20]
+      x_label: "tickets sold"
+      y_label: "net revenue ($ thousands)"
+      functions:
+        - {expr: "(0.0137703*(x-100)^5 - 0.448508*(x-100)^4 + 2.93646*(x-100)^3 - 6.48653*(x-100)^2 + 182.379*(x-100) + 18001.3)/1000", color: blue, cue: "a hill"}
+      points:
+        - {x: 100, y: 18.0, label: "100: $18,000", cue: "too few tickets"}
+        - {x: 108, y: 19.17, label: "108: $19,167", cue: "top of the hill"}
+
+  - id: S11
+    component: equation-steps
+    chapter: "The 20% rule"
+    say: >-
+      Trying every number works, but there's a faster rule. Think about selling just one
+      more ticket. If that person shows up and there's a free seat, the airline gains two
+      hundred dollars. If the plane is already full, it loses eight hundred. So the extra
+      ticket is worth selling only if the chance the plane is already full is below two
+      hundred over two hundred plus eight hundred. That's twenty percent. With one hundred
+      and seven tickets sold, the chance the plane fills is about fifteen percent. Below
+      twenty, so sell the next one. With one hundred and eight sold, it's about twenty four
+      percent. Above twenty, so stop.
+    params:
+      heading: "Should we sell one more ticket?"
+      lines:
+        - {text: "Free seat: gain **$200**", cue: "free seat"}
+        - {text: "Plane already full: lose **$800**", cue: "already full, it loses"}
+        - {tex: "\\text{sell if } P(\\text{full}) < \\dfrac{200}{200+800} = 20\\%", mark: true, box: true, cue: "two hundred over"}
+        - {tex: "107 \\text{ sold: } P(\\text{full}) \\approx 15\\% \\;\\rightarrow\\; \\text{sell}", cue: "fifteen percent"}
+        - {tex: "108 \\text{ sold: } P(\\text{full}) \\approx 24\\% \\;\\rightarrow\\; \\text{stop}", circle: true, cue: "twenty four"}
+
+  - id: S12
+    component: graph
+    chapter: "What 108 looks like"
+    say: >-
+      Here's the curve for one hundred and eight tickets. The average is about ninety seven
+      people. Some flights still go out with an empty seat or two. And on about one flight
+      in seven, at least one passenger gets bumped. That sounds like a lot, but on average
+      it's only about one bumped passenger every four flights. The airline accepts that
+      small risk because the empty seats it fills are worth more.
+    params:
+      heading: "108 tickets sold"
+      x_range: [75, 115]
+      y_range: [0, 15]
+      x_label: "people who show up"
+      y_label: "share of flights (%)"
+      functions:
+        - {expr: "100*exp(-((x-97.2)^2)/19.44)/7.815", color: blue, cue: "ninety seven"}
+      area: {expr: "100*exp(-((x-97.2)^2)/19.44)/7.815", from: 100.5, to: 115, label: "≈ 1 in 7 flights", cue: "one flight in seven"}
+      vlines:
+        - {x: 100, label: "100 seats", cue: "at least one passenger"}
+
+  - id: S13
+    component: big-fact
+    say: >-
+      And here's the payoff. Compared with selling exactly one hundred tickets, the
+      airline earns about one thousand one hundred and sixty seven dollars more per
+      flight. That's about six and a half percent more, from the same plane, the same
+      crew and the same fuel. Across thousands of flights, that adds up fast.
+    params:
+      label: "Extra net revenue per flight"
+      count: {from: 0, to: 1167, prefix: "+$"}
+      value: "+$1,167"
+      sub: "≈ 6.5% more than selling exactly 100"
+      cue: "one thousand one hundred"
+
+  - id: S14
+    component: bullets
+    chapter: "What changes the answer"
+    say: >-
+      The best number isn't fixed. It moves with the inputs. If bumping someone costs two
+      thousand dollars instead of eight hundred, the best number drops to one hundred and seven.
+      If ninety five percent of people show up, it drops to one hundred and three. If bumping
+      is cheap, it goes up. That's why airlines usually ask for volunteers first. A volunteer
+      who takes a voucher costs less than someone bumped against their will.
+    params:
+      heading: "Change the inputs, change the answer"
+      items:
+        - {text: "Bump costs $2,000 → sell **107**", icon: cash, cue: "two thousand dollars"}
+        - {text: "95% show up → sell **103**", icon: users, cue: "ninety five percent"}
+        - {text: "Cheap bumps → sell more", icon: trending-up, cue: "is cheap"}
+        - {text: "Volunteers first: cheaper than bumping", icon: hand-stop, cue: "volunteers first"}
+
+  - id: S15
+    component: bullets
+    chapter: "The same math elsewhere"
+    say: >-
+      This is a classic industrial engineering problem, and it shows up far beyond airports.
+      Hotels overbook rooms for the same reason. Restaurants overbook tables. A bakery
+      deciding how many loaves to bake faces the same trade-off, too many left over or
+      too few to sell. In every case you compare the cost of having too little with the
+      cost of having too much, and that ratio tells you where to stop.
+    params:
+      heading: "Same trade-off, everywhere"
+      items:
+        - {text: "Hotels overbook rooms", icon: building, cue: "Hotels overbook"}
+        - {text: "Restaurants overbook tables", icon: tools-kitchen-2, cue: "Restaurants overbook"}
+        - {text: "Bakeries choose how much to bake", icon: bread, cue: "how many loaves"}
+        - {text: "Compare the two costs → find the cutoff", icon: scale, cue: "that ratio"}
+
+  - id: S16
+    component: photo-overlay
+    chapter: "Back at the gate"
+    say: >-
+      So the next time you hear a gate agent ask for volunteers, you'll know what happened.
+      The airline sold one hundred and eight tickets for one hundred seats, and this was
+      one of the flights where the bet didn't quite pay off. Most days it does.
+    params:
+      src: gate.jpg
+      credit: "Image: AI-generated"
+      zoom: out
+      title: "The bet behind every full flight"
+      overlays:
+        - {type: callout, pos: [28, 50], text: "Volunteers wanted", side: left, cue: "ask for volunteers"}
+        - {type: label, pos: [72, 32], text: "108 tickets, 100 seats", cue: "one hundred and eight tickets"}
+
+  - id: S17
+    component: bullets
+    chapter: "Remember this"
+    say: >-
+      So remember this. Show-ups follow a bell-shaped curve. An empty seat and a bumped
+      passenger have different costs. And you keep selling while the chance of a full
+      plane is below the cost ratio. Real airlines use the same idea, just with far more data.
+    params:
+      heading: "Remember this"
+      items:
+        - {text: "Show-ups follow a bell-shaped curve", icon: chart-bell, cue: "bell-shaped curve"}
+        - {text: "Empty seat ≠ bumped passenger", icon: armchair, cue: "different costs"}
+        - {text: "Sell while $P(\\text{full})$ < cost ratio", icon: ticket, cue: "keep selling"}
+
+  - id: S18
+    component: end-card
+    say: If you enjoyed this video, please give it a like and subscribe for more everyday engineering. Thanks for watching!
+    params: {line: "Thanks for watching"}

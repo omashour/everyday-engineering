@@ -1,5 +1,68 @@
 shorts:
-  - title: ""
-    hook: ""
-    scenes: []
+  - title: "Why airlines sell 108 tickets for 100 seats #shorts"
+    hook: "100 seats. 108 tickets. On purpose."
     end: "Full video on the channel"
+    description: "Airlines overbook on purpose, and probability tells them exactly how many tickets to sell.\n\nFull video: [paste the main video's link]"
+    scenes:
+      - id: A1
+        component: photo-overlay
+        say: >-
+          One hundred seats. One hundred and eight tickets. On purpose. Here's why the
+          airline did it.
+        params:
+          src: gate.jpg
+          credit: "Image: AI-generated"
+          overlays:
+            - {type: label, pos: [50, 40], text: "100 seats", cue: "One hundred seats"}
+            - {type: label, pos: [50, 60], text: "108 tickets", cue: "One hundred and eight"}
+      - id: A2
+        component: big-fact
+        say: >-
+          Not everyone shows up. If nine in ten do, selling exactly one hundred tickets leaves
+          about ten seats empty on every flight.
+        params:
+          value: "10 empty seats"
+          label: "Sell exactly 100"
+          cue: "Not everyone"
+      - id: A3
+        component: graph
+        say: >-
+          Sell more and you fill those seats, but sometimes too many people show up. Weigh
+          the cost of an empty seat against a bumped passenger, and the best number lands
+          at one hundred and eight. The full video shows the math.
+        params:
+          x_range: [100, 116]
+          y_range: [16, 20]
+          x_label: "tickets sold"
+          y_label: "net revenue ($k)"
+          functions:
+            - {expr: "(0.0137703*(x-100)^5 - 0.448508*(x-100)^4 + 2.93646*(x-100)^3 - 6.48653*(x-100)^2 + 182.379*(x-100) + 18001.3)/1000", color: blue, cue: "Sell more"}
+          points:
+            - {x: 108, y: 19.17, label: "best: 108", cue: "Weigh the cost"}
+  - title: "The 20% rule airlines use to overbook #shorts"
+    hook: "Sell one more ticket?"
+    end: "Full video on the channel"
+    description: "One fraction tells an airline whether to sell one more ticket on a full flight.\n\nFull video: [paste the main video's link]"
+    scenes:
+      - id: B1
+        component: equation-steps
+        say: >-
+          Should an airline sell one more ticket? If that person gets a free seat, it earns two
+          hundred dollars. If the plane is already full, bumping them costs eight hundred.
+          So it's worth it only when the chance of a full plane is below two hundred over
+          one thousand. That's twenty percent.
+        params:
+          size: l
+          lines:
+            - {text: "Free seat: **+$200**", cue: "free seat"}
+            - {text: "Plane full: **−$800**", cue: "already full"}
+            - {tex: "P(\\text{full}) < \\dfrac{200}{1000} = 20\\%", box: true, cue: "only when"}
+      - id: B2
+        component: big-fact
+        say: >-
+          For a hundred seat plane where nine in ten people show up, that rule stops at one
+          hundred and eight tickets. The full video shows how to find it.
+        params:
+          value: "108 tickets"
+          label: "100 seats, 90% show up"
+          cue: "that rule stops"
