@@ -1,5 +1,70 @@
 shorts:
-  - title: ""
-    hook: ""
-    scenes: []
+  - title: "A 2× faster machine made 0 extra parts #shorts"
+    hook: "2× faster machine, 0 extra parts"
     end: "Full video on the channel"
+    description: "A factory doubled one machine's speed and made zero extra parts. One minimum explains it.\n\nFull video: [paste the main video's link]"
+    scenes:
+      - id: A1
+        component: photo-overlay
+        say: >-
+          This factory doubled a machine's speed and made zero extra parts. Here's why.
+        params:
+          src: factory-line.jpg
+          credit: "Image: AI-generated"
+          title: "2× faster → 0 extra"
+          overlays:
+            - {type: label, pos: [50, 60], text: "Extra parts: 0", cue: "zero extra parts"}
+      - id: A2
+        component: equation-steps
+        say: >-
+          Every part is cut, then drilled, then painted. Cutting makes one hundred twenty parts
+          an hour. Drilling makes sixty. Painting makes ninety. The line can only run as fast as
+          its slowest step, so it makes sixty. Double the cutter to two hundred forty, and it's
+          still sixty.
+        params:
+          lines:
+            - {tex: "\\min(120,\\ 60,\\ 90) = 60", cue: "Cutting makes"}
+            - {tex: "\\min(240,\\ 60,\\ 90) = 60", circle: true, cue: "Double the cutter"}
+      - id: A3
+        component: big-fact
+        say: >-
+          The drill is the bottleneck. Speed it up instead, and output jumps to ninety.
+          The full video shows how to find the bottleneck anywhere.
+        params:
+          label: "Speed up the drill instead"
+          value: "60 → 90"
+          sub: "parts per hour"
+          cue: "output jumps"
+  - title: "Why a faster cashier won't get you coffee sooner #shorts"
+    hook: "A faster cashier won't help"
+    end: "Full video on the channel"
+    description: "Why hiring a faster cashier doesn't get more coffee out the door. It's all about the slowest step.\n\nFull video: [paste the main video's link]"
+    scenes:
+      - id: B1
+        component: photo-overlay
+        say: >-
+          A faster cashier won't get you your coffee any sooner. Say the cashier takes twenty
+          seconds per order, and the barista takes a minute per drink. The cashier could handle
+          one hundred eighty customers an hour. The barista can make only sixty drinks.
+        params:
+          src: coffee-shop.jpg
+          credit: "Image: AI-generated"
+          overlays:
+            - {type: label, pos: [28, 45], text: "Cashier: 180/hour", cue: "twenty seconds per"}
+            - {type: label, pos: [70, 65], text: "Barista: 60/hour", cue: "a minute per"}
+      - id: B2
+        component: equation-steps
+        say: >-
+          So hiring a faster cashier just moves the crowd from the register to the pickup counter.
+          Still sixty drinks an hour. Add a second barista instead, and it doubles to one hundred twenty.
+        params:
+          lines:
+            - {tex: "\\min(180,\\ 60) = 60", cue: "Still sixty"}
+            - {tex: "\\min(180,\\ 120) = 120", box: true, cue: "Add a second"}
+      - id: B3
+        component: big-fact
+        say: >-
+          Always speed up the slowest step. The full video shows the math.
+        params:
+          value: "Speed up the slowest step"
+          cue: "Always speed up"

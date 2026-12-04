@@ -1,9 +1,10 @@
 variants:
-  - template: equation
-    text: ""
-    highlight: []
-    tex: ""
   - template: photo
-    image: ""
-    text: ""
-    highlight: []
+    image: factory-line.jpg
+    text: "2× FASTER, ZERO GAIN"
+    highlight: ["ZERO"]
+  - template: equation
+    text: "THE SLOWEST STEP WINS"
+    highlight: ["SLOWEST"]
+    tex: "\\min(240,\\,60,\\,90) = 60"
+    note: "still 60!"
