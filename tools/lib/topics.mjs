@@ -61,12 +61,23 @@ export function addTopics(text) {
   const usedIds = new Set([...backlog.map((t) => String(t.id)), ...covered.map((c) => String(c.topic ?? ""))].filter(Boolean));
   const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   const usedTitles = new Set([...backlog, ...covered].map((t) => norm(t.title)));
+  // Claude sometimes repeats a topic with a reworded title: same hook, or most of the same words, is a duplicate
+  const usedHooks = new Set(backlog.map((t) => norm(t.hook)).filter(Boolean));
+  const words = (s) => new Set(norm(s).split(" ").filter((w) => w.length > 3));
+  const known = [...backlog, ...covered].map((t) => ({ title: String(t.title ?? ""), w: words(t.title) }));
+  const similar = (title) => {
+    const a = words(title);
+    return known.find((k) => { const common = [...a].filter((w) => k.w.has(w)).length; return a.size >= 3 && common / Math.min(a.size, k.w.size || 1) >= 0.75; });
+  };
   let next = Math.max(0, ...[...usedIds].map((i) => +(/^T(\d+)$/.exec(i)?.[1] ?? 0))) + 1;
   const added = [], skipped = [];
   for (const e of entries) {
     const title = String(e.title ?? "").trim();
     if (!title) { skipped.push({ title: "(no title)", why: "no title" }); continue; }
     if (usedTitles.has(norm(title))) { skipped.push({ title, why: "already in the backlog or published" }); continue; }
+    if (e.hook && usedHooks.has(norm(e.hook))) { skipped.push({ title, why: "same hook as a topic already in the backlog" }); continue; }
+    const twin = similar(title);
+    if (twin) { skipped.push({ title, why: `too close to "${twin.title}"` }); continue; }
     let id = String(e.id ?? "").trim();
     if (!/^T\d+$/.test(id) || usedIds.has(id)) id = `T${next++}`;
     else next = Math.max(next, +id.slice(1) + 1);
@@ -77,6 +88,8 @@ export function addTopics(text) {
     doc.contents.items.push(node);
     usedIds.add(id);
     usedTitles.add(norm(title));
+    if (e.hook) usedHooks.add(norm(e.hook));
+    known.push({ title, w: words(title) }); // a paste that repeats itself is caught too
     added.push({ id, title });
   }
   if (added.length) fs.writeFileSync(BACKLOG, doc.toString({ lineWidth: 0, flowCollectionPadding: false }));

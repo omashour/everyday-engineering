@@ -1,7 +1,7 @@
 // Load one video folder: scenes.yaml, audio, words, timing.
 import fs from "node:fs";
 import path from "node:path";
-import { readYaml, readJson, ffprobeDuration } from "./core.mjs";
+import { P, readYaml, readJson, ffprobeDuration } from "./core.mjs";
 import { buildTiming, syntheticWords } from "./timing.mjs";
 
 export function loadVideo(dir) {
@@ -11,6 +11,12 @@ export function loadVideo(dir) {
   const name = path.basename(dir);
   const num = /^\d{3}/.exec(name)?.[0];
   const meta = { ...(doc.video ?? {}), ...(num ? { id: num } : {}) };
+  // the same goes for the topic: the backlog topic this folder was created from wins over scenes.yaml's `topic`
+  if (num) {
+    const backlog = readYaml(path.join(P.topics, "backlog.yaml"), []) ?? [];
+    const own = Array.isArray(backlog) ? backlog.find((t) => String(t.video ?? "") === num) : null;
+    if (own?.id) meta.topic = own.id;
+  }
   return { dir, name, meta, scenes: doc.scenes };
 }
 
