@@ -1,0 +1,16 @@
+0:00 Twice as fast, same output
+0:14 Three machines in a row
+0:33 From seconds to capacity
+0:52 The lowest capacity wins
+1:16 Why it's called a bottleneck
+1:28 Doubling the wrong machine
+1:46 Where the extra cut parts go
+2:14 How busy is each machine?
+2:46 Doubling the right machine
+3:14 The bottleneck moves
+3:50 Five steps engineers use
+4:23 Lost time at the bottleneck
+4:57 The same idea at a coffee shop
+5:27 Bottlenecks everywhere
+5:49 Back to the new cutter
+6:07 Remember this
