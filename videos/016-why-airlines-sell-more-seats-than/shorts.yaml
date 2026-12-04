@@ -1,68 +1,70 @@
 shorts:
-  - title: "Why airlines sell 108 tickets for 100 seats #shorts"
-    hook: "100 seats. 108 tickets. On purpose."
+  - title: "Why Sell 108 Tickets for 100 Seats? #shorts"
+    hook: "100 seats. 108 bookings. Why?"
     end: "Full video on the channel"
-    description: "Airlines overbook on purpose, and probability tells them exactly how many tickets to sell.\n\nFull video: [paste the main video's link]"
+    description: "In a simple example, probability shows why an airline might take 108 bookings for 100 seats.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: A1
         component: photo-overlay
         say: >-
-          One hundred seats. One hundred and eight tickets. On purpose. Here's why the
-          airline did it.
+          One hundred seats. One hundred and eight bookings. Here's an example of why an
+          airline might do that.
         params:
           src: gate.jpg
           credit: "Image: AI-generated"
           overlays:
             - {type: label, pos: [50, 40], text: "100 seats", cue: "One hundred seats"}
-            - {type: label, pos: [50, 60], text: "108 tickets", cue: "One hundred and eight"}
+            - {type: label, pos: [50, 60], text: "108 bookings", cue: "One hundred and eight"}
       - id: A2
         component: big-fact
         say: >-
-          Not everyone shows up. If nine in ten do, selling exactly one hundred tickets leaves
-          about ten seats empty on every flight.
+          Not everyone shows up. If nine in ten do, one hundred bookings leave about ten empty
+          seats on average. Say each boarded passenger brings in two hundred dollars, and each
+          one with no seat costs eight hundred.
         params:
           value: "10 empty seats"
-          label: "Sell exactly 100"
+          label: "100 bookings, 90% show up"
+          sub: "+$200 boarded · −$800 no seat"
           cue: "Not everyone"
       - id: A3
         component: graph
         say: >-
-          Sell more and you fill those seats, but sometimes too many people show up. Weigh
-          the cost of an empty seat against a bumped passenger, and the best number lands
-          at one hundred and eight. The full video shows the math.
+          Take more bookings and you fill seats, but sometimes too many people show up. In
+          this example, the best balance is one hundred and eight. The full video shows the math.
         params:
           x_range: [100, 116]
           y_range: [16, 20]
-          x_label: "tickets sold"
-          y_label: "net revenue ($k)"
+          x_label: "bookings"
+          y_label: "expected return ($k)"
           functions:
-            - {expr: "(0.0137703*(x-100)^5 - 0.448508*(x-100)^4 + 2.93646*(x-100)^3 - 6.48653*(x-100)^2 + 182.379*(x-100) + 18001.3)/1000", color: blue, cue: "Sell more"}
+            - {expr: "(0.0137703*(x-100)^5 - 0.448508*(x-100)^4 + 2.93646*(x-100)^3 - 6.48653*(x-100)^2 + 182.379*(x-100) + 18001.3)/1000", color: blue, cue: "Take more bookings"}
           points:
-            - {x: 108, y: 19.17, label: "best: 108", cue: "Weigh the cost"}
-  - title: "The 20% rule airlines use to overbook #shorts"
-    hook: "Sell one more ticket?"
+            - {x: 108, y: 19.17, label: "best: 108", cue: "the best balance"}
+  - title: "The Math Behind One More Airline Ticket #shorts"
+    hook: "Take one more booking?"
     end: "Full video on the channel"
-    description: "One fraction tells an airline whether to sell one more ticket on a full flight.\n\nFull video: [paste the main video's link]"
+    description: "In a simple example, one fraction decides whether an airline should take one more booking.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: B1
         component: equation-steps
         say: >-
-          Should an airline sell one more ticket? If that person gets a free seat, it earns two
-          hundred dollars. If the plane is already full, bumping them costs eight hundred.
-          So it's worth it only when the chance of a full plane is below two hundred over
-          one thousand. That's twenty percent.
+          Should an airline take one more booking? Say a passenger with a seat brings in two
+          hundred dollars, and one with no seat costs eight hundred. The extra booking only
+          hurts if the other bookings already fill all one hundred seats. So take it only if
+          that chance is below two hundred over one thousand. Twenty percent.
         params:
           size: l
           lines:
-            - {text: "Free seat: **+$200**", cue: "free seat"}
-            - {text: "Plane full: **−$800**", cue: "already full"}
-            - {tex: "P(\\text{full}) < \\dfrac{200}{1000} = 20\\%", box: true, cue: "only when"}
+            - {text: "Seat free: **+$200**", cue: "brings in two"}
+            - {text: "No seat: **−$800**", cue: "no seat costs"}
+            - {tex: "P(\\text{others} \\ge 100) < \\dfrac{200}{1000} = 20\\%", box: true, cue: "take it only"}
       - id: B2
         component: big-fact
         say: >-
-          For a hundred seat plane where nine in ten people show up, that rule stops at one
-          hundred and eight tickets. The full video shows how to find it.
+          With one hundred and seven bookings, that chance is fifteen percent, so take one more.
+          With one hundred and eight, it's twenty four. Stop. The full video shows where those come from.
         params:
-          value: "108 tickets"
-          label: "100 seats, 90% show up"
-          cue: "that rule stops"
+          value: "Stop at 108"
+          label: "107: 15% → take one more"
+          sub: "108: 24% → stop"
+          cue: "Stop."
