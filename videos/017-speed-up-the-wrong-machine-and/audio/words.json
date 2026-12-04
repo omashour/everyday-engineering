@@ -1,0 +1,5957 @@
+[
+  {
+    "text": "Imagine",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "text": "a",
+    "start": 0.4,
+    "end": 0.48
+  },
+  {
+    "text": "factory",
+    "start": 0.48,
+    "end": 0.88
+  },
+  {
+    "text": "that",
+    "start": 0.88,
+    "end": 1.04
+  },
+  {
+    "text": "buys",
+    "start": 1.04,
+    "end": 1.28
+  },
+  {
+    "text": "a",
+    "start": 1.28,
+    "end": 1.36
+  },
+  {
+    "text": "cutter",
+    "start": 1.36,
+    "end": 1.84
+  },
+  {
+    "text": "twice",
+    "start": 1.84,
+    "end": 2.16
+  },
+  {
+    "text": "as",
+    "start": 2.16,
+    "end": 2.32
+  },
+  {
+    "text": "fast",
+    "start": 2.32,
+    "end": 2.56
+  },
+  {
+    "text": "as",
+    "start": 2.56,
+    "end": 2.72
+  },
+  {
+    "text": "its",
+    "start": 2.72,
+    "end": 2.88
+  },
+  {
+    "text": "old",
+    "start": 3.04,
+    "end": 3.28
+  },
+  {
+    "text": "one.",
+    "start": 3.28,
+    "end": 3.76
+  },
+  {
+    "text": "Before",
+    "start": 3.76,
+    "end": 4.16
+  },
+  {
+    "text": "the",
+    "start": 4.16,
+    "end": 4.32
+  },
+  {
+    "text": "upgrade,",
+    "start": 4.32,
+    "end": 4.88
+  },
+  {
+    "text": "the",
+    "start": 4.88,
+    "end": 5.04
+  },
+  {
+    "text": "line",
+    "start": 5.04,
+    "end": 5.36
+  },
+  {
+    "text": "makes",
+    "start": 5.36,
+    "end": 5.6
+  },
+  {
+    "text": "60",
+    "start": 5.6,
+    "end": 6.08
+  },
+  {
+    "text": "finished",
+    "start": 6.08,
+    "end": 6.56
+  },
+  {
+    "text": "an",
+    "start": 6.72,
+    "end": 6.88
+  },
+  {
+    "text": "hour.",
+    "start": 6.88,
+    "end": 7.36
+  },
+  {
+    "text": "After",
+    "start": 7.36,
+    "end": 7.68
+  },
+  {
+    "text": "the",
+    "start": 7.68,
+    "end": 7.84
+  },
+  {
+    "text": "upgrade,",
+    "start": 7.84,
+    "end": 8.64
+  },
+  {
+    "text": "still",
+    "start": 8.64,
+    "end": 9.04
+  },
+  {
+    "text": "60.",
+    "start": 9.04,
+    "end": 9.84
+  },
+  {
+    "text": "Let's",
+    "start": 9.84,
+    "end": 10.08
+  },
+  {
+    "text": "find",
+    "start": 10.08,
+    "end": 10.24
+  },
+  {
+    "text": "out",
+    "start": 10.24,
+    "end": 10.4
+  },
+  {
+    "text": "what's",
+    "start": 10.4,
+    "end": 10.64
+  },
+  {
+    "text": "holding",
+    "start": 10.64,
+    "end": 10.96
+  },
+  {
+    "text": "the",
+    "start": 10.96,
+    "end": 11.04
+  },
+  {
+    "text": "line",
+    "start": 11.04,
+    "end": 11.44
+  },
+  {
+    "text": "back.",
+    "start": 11.44,
+    "end": 11.92
+  },
+  {
+    "text": "All",
+    "start": 11.92,
+    "end": 12.16
+  },
+  {
+    "text": "it",
+    "start": 12.16,
+    "end": 12.32
+  },
+  {
+    "text": "takes",
+    "start": 12.32,
+    "end": 12.56
+  },
+  {
+    "text": "is",
+    "start": 12.56,
+    "end": 12.72
+  },
+  {
+    "text": "a",
+    "start": 12.72,
+    "end": 12.8
+  },
+  {
+    "text": "little",
+    "start": 12.8,
+    "end": 12.96
+  },
+  {
+    "text": "arithmetic",
+    "start": 12.96,
+    "end": 13.76
+  },
+  {
+    "text": "with",
+    "start": 13.76,
+    "end": 13.92
+  },
+  {
+    "text": "rates.",
+    "start": 13.92,
+    "end": 14.64
+  },
+  {
+    "text": "Here's",
+    "start": 14.64,
+    "end": 15.04
+  },
+  {
+    "text": "the",
+    "start": 15.04,
+    "end": 15.2
+  },
+  {
+    "text": "line.",
+    "start": 15.2,
+    "end": 15.76
+  },
+  {
+    "text": "Every",
+    "start": 15.76,
+    "end": 16.08
+  },
+  {
+    "text": "part",
+    "start": 16.08,
+    "end": 16.32
+  },
+  {
+    "text": "goes",
+    "start": 16.32,
+    "end": 16.56
+  },
+  {
+    "text": "through",
+    "start": 16.56,
+    "end": 16.8
+  },
+  {
+    "text": "three",
+    "start": 16.8,
+    "end": 17.04
+  },
+  {
+    "text": "stations",
+    "start": 17.04,
+    "end": 17.44
+  },
+  {
+    "text": "in",
+    "start": 17.6,
+    "end": 17.76
+  },
+  {
+    "text": "order.",
+    "start": 17.76,
+    "end": 18.24
+  },
+  {
+    "text": "First",
+    "start": 18.24,
+    "end": 18.48
+  },
+  {
+    "text": "it's",
+    "start": 18.56,
+    "end": 18.8
+  },
+  {
+    "text": "cut,",
+    "start": 18.8,
+    "end": 19.28
+  },
+  {
+    "text": "then",
+    "start": 19.28,
+    "end": 19.36
+  },
+  {
+    "text": "it's",
+    "start": 19.44,
+    "end": 19.68
+  },
+  {
+    "text": "drilled,",
+    "start": 19.68,
+    "end": 20.24
+  },
+  {
+    "text": "then",
+    "start": 20.24,
+    "end": 20.48
+  },
+  {
+    "text": "it's",
+    "start": 20.48,
+    "end": 20.72
+  },
+  {
+    "text": "painted.",
+    "start": 20.72,
+    "end": 21.44
+  },
+  {
+    "text": "Cutting",
+    "start": 21.44,
+    "end": 22
+  },
+  {
+    "text": "takes",
+    "start": 22,
+    "end": 22.32
+  },
+  {
+    "text": "30",
+    "start": 22.32,
+    "end": 22.64
+  },
+  {
+    "text": "seconds",
+    "start": 22.64,
+    "end": 22.96
+  },
+  {
+    "text": "per",
+    "start": 22.96,
+    "end": 23.12
+  },
+  {
+    "text": "part.",
+    "start": 23.12,
+    "end": 23.6
+  },
+  {
+    "text": "Drilling",
+    "start": 23.6,
+    "end": 24.08
+  },
+  {
+    "text": "takes",
+    "start": 24.08,
+    "end": 24.32
+  },
+  {
+    "text": "60",
+    "start": 24.32,
+    "end": 24.64
+  },
+  {
+    "text": "seconds.",
+    "start": 24.64,
+    "end": 25.2
+  },
+  {
+    "text": "Painting",
+    "start": 25.2,
+    "end": 25.68
+  },
+  {
+    "text": "takes",
+    "start": 25.68,
+    "end": 26
+  },
+  {
+    "text": "40",
+    "start": 26,
+    "end": 26.32
+  },
+  {
+    "text": "seconds.",
+    "start": 26.32,
+    "end": 26.96
+  },
+  {
+    "text": "To",
+    "start": 26.96,
+    "end": 27.12
+  },
+  {
+    "text": "keep",
+    "start": 27.12,
+    "end": 27.28
+  },
+  {
+    "text": "things",
+    "start": 27.28,
+    "end": 27.52
+  },
+  {
+    "text": "simple,",
+    "start": 27.52,
+    "end": 27.84
+  },
+  {
+    "text": "each",
+    "start": 27.84,
+    "end": 28.08
+  },
+  {
+    "text": "station",
+    "start": 28.08,
+    "end": 28.4
+  },
+  {
+    "text": "has",
+    "start": 28.4,
+    "end": 28.56
+  },
+  {
+    "text": "one",
+    "start": 28.56,
+    "end": 28.8
+  },
+  {
+    "text": "machine.",
+    "start": 28.8,
+    "end": 29.28
+  },
+  {
+    "text": "The",
+    "start": 29.28,
+    "end": 29.44
+  },
+  {
+    "text": "times",
+    "start": 29.44,
+    "end": 29.84
+  },
+  {
+    "text": "never",
+    "start": 29.84,
+    "end": 30.08
+  },
+  {
+    "text": "change,",
+    "start": 30.08,
+    "end": 30.56
+  },
+  {
+    "text": "there's",
+    "start": 30.56,
+    "end": 30.88
+  },
+  {
+    "text": "always",
+    "start": 30.88,
+    "end": 31.12
+  },
+  {
+    "text": "enough",
+    "start": 31.12,
+    "end": 31.36
+  },
+  {
+    "text": "material",
+    "start": 31.36,
+    "end": 31.76
+  },
+  {
+    "text": "and",
+    "start": 31.76,
+    "end": 31.92
+  },
+  {
+    "text": "demand,",
+    "start": 31.92,
+    "end": 32.4
+  },
+  {
+    "text": "and",
+    "start": 32.4,
+    "end": 32.56
+  },
+  {
+    "text": "nothing",
+    "start": 32.56,
+    "end": 32.96
+  },
+  {
+    "text": "breaks",
+    "start": 32.96,
+    "end": 33.28
+  },
+  {
+    "text": "down.",
+    "start": 33.28,
+    "end": 33.84
+  },
+  {
+    "text": "To",
+    "start": 33.84,
+    "end": 34.08
+  },
+  {
+    "text": "compare",
+    "start": 34.08,
+    "end": 34.48
+  },
+  {
+    "text": "the",
+    "start": 34.48,
+    "end": 34.64
+  },
+  {
+    "text": "stations,",
+    "start": 34.64,
+    "end": 35.28
+  },
+  {
+    "text": "turn",
+    "start": 35.28,
+    "end": 35.68
+  },
+  {
+    "text": "each",
+    "start": 35.68,
+    "end": 36
+  },
+  {
+    "text": "time",
+    "start": 36,
+    "end": 36.24
+  },
+  {
+    "text": "into",
+    "start": 36.24,
+    "end": 36.48
+  },
+  {
+    "text": "a",
+    "start": 36.48,
+    "end": 36.56
+  },
+  {
+    "text": "capacity,",
+    "start": 36.56,
+    "end": 37.36
+  },
+  {
+    "text": "the",
+    "start": 37.36,
+    "end": 37.52
+  },
+  {
+    "text": "most",
+    "start": 37.52,
+    "end": 37.76
+  },
+  {
+    "text": "parts",
+    "start": 37.76,
+    "end": 38.08
+  },
+  {
+    "text": "it",
+    "start": 38.08,
+    "end": 38.24
+  },
+  {
+    "text": "can",
+    "start": 38.24,
+    "end": 38.4
+  },
+  {
+    "text": "handle",
+    "start": 38.4,
+    "end": 38.72
+  },
+  {
+    "text": "in",
+    "start": 38.72,
+    "end": 38.8
+  },
+  {
+    "text": "an",
+    "start": 38.8,
+    "end": 39.04
+  },
+  {
+    "text": "hour.",
+    "start": 39.04,
+    "end": 39.6
+  },
+  {
+    "text": "There",
+    "start": 39.6,
+    "end": 39.84
+  },
+  {
+    "text": "are",
+    "start": 39.84,
+    "end": 40
+  },
+  {
+    "text": "3,600",
+    "start": 40,
+    "end": 41.04
+  },
+  {
+    "text": "seconds",
+    "start": 41.04,
+    "end": 41.44
+  },
+  {
+    "text": "in",
+    "start": 41.44,
+    "end": 41.52
+  },
+  {
+    "text": "an",
+    "start": 41.52,
+    "end": 41.68
+  },
+  {
+    "text": "hour.",
+    "start": 41.68,
+    "end": 42.24
+  },
+  {
+    "text": "Cutting",
+    "start": 42.24,
+    "end": 42.64
+  },
+  {
+    "text": "at",
+    "start": 42.64,
+    "end": 42.8
+  },
+  {
+    "text": "30",
+    "start": 42.8,
+    "end": 43.12
+  },
+  {
+    "text": "seconds",
+    "start": 43.12,
+    "end": 43.44
+  },
+  {
+    "text": "apart",
+    "start": 43.44,
+    "end": 43.92
+  },
+  {
+    "text": "gives",
+    "start": 43.92,
+    "end": 44.24
+  },
+  {
+    "text": "a",
+    "start": 44.24,
+    "end": 44.32
+  },
+  {
+    "text": "capacity",
+    "start": 44.32,
+    "end": 44.8
+  },
+  {
+    "text": "of",
+    "start": 44.8,
+    "end": 44.96
+  },
+  {
+    "text": "120",
+    "start": 44.96,
+    "end": 45.76
+  },
+  {
+    "text": "parts",
+    "start": 45.76,
+    "end": 46.08
+  },
+  {
+    "text": "an",
+    "start": 46.08,
+    "end": 46.24
+  },
+  {
+    "text": "hour.",
+    "start": 46.24,
+    "end": 46.8
+  },
+  {
+    "text": "Drilling",
+    "start": 46.8,
+    "end": 47.28
+  },
+  {
+    "text": "at",
+    "start": 47.28,
+    "end": 47.44
+  },
+  {
+    "text": "60",
+    "start": 47.44,
+    "end": 47.84
+  },
+  {
+    "text": "seconds",
+    "start": 47.84,
+    "end": 48.24
+  },
+  {
+    "text": "gives",
+    "start": 48.24,
+    "end": 48.56
+  },
+  {
+    "text": "60",
+    "start": 48.56,
+    "end": 49.04
+  },
+  {
+    "text": "an",
+    "start": 49.04,
+    "end": 49.2
+  },
+  {
+    "text": "hour.",
+    "start": 49.2,
+    "end": 49.68
+  },
+  {
+    "text": "Painting",
+    "start": 49.68,
+    "end": 50.08
+  },
+  {
+    "text": "at",
+    "start": 50.08,
+    "end": 50.24
+  },
+  {
+    "text": "40",
+    "start": 50.24,
+    "end": 50.56
+  },
+  {
+    "text": "seconds",
+    "start": 50.56,
+    "end": 50.96
+  },
+  {
+    "text": "gives",
+    "start": 50.96,
+    "end": 51.28
+  },
+  {
+    "text": "90",
+    "start": 51.28,
+    "end": 51.76
+  },
+  {
+    "text": "an",
+    "start": 51.76,
+    "end": 51.92
+  },
+  {
+    "text": "hour.",
+    "start": 51.92,
+    "end": 52.64
+  },
+  {
+    "text": "So",
+    "start": 52.64,
+    "end": 52.88
+  },
+  {
+    "text": "what's",
+    "start": 52.96,
+    "end": 53.36
+  },
+  {
+    "text": "the",
+    "start": 53.36,
+    "end": 53.52
+  },
+  {
+    "text": "most",
+    "start": 53.52,
+    "end": 53.84
+  },
+  {
+    "text": "the",
+    "start": 53.84,
+    "end": 53.92
+  },
+  {
+    "text": "line",
+    "start": 53.92,
+    "end": 54.24
+  },
+  {
+    "text": "can",
+    "start": 54.24,
+    "end": 54.4
+  },
+  {
+    "text": "finish",
+    "start": 54.4,
+    "end": 54.72
+  },
+  {
+    "text": "each",
+    "start": 54.72,
+    "end": 54.96
+  },
+  {
+    "text": "hour?",
+    "start": 54.96,
+    "end": 55.52
+  },
+  {
+    "text": "Cutting",
+    "start": 55.52,
+    "end": 56.08
+  },
+  {
+    "text": "could",
+    "start": 56.08,
+    "end": 56.24
+  },
+  {
+    "text": "handle",
+    "start": 56.24,
+    "end": 56.48
+  },
+  {
+    "text": "120,",
+    "start": 56.48,
+    "end": 57.52
+  },
+  {
+    "text": "but",
+    "start": 57.52,
+    "end": 57.76
+  },
+  {
+    "text": "drilling",
+    "start": 57.76,
+    "end": 58.32
+  },
+  {
+    "text": "can",
+    "start": 58.32,
+    "end": 58.48
+  },
+  {
+    "text": "only",
+    "start": 58.48,
+    "end": 58.72
+  },
+  {
+    "text": "take",
+    "start": 58.72,
+    "end": 58.88
+  },
+  {
+    "text": "60",
+    "start": 58.88,
+    "end": 59.36
+  },
+  {
+    "text": "of",
+    "start": 59.36,
+    "end": 59.44
+  },
+  {
+    "text": "them.",
+    "start": 59.44,
+    "end": 59.84
+  },
+  {
+    "text": "And",
+    "start": 60.01,
+    "end": 60.09
+  },
+  {
+    "text": "painting",
+    "start": 60.25,
+    "end": 60.65
+  },
+  {
+    "text": "can",
+    "start": 60.65,
+    "end": 60.81
+  },
+  {
+    "text": "only",
+    "start": 60.81,
+    "end": 60.97
+  },
+  {
+    "text": "paint",
+    "start": 60.97,
+    "end": 61.21
+  },
+  {
+    "text": "what",
+    "start": 61.21,
+    "end": 61.37
+  },
+  {
+    "text": "drilling",
+    "start": 61.37,
+    "end": 61.77
+  },
+  {
+    "text": "sends",
+    "start": 61.77,
+    "end": 62.09
+  },
+  {
+    "text": "it,",
+    "start": 62.09,
+    "end": 62.33
+  },
+  {
+    "text": "which",
+    "start": 62.33,
+    "end": 62.49
+  },
+  {
+    "text": "is",
+    "start": 62.49,
+    "end": 62.65
+  },
+  {
+    "text": "60.",
+    "start": 62.65,
+    "end": 63.29
+  },
+  {
+    "text": "So",
+    "start": 63.29,
+    "end": 63.53
+  },
+  {
+    "text": "the",
+    "start": 63.53,
+    "end": 63.61
+  },
+  {
+    "text": "line",
+    "start": 63.61,
+    "end": 63.93
+  },
+  {
+    "text": "tops",
+    "start": 63.93,
+    "end": 64.33
+  },
+  {
+    "text": "out",
+    "start": 64.33,
+    "end": 64.49
+  },
+  {
+    "text": "at",
+    "start": 64.49,
+    "end": 64.65
+  },
+  {
+    "text": "60",
+    "start": 64.65,
+    "end": 64.97
+  },
+  {
+    "text": "parts",
+    "start": 64.97,
+    "end": 65.29
+  },
+  {
+    "text": "an",
+    "start": 65.29,
+    "end": 65.45
+  },
+  {
+    "text": "hour.",
+    "start": 65.45,
+    "end": 66.09
+  },
+  {
+    "text": "In",
+    "start": 66.09,
+    "end": 66.33
+  },
+  {
+    "text": "this",
+    "start": 66.33,
+    "end": 66.49
+  },
+  {
+    "text": "example,",
+    "start": 66.49,
+    "end": 67.13
+  },
+  {
+    "text": "the",
+    "start": 67.13,
+    "end": 67.29
+  },
+  {
+    "text": "lowest",
+    "start": 67.29,
+    "end": 67.85
+  },
+  {
+    "text": "station",
+    "start": 67.85,
+    "end": 68.25
+  },
+  {
+    "text": "capacity",
+    "start": 68.25,
+    "end": 68.81
+  },
+  {
+    "text": "sets",
+    "start": 68.81,
+    "end": 69.05
+  },
+  {
+    "text": "the",
+    "start": 69.05,
+    "end": 69.21
+  },
+  {
+    "text": "line's",
+    "start": 69.21,
+    "end": 69.69
+  },
+  {
+    "text": "maximum",
+    "start": 69.69,
+    "end": 70.09
+  },
+  {
+    "text": "sustained",
+    "start": 70.17,
+    "end": 70.73
+  },
+  {
+    "text": "output.",
+    "start": 70.73,
+    "end": 71.45
+  },
+  {
+    "text": "Not",
+    "start": 71.45,
+    "end": 71.69
+  },
+  {
+    "text": "the",
+    "start": 71.69,
+    "end": 71.85
+  },
+  {
+    "text": "average",
+    "start": 71.85,
+    "end": 72.17
+  },
+  {
+    "text": "of",
+    "start": 72.17,
+    "end": 72.25
+  },
+  {
+    "text": "the",
+    "start": 72.25,
+    "end": 72.41
+  },
+  {
+    "text": "three,",
+    "start": 72.41,
+    "end": 72.97
+  },
+  {
+    "text": "the",
+    "start": 72.97,
+    "end": 73.13
+  },
+  {
+    "text": "lowest.",
+    "start": 73.13,
+    "end": 73.93
+  },
+  {
+    "text": "Engineers",
+    "start": 73.93,
+    "end": 74.49
+  },
+  {
+    "text": "call",
+    "start": 74.49,
+    "end": 74.73
+  },
+  {
+    "text": "that",
+    "start": 74.73,
+    "end": 74.89
+  },
+  {
+    "text": "station",
+    "start": 74.89,
+    "end": 75.21
+  },
+  {
+    "text": "the",
+    "start": 75.21,
+    "end": 75.29
+  },
+  {
+    "text": "bottleneck.",
+    "start": 75.29,
+    "end": 76.33
+  },
+  {
+    "text": "The",
+    "start": 76.33,
+    "end": 76.49
+  },
+  {
+    "text": "name",
+    "start": 76.49,
+    "end": 76.81
+  },
+  {
+    "text": "comes",
+    "start": 76.81,
+    "end": 77.05
+  },
+  {
+    "text": "from",
+    "start": 77.05,
+    "end": 77.21
+  },
+  {
+    "text": "an",
+    "start": 77.21,
+    "end": 77.37
+  },
+  {
+    "text": "ordinary",
+    "start": 77.37,
+    "end": 77.85
+  },
+  {
+    "text": "bottle.",
+    "start": 77.85,
+    "end": 78.49
+  },
+  {
+    "text": "Think",
+    "start": 78.49,
+    "end": 78.81
+  },
+  {
+    "text": "of",
+    "start": 78.81,
+    "end": 78.97
+  },
+  {
+    "text": "water",
+    "start": 78.97,
+    "end": 79.29
+  },
+  {
+    "text": "pouring",
+    "start": 79.29,
+    "end": 79.69
+  },
+  {
+    "text": "through",
+    "start": 79.69,
+    "end": 79.93
+  },
+  {
+    "text": "a",
+    "start": 79.93,
+    "end": 80.01
+  },
+  {
+    "text": "bottle's",
+    "start": 80.01,
+    "end": 80.49
+  },
+  {
+    "text": "narrow",
+    "start": 80.49,
+    "end": 80.89
+  },
+  {
+    "text": "neck.",
+    "start": 80.89,
+    "end": 81.53
+  },
+  {
+    "text": "The",
+    "start": 81.53,
+    "end": 81.69
+  },
+  {
+    "text": "bottle",
+    "start": 81.69,
+    "end": 82.09
+  },
+  {
+    "text": "can",
+    "start": 82.09,
+    "end": 82.25
+  },
+  {
+    "text": "hold",
+    "start": 82.25,
+    "end": 82.49
+  },
+  {
+    "text": "a",
+    "start": 82.49,
+    "end": 82.57
+  },
+  {
+    "text": "lot",
+    "start": 82.57,
+    "end": 82.73
+  },
+  {
+    "text": "of",
+    "start": 82.73,
+    "end": 82.89
+  },
+  {
+    "text": "water,",
+    "start": 82.89,
+    "end": 83.37
+  },
+  {
+    "text": "but",
+    "start": 83.37,
+    "end": 83.53
+  },
+  {
+    "text": "all",
+    "start": 83.53,
+    "end": 83.69
+  },
+  {
+    "text": "of",
+    "start": 83.69,
+    "end": 83.85
+  },
+  {
+    "text": "it",
+    "start": 83.85,
+    "end": 84.09
+  },
+  {
+    "text": "still",
+    "start": 84.09,
+    "end": 84.33
+  },
+  {
+    "text": "has",
+    "start": 84.33,
+    "end": 84.57
+  },
+  {
+    "text": "to",
+    "start": 84.57,
+    "end": 84.73
+  },
+  {
+    "text": "pass",
+    "start": 84.73,
+    "end": 84.97
+  },
+  {
+    "text": "through",
+    "start": 84.97,
+    "end": 85.29
+  },
+  {
+    "text": "that",
+    "start": 85.29,
+    "end": 85.45
+  },
+  {
+    "text": "opening.",
+    "start": 85.45,
+    "end": 86.25
+  },
+  {
+    "text": "Here,",
+    "start": 86.25,
+    "end": 86.73
+  },
+  {
+    "text": "every",
+    "start": 86.73,
+    "end": 87.05
+  },
+  {
+    "text": "part",
+    "start": 87.05,
+    "end": 87.37
+  },
+  {
+    "text": "has",
+    "start": 87.37,
+    "end": 87.53
+  },
+  {
+    "text": "to",
+    "start": 87.53,
+    "end": 87.69
+  },
+  {
+    "text": "pass",
+    "start": 87.69,
+    "end": 87.85
+  },
+  {
+    "text": "through",
+    "start": 87.85,
+    "end": 88.09
+  },
+  {
+    "text": "the",
+    "start": 88.09,
+    "end": 88.25
+  },
+  {
+    "text": "drill.",
+    "start": 88.25,
+    "end": 89.05
+  },
+  {
+    "text": "Now,",
+    "start": 89.05,
+    "end": 89.45
+  },
+  {
+    "text": "back",
+    "start": 89.45,
+    "end": 89.69
+  },
+  {
+    "text": "to",
+    "start": 89.69,
+    "end": 89.85
+  },
+  {
+    "text": "the",
+    "start": 89.85,
+    "end": 89.93
+  },
+  {
+    "text": "upgrade.",
+    "start": 89.93,
+    "end": 90.73
+  },
+  {
+    "text": "The",
+    "start": 90.73,
+    "end": 90.89
+  },
+  {
+    "text": "new",
+    "start": 90.89,
+    "end": 91.13
+  },
+  {
+    "text": "cutter",
+    "start": 91.13,
+    "end": 91.69
+  },
+  {
+    "text": "takes",
+    "start": 91.69,
+    "end": 91.93
+  },
+  {
+    "text": "fifteen",
+    "start": 91.93,
+    "end": 92.33
+  },
+  {
+    "text": "seconds",
+    "start": 92.33,
+    "end": 92.73
+  },
+  {
+    "text": "per",
+    "start": 92.73,
+    "end": 92.97
+  },
+  {
+    "text": "part,",
+    "start": 92.97,
+    "end": 93.29
+  },
+  {
+    "text": "instead",
+    "start": 93.29,
+    "end": 93.61
+  },
+  {
+    "text": "of",
+    "start": 93.61,
+    "end": 93.77
+  },
+  {
+    "text": "thirty.",
+    "start": 93.77,
+    "end": 94.41
+  },
+  {
+    "text": "That's",
+    "start": 94.41,
+    "end": 94.73
+  },
+  {
+    "text": "a",
+    "start": 94.73,
+    "end": 94.81
+  },
+  {
+    "text": "capacity",
+    "start": 94.81,
+    "end": 95.29
+  },
+  {
+    "text": "of",
+    "start": 95.29,
+    "end": 95.45
+  },
+  {
+    "text": "two",
+    "start": 95.45,
+    "end": 95.61
+  },
+  {
+    "text": "hundred",
+    "start": 95.69,
+    "end": 95.85
+  },
+  {
+    "text": "forty",
+    "start": 95.93,
+    "end": 96.25
+  },
+  {
+    "text": "parts",
+    "start": 96.25,
+    "end": 96.57
+  },
+  {
+    "text": "an",
+    "start": 96.57,
+    "end": 96.73
+  },
+  {
+    "text": "hour,",
+    "start": 96.73,
+    "end": 97.29
+  },
+  {
+    "text": "but",
+    "start": 97.29,
+    "end": 97.53
+  },
+  {
+    "text": "the",
+    "start": 97.53,
+    "end": 97.69
+  },
+  {
+    "text": "drill",
+    "start": 97.69,
+    "end": 98.17
+  },
+  {
+    "text": "can",
+    "start": 98.17,
+    "end": 98.41
+  },
+  {
+    "text": "still",
+    "start": 98.41,
+    "end": 98.65
+  },
+  {
+    "text": "handle",
+    "start": 98.65,
+    "end": 99.05
+  },
+  {
+    "text": "only",
+    "start": 99.05,
+    "end": 99.29
+  },
+  {
+    "text": "sixty.",
+    "start": 99.29,
+    "end": 100.01
+  },
+  {
+    "text": "So",
+    "start": 100.01,
+    "end": 100.25
+  },
+  {
+    "text": "the",
+    "start": 100.25,
+    "end": 100.41
+  },
+  {
+    "text": "line's",
+    "start": 100.41,
+    "end": 100.89
+  },
+  {
+    "text": "maximum",
+    "start": 100.89,
+    "end": 101.45
+  },
+  {
+    "text": "is",
+    "start": 101.45,
+    "end": 101.61
+  },
+  {
+    "text": "the",
+    "start": 101.61,
+    "end": 101.77
+  },
+  {
+    "text": "minimum",
+    "start": 101.77,
+    "end": 102.09
+  },
+  {
+    "text": "of",
+    "start": 102.09,
+    "end": 102.25
+  },
+  {
+    "text": "240,",
+    "start": 102.25,
+    "end": 103.37
+  },
+  {
+    "text": "60,",
+    "start": 103.37,
+    "end": 103.85
+  },
+  {
+    "text": "and",
+    "start": 103.85,
+    "end": 104.09
+  },
+  {
+    "text": "90,",
+    "start": 104.09,
+    "end": 104.89
+  },
+  {
+    "text": "still",
+    "start": 104.89,
+    "end": 105.29
+  },
+  {
+    "text": "60",
+    "start": 105.29,
+    "end": 105.77
+  },
+  {
+    "text": "finished",
+    "start": 105.77,
+    "end": 106.17
+  },
+  {
+    "text": "parts",
+    "start": 106.17,
+    "end": 106.49
+  },
+  {
+    "text": "an",
+    "start": 106.49,
+    "end": 106.65
+  },
+  {
+    "text": "hour.",
+    "start": 106.65,
+    "end": 107.13
+  },
+  {
+    "text": "So",
+    "start": 107.13,
+    "end": 107.29
+  },
+  {
+    "text": "what",
+    "start": 107.37,
+    "end": 107.61
+  },
+  {
+    "text": "happens",
+    "start": 107.61,
+    "end": 107.93
+  },
+  {
+    "text": "to",
+    "start": 107.93,
+    "end": 108.01
+  },
+  {
+    "text": "everything",
+    "start": 108.01,
+    "end": 108.33
+  },
+  {
+    "text": "the",
+    "start": 108.33,
+    "end": 108.49
+  },
+  {
+    "text": "faster",
+    "start": 108.49,
+    "end": 108.89
+  },
+  {
+    "text": "cutter",
+    "start": 108.89,
+    "end": 109.37
+  },
+  {
+    "text": "makes?",
+    "start": 109.37,
+    "end": 110.01
+  },
+  {
+    "text": "If",
+    "start": 110.01,
+    "end": 110.17
+  },
+  {
+    "text": "we",
+    "start": 110.17,
+    "end": 110.33
+  },
+  {
+    "text": "feed",
+    "start": 110.33,
+    "end": 110.65
+  },
+  {
+    "text": "the",
+    "start": 110.65,
+    "end": 110.73
+  },
+  {
+    "text": "new",
+    "start": 110.73,
+    "end": 110.97
+  },
+  {
+    "text": "cutter",
+    "start": 110.97,
+    "end": 111.37
+  },
+  {
+    "text": "enough",
+    "start": 111.37,
+    "end": 111.69
+  },
+  {
+    "text": "material",
+    "start": 111.69,
+    "end": 112.09
+  },
+  {
+    "text": "to",
+    "start": 112.09,
+    "end": 112.25
+  },
+  {
+    "text": "run",
+    "start": 112.25,
+    "end": 112.49
+  },
+  {
+    "text": "flat",
+    "start": 112.49,
+    "end": 112.81
+  },
+  {
+    "text": "out,",
+    "start": 112.81,
+    "end": 113.13
+  },
+  {
+    "text": "and",
+    "start": 113.13,
+    "end": 113.29
+  },
+  {
+    "text": "there's",
+    "start": 113.29,
+    "end": 113.53
+  },
+  {
+    "text": "room",
+    "start": 113.53,
+    "end": 113.77
+  },
+  {
+    "text": "to",
+    "start": 113.77,
+    "end": 113.85
+  },
+  {
+    "text": "store",
+    "start": 113.85,
+    "end": 114.17
+  },
+  {
+    "text": "everything",
+    "start": 114.17,
+    "end": 114.57
+  },
+  {
+    "text": "it",
+    "start": 114.57,
+    "end": 114.73
+  },
+  {
+    "text": "cuts,",
+    "start": 114.73,
+    "end": 115.37
+  },
+  {
+    "text": "it",
+    "start": 115.37,
+    "end": 115.61
+  },
+  {
+    "text": "sends",
+    "start": 115.61,
+    "end": 116.01
+  },
+  {
+    "text": "two",
+    "start": 116.01,
+    "end": 116.17
+  },
+  {
+    "text": "hundred",
+    "start": 116.17,
+    "end": 116.33
+  },
+  {
+    "text": "forty",
+    "start": 116.41,
+    "end": 116.65
+  },
+  {
+    "text": "parts",
+    "start": 116.81,
+    "end": 117.05
+  },
+  {
+    "text": "an",
+    "start": 117.05,
+    "end": 117.21
+  },
+  {
+    "text": "hour",
+    "start": 117.21,
+    "end": 117.45
+  },
+  {
+    "text": "toward",
+    "start": 117.45,
+    "end": 117.77
+  },
+  {
+    "text": "a",
+    "start": 117.77,
+    "end": 117.93
+  },
+  {
+    "text": "drill",
+    "start": 117.93,
+    "end": 118.25
+  },
+  {
+    "text": "that",
+    "start": 118.25,
+    "end": 118.41
+  },
+  {
+    "text": "can",
+    "start": 118.41,
+    "end": 118.57
+  },
+  {
+    "text": "handle",
+    "start": 118.57,
+    "end": 118.89
+  },
+  {
+    "text": "only",
+    "start": 118.89,
+    "end": 119.13
+  },
+  {
+    "text": "sixty.",
+    "start": 119.13,
+    "end": 119.93
+  },
+  {
+    "text": "That's",
+    "start": 120.1,
+    "end": 120.42
+  },
+  {
+    "text": "a",
+    "start": 120.42,
+    "end": 120.5
+  },
+  {
+    "text": "net",
+    "start": 120.5,
+    "end": 120.66
+  },
+  {
+    "text": "buildup",
+    "start": 120.66,
+    "end": 121.22
+  },
+  {
+    "text": "of",
+    "start": 121.22,
+    "end": 121.3
+  },
+  {
+    "text": "about",
+    "start": 121.3,
+    "end": 121.54
+  },
+  {
+    "text": "180",
+    "start": 121.54,
+    "end": 122.26
+  },
+  {
+    "text": "unfinished",
+    "start": 122.26,
+    "end": 122.9
+  },
+  {
+    "text": "parts",
+    "start": 122.9,
+    "end": 123.14
+  },
+  {
+    "text": "an",
+    "start": 123.14,
+    "end": 123.3
+  },
+  {
+    "text": "hour,",
+    "start": 123.3,
+    "end": 123.78
+  },
+  {
+    "text": "or",
+    "start": 123.78,
+    "end": 124.02
+  },
+  {
+    "text": "about",
+    "start": 124.02,
+    "end": 124.26
+  },
+  {
+    "text": "1440",
+    "start": 124.26,
+    "end": 125.46
+  },
+  {
+    "text": "over",
+    "start": 125.46,
+    "end": 125.7
+  },
+  {
+    "text": "an",
+    "start": 125.7,
+    "end": 125.86
+  },
+  {
+    "text": "eight",
+    "start": 125.86,
+    "end": 126.02
+  },
+  {
+    "text": "hour",
+    "start": 126.1,
+    "end": 126.34
+  },
+  {
+    "text": "shift",
+    "start": 126.34,
+    "end": 126.66
+  },
+  {
+    "text": "at",
+    "start": 126.66,
+    "end": 126.74
+  },
+  {
+    "text": "those",
+    "start": 126.74,
+    "end": 126.98
+  },
+  {
+    "text": "rates.",
+    "start": 126.98,
+    "end": 127.7
+  },
+  {
+    "text": "Those",
+    "start": 127.7,
+    "end": 128.02
+  },
+  {
+    "text": "parts",
+    "start": 128.02,
+    "end": 128.42
+  },
+  {
+    "text": "take",
+    "start": 128.42,
+    "end": 128.74
+  },
+  {
+    "text": "up",
+    "start": 128.74,
+    "end": 128.9
+  },
+  {
+    "text": "space",
+    "start": 128.9,
+    "end": 129.3
+  },
+  {
+    "text": "and",
+    "start": 129.3,
+    "end": 129.54
+  },
+  {
+    "text": "tie",
+    "start": 129.54,
+    "end": 129.86
+  },
+  {
+    "text": "up",
+    "start": 129.86,
+    "end": 130.02
+  },
+  {
+    "text": "money.",
+    "start": 130.02,
+    "end": 130.66
+  },
+  {
+    "text": "But",
+    "start": 130.66,
+    "end": 130.82
+  },
+  {
+    "text": "if",
+    "start": 130.82,
+    "end": 130.98
+  },
+  {
+    "text": "we",
+    "start": 130.98,
+    "end": 131.14
+  },
+  {
+    "text": "release",
+    "start": 131.14,
+    "end": 131.46
+  },
+  {
+    "text": "work",
+    "start": 131.46,
+    "end": 131.7
+  },
+  {
+    "text": "at",
+    "start": 131.7,
+    "end": 131.78
+  },
+  {
+    "text": "the",
+    "start": 131.78,
+    "end": 131.94
+  },
+  {
+    "text": "drill's",
+    "start": 131.94,
+    "end": 132.5
+  },
+  {
+    "text": "pace,",
+    "start": 132.5,
+    "end": 132.9
+  },
+  {
+    "text": "that",
+    "start": 132.9,
+    "end": 133.06
+  },
+  {
+    "text": "pile",
+    "start": 133.06,
+    "end": 133.46
+  },
+  {
+    "text": "doesn't",
+    "start": 133.46,
+    "end": 133.7
+  },
+  {
+    "text": "have",
+    "start": 133.7,
+    "end": 133.86
+  },
+  {
+    "text": "to",
+    "start": 133.86,
+    "end": 134.02
+  },
+  {
+    "text": "build",
+    "start": 134.02,
+    "end": 134.34
+  },
+  {
+    "text": "up.",
+    "start": 134.34,
+    "end": 134.82
+  },
+  {
+    "text": "Now",
+    "start": 134.82,
+    "end": 135.06
+  },
+  {
+    "text": "go",
+    "start": 135.14,
+    "end": 135.38
+  },
+  {
+    "text": "back",
+    "start": 135.38,
+    "end": 135.54
+  },
+  {
+    "text": "to",
+    "start": 135.54,
+    "end": 135.7
+  },
+  {
+    "text": "the",
+    "start": 135.7,
+    "end": 135.78
+  },
+  {
+    "text": "original",
+    "start": 135.78,
+    "end": 136.18
+  },
+  {
+    "text": "line",
+    "start": 136.18,
+    "end": 136.66
+  },
+  {
+    "text": "with",
+    "start": 136.66,
+    "end": 136.82
+  },
+  {
+    "text": "the",
+    "start": 136.82,
+    "end": 136.9
+  },
+  {
+    "text": "old",
+    "start": 136.9,
+    "end": 137.14
+  },
+  {
+    "text": "cutter",
+    "start": 137.14,
+    "end": 137.54
+  },
+  {
+    "text": "and",
+    "start": 137.62,
+    "end": 137.78
+  },
+  {
+    "text": "paste",
+    "start": 137.78,
+    "end": 138.18
+  },
+  {
+    "text": "the",
+    "start": 138.18,
+    "end": 138.26
+  },
+  {
+    "text": "work",
+    "start": 138.26,
+    "end": 138.5
+  },
+  {
+    "text": "at",
+    "start": 138.5,
+    "end": 138.66
+  },
+  {
+    "text": "60",
+    "start": 138.66,
+    "end": 139.06
+  },
+  {
+    "text": "parts",
+    "start": 139.06,
+    "end": 139.38
+  },
+  {
+    "text": "an",
+    "start": 139.38,
+    "end": 139.54
+  },
+  {
+    "text": "hour.",
+    "start": 139.54,
+    "end": 140.02
+  },
+  {
+    "text": "To",
+    "start": 140.02,
+    "end": 140.26
+  },
+  {
+    "text": "make",
+    "start": 140.26,
+    "end": 140.42
+  },
+  {
+    "text": "60",
+    "start": 140.42,
+    "end": 140.9
+  },
+  {
+    "text": "parts,",
+    "start": 140.9,
+    "end": 141.3
+  },
+  {
+    "text": "the",
+    "start": 141.3,
+    "end": 141.46
+  },
+  {
+    "text": "cutter",
+    "start": 141.46,
+    "end": 141.86
+  },
+  {
+    "text": "needs",
+    "start": 141.86,
+    "end": 142.1
+  },
+  {
+    "text": "30",
+    "start": 142.1,
+    "end": 142.42
+  },
+  {
+    "text": "minutes",
+    "start": 142.42,
+    "end": 142.66
+  },
+  {
+    "text": "of",
+    "start": 142.66,
+    "end": 142.74
+  },
+  {
+    "text": "cutting,",
+    "start": 142.74,
+    "end": 143.3
+  },
+  {
+    "text": "so",
+    "start": 143.3,
+    "end": 143.46
+  },
+  {
+    "text": "it's",
+    "start": 143.46,
+    "end": 143.7
+  },
+  {
+    "text": "busy",
+    "start": 143.7,
+    "end": 144.1
+  },
+  {
+    "text": "50%",
+    "start": 144.1,
+    "end": 144.58
+  },
+  {
+    "text": "of",
+    "start": 144.74,
+    "end": 144.82
+  },
+  {
+    "text": "the",
+    "start": 144.82,
+    "end": 145.06
+  },
+  {
+    "text": "time.",
+    "start": 145.06,
+    "end": 145.54
+  },
+  {
+    "text": "The",
+    "start": 145.54,
+    "end": 145.78
+  },
+  {
+    "text": "drill",
+    "start": 145.78,
+    "end": 146.26
+  },
+  {
+    "text": "needs",
+    "start": 146.26,
+    "end": 146.58
+  },
+  {
+    "text": "60",
+    "start": 146.58,
+    "end": 146.98
+  },
+  {
+    "text": "seconds",
+    "start": 146.98,
+    "end": 147.3
+  },
+  {
+    "text": "for",
+    "start": 147.3,
+    "end": 147.46
+  },
+  {
+    "text": "every",
+    "start": 147.46,
+    "end": 147.7
+  },
+  {
+    "text": "part,",
+    "start": 147.7,
+    "end": 148.1
+  },
+  {
+    "text": "which",
+    "start": 148.1,
+    "end": 148.26
+  },
+  {
+    "text": "fills",
+    "start": 148.26,
+    "end": 148.66
+  },
+  {
+    "text": "the",
+    "start": 148.66,
+    "end": 148.74
+  },
+  {
+    "text": "whole",
+    "start": 148.74,
+    "end": 149.06
+  },
+  {
+    "text": "hour.",
+    "start": 149.06,
+    "end": 149.7
+  },
+  {
+    "text": "In",
+    "start": 149.7,
+    "end": 149.86
+  },
+  {
+    "text": "this",
+    "start": 149.86,
+    "end": 150.18
+  },
+  {
+    "text": "ideal,",
+    "start": 150.18,
+    "end": 150.74
+  },
+  {
+    "text": "fully",
+    "start": 150.74,
+    "end": 151.14
+  },
+  {
+    "text": "supplied",
+    "start": 151.14,
+    "end": 151.62
+  },
+  {
+    "text": "example,",
+    "start": 151.62,
+    "end": 152.1
+  },
+  {
+    "text": "it's",
+    "start": 152.1,
+    "end": 152.34
+  },
+  {
+    "text": "busy",
+    "start": 152.34,
+    "end": 152.74
+  },
+  {
+    "text": "100%",
+    "start": 152.74,
+    "end": 153.46
+  },
+  {
+    "text": "of",
+    "start": 153.62,
+    "end": 153.7
+  },
+  {
+    "text": "the",
+    "start": 153.7,
+    "end": 153.94
+  },
+  {
+    "text": "time.",
+    "start": 153.94,
+    "end": 154.5
+  },
+  {
+    "text": "The",
+    "start": 154.5,
+    "end": 154.66
+  },
+  {
+    "text": "paint",
+    "start": 154.66,
+    "end": 155.14
+  },
+  {
+    "text": "station",
+    "start": 155.14,
+    "end": 155.54
+  },
+  {
+    "text": "needs",
+    "start": 155.54,
+    "end": 155.86
+  },
+  {
+    "text": "40",
+    "start": 155.86,
+    "end": 156.18
+  },
+  {
+    "text": "minutes,",
+    "start": 156.18,
+    "end": 156.58
+  },
+  {
+    "text": "so",
+    "start": 156.58,
+    "end": 156.82
+  },
+  {
+    "text": "it's",
+    "start": 156.82,
+    "end": 156.98
+  },
+  {
+    "text": "busy",
+    "start": 156.98,
+    "end": 157.38
+  },
+  {
+    "text": "about",
+    "start": 157.38,
+    "end": 157.62
+  },
+  {
+    "text": "67%.",
+    "start": 157.62,
+    "end": 159.06
+  },
+  {
+    "text": "And",
+    "start": 159.06,
+    "end": 159.3
+  },
+  {
+    "text": "the",
+    "start": 159.3,
+    "end": 159.38
+  },
+  {
+    "text": "new",
+    "start": 159.38,
+    "end": 159.62
+  },
+  {
+    "text": "faster",
+    "start": 159.7,
+    "end": 160.18
+  },
+  {
+    "text": "cutter,",
+    "start": 160.18,
+    "end": 160.82
+  },
+  {
+    "text": "it",
+    "start": 160.82,
+    "end": 160.98
+  },
+  {
+    "text": "would",
+    "start": 160.98,
+    "end": 161.22
+  },
+  {
+    "text": "need",
+    "start": 161.22,
+    "end": 161.46
+  },
+  {
+    "text": "only",
+    "start": 161.46,
+    "end": 161.7
+  },
+  {
+    "text": "15",
+    "start": 161.7,
+    "end": 162.18
+  },
+  {
+    "text": "minutes",
+    "start": 162.18,
+    "end": 162.5
+  },
+  {
+    "text": "an",
+    "start": 162.5,
+    "end": 162.66
+  },
+  {
+    "text": "hour,",
+    "start": 162.66,
+    "end": 163.22
+  },
+  {
+    "text": "25%",
+    "start": 163.22,
+    "end": 163.94
+  },
+  {
+    "text": "of",
+    "start": 164.02,
+    "end": 164.18
+  },
+  {
+    "text": "its",
+    "start": 164.18,
+    "end": 164.34
+  },
+  {
+    "text": "time",
+    "start": 164.34,
+    "end": 164.58
+  },
+  {
+    "text": "to",
+    "start": 164.66,
+    "end": 164.9
+  },
+  {
+    "text": "supply",
+    "start": 164.9,
+    "end": 165.3
+  },
+  {
+    "text": "the",
+    "start": 165.3,
+    "end": 165.46
+  },
+  {
+    "text": "same",
+    "start": 165.46,
+    "end": 165.78
+  },
+  {
+    "text": "60",
+    "start": 165.78,
+    "end": 166.42
+  },
+  {
+    "text": "parts.",
+    "start": 166.42,
+    "end": 167.22
+  },
+  {
+    "text": "Now",
+    "start": 167.22,
+    "end": 167.46
+  },
+  {
+    "text": "picture",
+    "start": 167.54,
+    "end": 168.1
+  },
+  {
+    "text": "a",
+    "start": 168.1,
+    "end": 168.18
+  },
+  {
+    "text": "different",
+    "start": 168.18,
+    "end": 168.5
+  },
+  {
+    "text": "choice.",
+    "start": 168.5,
+    "end": 169.06
+  },
+  {
+    "text": "Instead",
+    "start": 169.06,
+    "end": 169.38
+  },
+  {
+    "text": "of",
+    "start": 169.38,
+    "end": 169.54
+  },
+  {
+    "text": "buying",
+    "start": 169.54,
+    "end": 169.86
+  },
+  {
+    "text": "the",
+    "start": 169.86,
+    "end": 170.02
+  },
+  {
+    "text": "faster",
+    "start": 170.02,
+    "end": 170.42
+  },
+  {
+    "text": "cutter,",
+    "start": 170.42,
+    "end": 170.98
+  },
+  {
+    "text": "the",
+    "start": 170.98,
+    "end": 171.06
+  },
+  {
+    "text": "factory",
+    "start": 171.06,
+    "end": 171.62
+  },
+  {
+    "text": "doubles",
+    "start": 171.62,
+    "end": 172.02
+  },
+  {
+    "text": "the",
+    "start": 172.02,
+    "end": 172.1
+  },
+  {
+    "text": "drill.",
+    "start": 172.1,
+    "end": 172.82
+  },
+  {
+    "text": "The",
+    "start": 172.82,
+    "end": 172.98
+  },
+  {
+    "text": "original",
+    "start": 172.98,
+    "end": 173.38
+  },
+  {
+    "text": "cutter",
+    "start": 173.38,
+    "end": 173.86
+  },
+  {
+    "text": "is",
+    "start": 173.86,
+    "end": 174.02
+  },
+  {
+    "text": "back",
+    "start": 174.02,
+    "end": 174.18
+  },
+  {
+    "text": "at",
+    "start": 174.18,
+    "end": 174.34
+  },
+  {
+    "text": "120",
+    "start": 174.34,
+    "end": 175.22
+  },
+  {
+    "text": "an",
+    "start": 175.22,
+    "end": 175.38
+  },
+  {
+    "text": "hour.",
+    "start": 175.38,
+    "end": 175.78
+  },
+  {
+    "text": "Dring",
+    "start": 175.78,
+    "end": 176.34
+  },
+  {
+    "text": "drops",
+    "start": 176.34,
+    "end": 176.66
+  },
+  {
+    "text": "from",
+    "start": 176.66,
+    "end": 176.82
+  },
+  {
+    "text": "60",
+    "start": 176.82,
+    "end": 177.22
+  },
+  {
+    "text": "seconds",
+    "start": 177.22,
+    "end": 177.54
+  },
+  {
+    "text": "to",
+    "start": 177.54,
+    "end": 177.78
+  },
+  {
+    "text": "30,",
+    "start": 177.78,
+    "end": 178.34
+  },
+  {
+    "text": "so",
+    "start": 178.34,
+    "end": 178.58
+  },
+  {
+    "text": "its",
+    "start": 178.58,
+    "end": 178.74
+  },
+  {
+    "text": "capacity",
+    "start": 178.74,
+    "end": 179.3
+  },
+  {
+    "text": "rises",
+    "start": 179.3,
+    "end": 179.62
+  },
+  {
+    "text": "to",
+    "start": 179.62,
+    "end": 179.78
+  },
+  {
+    "text": "120.",
+    "start": 179.78,
+    "end": 180.9
+  },
+  {
+    "text": "Painting",
+    "start": 180.9,
+    "end": 181.46
+  },
+  {
+    "text": "stays",
+    "start": 181.46,
+    "end": 181.78
+  },
+  {
+    "text": "at",
+    "start": 181.78,
+    "end": 181.94
+  },
+  {
+    "text": "90.",
+    "start": 181.94,
+    "end": 182.58
+  },
+  {
+    "text": "The",
+    "start": 182.65,
+    "end": 182.81
+  },
+  {
+    "text": "line's",
+    "start": 182.81,
+    "end": 183.29
+  },
+  {
+    "text": "maximum",
+    "start": 183.29,
+    "end": 183.69
+  },
+  {
+    "text": "is",
+    "start": 183.69,
+    "end": 183.85
+  },
+  {
+    "text": "now",
+    "start": 183.85,
+    "end": 184.09
+  },
+  {
+    "text": "90",
+    "start": 184.09,
+    "end": 184.49
+  },
+  {
+    "text": "parts",
+    "start": 184.49,
+    "end": 184.81
+  },
+  {
+    "text": "an",
+    "start": 184.81,
+    "end": 184.89
+  },
+  {
+    "text": "hour,",
+    "start": 184.89,
+    "end": 185.29
+  },
+  {
+    "text": "a",
+    "start": 185.29,
+    "end": 185.45
+  },
+  {
+    "text": "50%",
+    "start": 185.45,
+    "end": 186.01
+  },
+  {
+    "text": "increase.",
+    "start": 186.17,
+    "end": 187.05
+  },
+  {
+    "text": "And",
+    "start": 187.05,
+    "end": 187.29
+  },
+  {
+    "text": "here's",
+    "start": 187.29,
+    "end": 187.69
+  },
+  {
+    "text": "a",
+    "start": 187.69,
+    "end": 187.77
+  },
+  {
+    "text": "useful",
+    "start": 187.77,
+    "end": 188.17
+  },
+  {
+    "text": "detail.",
+    "start": 188.17,
+    "end": 188.81
+  },
+  {
+    "text": "The",
+    "start": 188.81,
+    "end": 188.97
+  },
+  {
+    "text": "drill",
+    "start": 188.97,
+    "end": 189.45
+  },
+  {
+    "text": "only",
+    "start": 189.45,
+    "end": 189.69
+  },
+  {
+    "text": "needs",
+    "start": 189.69,
+    "end": 189.85
+  },
+  {
+    "text": "to",
+    "start": 189.85,
+    "end": 190.01
+  },
+  {
+    "text": "reach",
+    "start": 190.01,
+    "end": 190.25
+  },
+  {
+    "text": "90",
+    "start": 190.25,
+    "end": 190.73
+  },
+  {
+    "text": "an",
+    "start": 190.73,
+    "end": 190.81
+  },
+  {
+    "text": "hour",
+    "start": 190.81,
+    "end": 191.05
+  },
+  {
+    "text": "before",
+    "start": 191.05,
+    "end": 191.37
+  },
+  {
+    "text": "painting",
+    "start": 191.37,
+    "end": 191.77
+  },
+  {
+    "text": "takes",
+    "start": 191.77,
+    "end": 192.09
+  },
+  {
+    "text": "over.",
+    "start": 192.09,
+    "end": 192.49
+  },
+  {
+    "text": "That's",
+    "start": 192.49,
+    "end": 192.73
+  },
+  {
+    "text": "40",
+    "start": 192.73,
+    "end": 193.13
+  },
+  {
+    "text": "seconds",
+    "start": 193.13,
+    "end": 193.53
+  },
+  {
+    "text": "per",
+    "start": 193.53,
+    "end": 193.77
+  },
+  {
+    "text": "part.",
+    "start": 193.77,
+    "end": 194.41
+  },
+  {
+    "text": "Here's",
+    "start": 194.41,
+    "end": 194.81
+  },
+  {
+    "text": "the",
+    "start": 194.81,
+    "end": 194.97
+  },
+  {
+    "text": "same",
+    "start": 194.97,
+    "end": 195.29
+  },
+  {
+    "text": "idea",
+    "start": 195.29,
+    "end": 195.69
+  },
+  {
+    "text": "on",
+    "start": 195.69,
+    "end": 195.93
+  },
+  {
+    "text": "one",
+    "start": 195.93,
+    "end": 196.17
+  },
+  {
+    "text": "graph.",
+    "start": 196.17,
+    "end": 196.81
+  },
+  {
+    "text": "Across",
+    "start": 196.81,
+    "end": 197.29
+  },
+  {
+    "text": "the",
+    "start": 197.29,
+    "end": 197.45
+  },
+  {
+    "text": "bottom",
+    "start": 197.45,
+    "end": 197.77
+  },
+  {
+    "text": "is",
+    "start": 197.77,
+    "end": 197.93
+  },
+  {
+    "text": "the",
+    "start": 197.93,
+    "end": 198.09
+  },
+  {
+    "text": "capacity",
+    "start": 198.09,
+    "end": 198.57
+  },
+  {
+    "text": "of",
+    "start": 198.57,
+    "end": 198.73
+  },
+  {
+    "text": "the",
+    "start": 198.73,
+    "end": 198.81
+  },
+  {
+    "text": "station",
+    "start": 198.81,
+    "end": 199.21
+  },
+  {
+    "text": "we're",
+    "start": 199.29,
+    "end": 199.53
+  },
+  {
+    "text": "changing.",
+    "start": 199.53,
+    "end": 200.25
+  },
+  {
+    "text": "Up",
+    "start": 200.25,
+    "end": 200.49
+  },
+  {
+    "text": "the",
+    "start": 200.49,
+    "end": 200.65
+  },
+  {
+    "text": "side",
+    "start": 200.65,
+    "end": 200.97
+  },
+  {
+    "text": "is",
+    "start": 200.97,
+    "end": 201.13
+  },
+  {
+    "text": "the",
+    "start": 201.13,
+    "end": 201.21
+  },
+  {
+    "text": "line's",
+    "start": 201.21,
+    "end": 201.77
+  },
+  {
+    "text": "maximum",
+    "start": 201.77,
+    "end": 202.25
+  },
+  {
+    "text": "output.",
+    "start": 202.25,
+    "end": 203.05
+  },
+  {
+    "text": "For",
+    "start": 203.05,
+    "end": 203.37
+  },
+  {
+    "text": "each",
+    "start": 203.37,
+    "end": 203.69
+  },
+  {
+    "text": "curve,",
+    "start": 203.69,
+    "end": 204.09
+  },
+  {
+    "text": "the",
+    "start": 204.17,
+    "end": 204.33
+  },
+  {
+    "text": "other",
+    "start": 204.33,
+    "end": 204.49
+  },
+  {
+    "text": "two",
+    "start": 204.49,
+    "end": 204.73
+  },
+  {
+    "text": "stations",
+    "start": 204.73,
+    "end": 205.21
+  },
+  {
+    "text": "stay",
+    "start": 205.21,
+    "end": 205.45
+  },
+  {
+    "text": "at",
+    "start": 205.45,
+    "end": 205.61
+  },
+  {
+    "text": "their",
+    "start": 205.61,
+    "end": 205.77
+  },
+  {
+    "text": "original",
+    "start": 205.77,
+    "end": 206.17
+  },
+  {
+    "text": "capacities.",
+    "start": 206.17,
+    "end": 207.21
+  },
+  {
+    "text": "The",
+    "start": 207.21,
+    "end": 207.29
+  },
+  {
+    "text": "blue",
+    "start": 207.29,
+    "end": 207.61
+  },
+  {
+    "text": "curve",
+    "start": 207.61,
+    "end": 207.93
+  },
+  {
+    "text": "is",
+    "start": 207.93,
+    "end": 208.09
+  },
+  {
+    "text": "the",
+    "start": 208.09,
+    "end": 208.17
+  },
+  {
+    "text": "cutter.",
+    "start": 208.17,
+    "end": 208.73
+  },
+  {
+    "text": "It",
+    "start": 208.73,
+    "end": 208.89
+  },
+  {
+    "text": "rises",
+    "start": 208.89,
+    "end": 209.37
+  },
+  {
+    "text": "until",
+    "start": 209.37,
+    "end": 209.61
+  },
+  {
+    "text": "60,",
+    "start": 209.61,
+    "end": 210.17
+  },
+  {
+    "text": "then",
+    "start": 210.17,
+    "end": 210.41
+  },
+  {
+    "text": "goes",
+    "start": 210.41,
+    "end": 210.65
+  },
+  {
+    "text": "flat.",
+    "start": 210.65,
+    "end": 211.21
+  },
+  {
+    "text": "The",
+    "start": 211.21,
+    "end": 211.37
+  },
+  {
+    "text": "original",
+    "start": 211.37,
+    "end": 211.69
+  },
+  {
+    "text": "cutter",
+    "start": 211.69,
+    "end": 212.17
+  },
+  {
+    "text": "at",
+    "start": 212.17,
+    "end": 212.33
+  },
+  {
+    "text": "120",
+    "start": 212.33,
+    "end": 213.13
+  },
+  {
+    "text": "and",
+    "start": 213.21,
+    "end": 213.37
+  },
+  {
+    "text": "the",
+    "start": 213.37,
+    "end": 213.45
+  },
+  {
+    "text": "doubled",
+    "start": 213.45,
+    "end": 213.85
+  },
+  {
+    "text": "cutter",
+    "start": 213.85,
+    "end": 214.17
+  },
+  {
+    "text": "at",
+    "start": 214.17,
+    "end": 214.33
+  },
+  {
+    "text": "240",
+    "start": 214.33,
+    "end": 215.13
+  },
+  {
+    "text": "both",
+    "start": 215.29,
+    "end": 215.53
+  },
+  {
+    "text": "give",
+    "start": 215.53,
+    "end": 215.85
+  },
+  {
+    "text": "60.",
+    "start": 215.85,
+    "end": 216.73
+  },
+  {
+    "text": "The",
+    "start": 216.73,
+    "end": 216.89
+  },
+  {
+    "text": "red",
+    "start": 216.89,
+    "end": 217.21
+  },
+  {
+    "text": "curve",
+    "start": 217.21,
+    "end": 217.61
+  },
+  {
+    "text": "is",
+    "start": 217.61,
+    "end": 217.77
+  },
+  {
+    "text": "the",
+    "start": 217.77,
+    "end": 217.85
+  },
+  {
+    "text": "drill.",
+    "start": 217.85,
+    "end": 218.49
+  },
+  {
+    "text": "Today",
+    "start": 218.49,
+    "end": 218.81
+  },
+  {
+    "text": "it",
+    "start": 218.89,
+    "end": 219.05
+  },
+  {
+    "text": "sits",
+    "start": 219.05,
+    "end": 219.37
+  },
+  {
+    "text": "at",
+    "start": 219.37,
+    "end": 219.53
+  },
+  {
+    "text": "60.",
+    "start": 219.53,
+    "end": 220.25
+  },
+  {
+    "text": "It",
+    "start": 220.25,
+    "end": 220.41
+  },
+  {
+    "text": "climbs",
+    "start": 220.41,
+    "end": 220.81
+  },
+  {
+    "text": "until",
+    "start": 220.81,
+    "end": 221.13
+  },
+  {
+    "text": "90,",
+    "start": 221.13,
+    "end": 221.69
+  },
+  {
+    "text": "where",
+    "start": 221.69,
+    "end": 221.85
+  },
+  {
+    "text": "drilling",
+    "start": 221.93,
+    "end": 222.33
+  },
+  {
+    "text": "and",
+    "start": 222.33,
+    "end": 222.49
+  },
+  {
+    "text": "painting",
+    "start": 222.49,
+    "end": 222.97
+  },
+  {
+    "text": "tie.",
+    "start": 222.97,
+    "end": 223.53
+  },
+  {
+    "text": "Above",
+    "start": 223.53,
+    "end": 223.93
+  },
+  {
+    "text": "that,",
+    "start": 223.93,
+    "end": 224.25
+  },
+  {
+    "text": "painting",
+    "start": 224.25,
+    "end": 224.65
+  },
+  {
+    "text": "alone",
+    "start": 224.65,
+    "end": 224.97
+  },
+  {
+    "text": "sets",
+    "start": 224.97,
+    "end": 225.29
+  },
+  {
+    "text": "the",
+    "start": 225.29,
+    "end": 225.37
+  },
+  {
+    "text": "limit.",
+    "start": 225.37,
+    "end": 225.85
+  },
+  {
+    "text": "So",
+    "start": 225.85,
+    "end": 226.09
+  },
+  {
+    "text": "the",
+    "start": 226.09,
+    "end": 226.17
+  },
+  {
+    "text": "double",
+    "start": 226.17,
+    "end": 226.57
+  },
+  {
+    "text": "drill",
+    "start": 226.57,
+    "end": 226.97
+  },
+  {
+    "text": "gives",
+    "start": 226.97,
+    "end": 227.21
+  },
+  {
+    "text": "90.",
+    "start": 227.21,
+    "end": 227.93
+  },
+  {
+    "text": "Fix",
+    "start": 227.93,
+    "end": 228.33
+  },
+  {
+    "text": "one",
+    "start": 228.33,
+    "end": 228.49
+  },
+  {
+    "text": "constraint",
+    "start": 228.49,
+    "end": 228.97
+  },
+  {
+    "text": "and",
+    "start": 229.05,
+    "end": 229.21
+  },
+  {
+    "text": "the",
+    "start": 229.21,
+    "end": 229.29
+  },
+  {
+    "text": "limit",
+    "start": 229.29,
+    "end": 229.69
+  },
+  {
+    "text": "moves.",
+    "start": 229.69,
+    "end": 230.73
+  },
+  {
+    "text": "In",
+    "start": 230.73,
+    "end": 230.97
+  },
+  {
+    "text": "1984,",
+    "start": 230.97,
+    "end": 232.01
+  },
+  {
+    "text": "Iliahu",
+    "start": 232.01,
+    "end": 232.81
+  },
+  {
+    "text": "Goldrat",
+    "start": 232.89,
+    "end": 233.29
+  },
+  {
+    "text": "and",
+    "start": 233.45,
+    "end": 233.53
+  },
+  {
+    "text": "Jeff",
+    "start": 233.53,
+    "end": 233.77
+  },
+  {
+    "text": "Cox",
+    "start": 233.77,
+    "end": 234.17
+  },
+  {
+    "text": "wrote",
+    "start": 234.17,
+    "end": 234.41
+  },
+  {
+    "text": "a",
+    "start": 234.41,
+    "end": 234.49
+  },
+  {
+    "text": "business",
+    "start": 234.49,
+    "end": 234.73
+  },
+  {
+    "text": "novel",
+    "start": 234.73,
+    "end": 235.05
+  },
+  {
+    "text": "called",
+    "start": 235.05,
+    "end": 235.29
+  },
+  {
+    "text": "The",
+    "start": 235.29,
+    "end": 235.53
+  },
+  {
+    "text": "Goal.",
+    "start": 235.53,
+    "end": 236.09
+  },
+  {
+    "text": "It",
+    "start": 236.09,
+    "end": 236.33
+  },
+  {
+    "text": "made",
+    "start": 236.33,
+    "end": 236.49
+  },
+  {
+    "text": "these",
+    "start": 236.49,
+    "end": 236.65
+  },
+  {
+    "text": "ideas",
+    "start": 236.65,
+    "end": 237.05
+  },
+  {
+    "text": "famous",
+    "start": 237.05,
+    "end": 237.45
+  },
+  {
+    "text": "as",
+    "start": 237.45,
+    "end": 237.61
+  },
+  {
+    "text": "the",
+    "start": 237.61,
+    "end": 237.77
+  },
+  {
+    "text": "theory",
+    "start": 237.77,
+    "end": 238.17
+  },
+  {
+    "text": "of",
+    "start": 238.17,
+    "end": 238.25
+  },
+  {
+    "text": "constraints,",
+    "start": 238.25,
+    "end": 238.97
+  },
+  {
+    "text": "which",
+    "start": 238.97,
+    "end": 239.21
+  },
+  {
+    "text": "gives",
+    "start": 239.21,
+    "end": 239.37
+  },
+  {
+    "text": "us",
+    "start": 239.37,
+    "end": 239.53
+  },
+  {
+    "text": "five",
+    "start": 239.53,
+    "end": 239.77
+  },
+  {
+    "text": "steps.",
+    "start": 239.77,
+    "end": 240.33
+  },
+  {
+    "text": "First,",
+    "start": 240.64,
+    "end": 241.2
+  },
+  {
+    "text": "find",
+    "start": 241.2,
+    "end": 241.52
+  },
+  {
+    "text": "what",
+    "start": 241.52,
+    "end": 241.76
+  },
+  {
+    "text": "limits",
+    "start": 241.76,
+    "end": 242.24
+  },
+  {
+    "text": "output.",
+    "start": 242.24,
+    "end": 242.8
+  },
+  {
+    "text": "Here,",
+    "start": 242.8,
+    "end": 243.12
+  },
+  {
+    "text": "that's",
+    "start": 243.12,
+    "end": 243.36
+  },
+  {
+    "text": "the",
+    "start": 243.36,
+    "end": 243.52
+  },
+  {
+    "text": "drill.",
+    "start": 243.52,
+    "end": 244.32
+  },
+  {
+    "text": "Second,",
+    "start": 244.32,
+    "end": 244.96
+  },
+  {
+    "text": "make",
+    "start": 244.96,
+    "end": 245.28
+  },
+  {
+    "text": "the",
+    "start": 245.28,
+    "end": 245.44
+  },
+  {
+    "text": "best",
+    "start": 245.44,
+    "end": 245.68
+  },
+  {
+    "text": "use",
+    "start": 245.68,
+    "end": 245.84
+  },
+  {
+    "text": "of",
+    "start": 245.84,
+    "end": 246
+  },
+  {
+    "text": "it",
+    "start": 246,
+    "end": 246.16
+  },
+  {
+    "text": "with",
+    "start": 246.16,
+    "end": 246.32
+  },
+  {
+    "text": "what",
+    "start": 246.32,
+    "end": 246.48
+  },
+  {
+    "text": "you",
+    "start": 246.48,
+    "end": 246.72
+  },
+  {
+    "text": "already",
+    "start": 246.72,
+    "end": 247.04
+  },
+  {
+    "text": "have,",
+    "start": 247.04,
+    "end": 247.44
+  },
+  {
+    "text": "like",
+    "start": 247.44,
+    "end": 247.68
+  },
+  {
+    "text": "never",
+    "start": 247.68,
+    "end": 247.92
+  },
+  {
+    "text": "letting",
+    "start": 247.92,
+    "end": 248.16
+  },
+  {
+    "text": "it",
+    "start": 248.16,
+    "end": 248.32
+  },
+  {
+    "text": "wait",
+    "start": 248.32,
+    "end": 248.56
+  },
+  {
+    "text": "for",
+    "start": 248.56,
+    "end": 248.8
+  },
+  {
+    "text": "parts.",
+    "start": 248.8,
+    "end": 249.52
+  },
+  {
+    "text": "Third,",
+    "start": 249.52,
+    "end": 250.16
+  },
+  {
+    "text": "organize",
+    "start": 250.16,
+    "end": 250.64
+  },
+  {
+    "text": "the",
+    "start": 250.64,
+    "end": 250.72
+  },
+  {
+    "text": "rest",
+    "start": 250.72,
+    "end": 250.88
+  },
+  {
+    "text": "of",
+    "start": 250.88,
+    "end": 251.04
+  },
+  {
+    "text": "the",
+    "start": 251.04,
+    "end": 251.12
+  },
+  {
+    "text": "line",
+    "start": 251.12,
+    "end": 251.44
+  },
+  {
+    "text": "around",
+    "start": 251.44,
+    "end": 251.76
+  },
+  {
+    "text": "it.",
+    "start": 251.76,
+    "end": 252.08
+  },
+  {
+    "text": "For",
+    "start": 252.08,
+    "end": 252.24
+  },
+  {
+    "text": "example,",
+    "start": 252.24,
+    "end": 252.64
+  },
+  {
+    "text": "keep",
+    "start": 252.64,
+    "end": 252.88
+  },
+  {
+    "text": "a",
+    "start": 252.88,
+    "end": 252.96
+  },
+  {
+    "text": "small",
+    "start": 252.96,
+    "end": 253.28
+  },
+  {
+    "text": "buff",
+    "start": 253.28,
+    "end": 253.68
+  },
+  {
+    "text": "in",
+    "start": 253.68,
+    "end": 253.76
+  },
+  {
+    "text": "front",
+    "start": 253.76,
+    "end": 253.92
+  },
+  {
+    "text": "of",
+    "start": 253.92,
+    "end": 254
+  },
+  {
+    "text": "the",
+    "start": 254,
+    "end": 254.08
+  },
+  {
+    "text": "drill",
+    "start": 254.08,
+    "end": 254.4
+  },
+  {
+    "text": "and",
+    "start": 254.48,
+    "end": 254.64
+  },
+  {
+    "text": "paste",
+    "start": 254.64,
+    "end": 255.04
+  },
+  {
+    "text": "the",
+    "start": 255.04,
+    "end": 255.12
+  },
+  {
+    "text": "cutter",
+    "start": 255.12,
+    "end": 255.44
+  },
+  {
+    "text": "so",
+    "start": 255.44,
+    "end": 255.6
+  },
+  {
+    "text": "that",
+    "start": 255.6,
+    "end": 255.76
+  },
+  {
+    "text": "cue",
+    "start": 255.76,
+    "end": 256.16
+  },
+  {
+    "text": "doesn't",
+    "start": 256.16,
+    "end": 256.4
+  },
+  {
+    "text": "keep",
+    "start": 256.4,
+    "end": 256.64
+  },
+  {
+    "text": "growing.",
+    "start": 256.64,
+    "end": 257.44
+  },
+  {
+    "text": "Fourth,",
+    "start": 257.44,
+    "end": 258.08
+  },
+  {
+    "text": "add",
+    "start": 258.08,
+    "end": 258.24
+  },
+  {
+    "text": "capacity",
+    "start": 258.32,
+    "end": 258.88
+  },
+  {
+    "text": "if",
+    "start": 258.88,
+    "end": 259.04
+  },
+  {
+    "text": "you",
+    "start": 259.04,
+    "end": 259.2
+  },
+  {
+    "text": "still",
+    "start": 259.2,
+    "end": 259.44
+  },
+  {
+    "text": "need",
+    "start": 259.44,
+    "end": 259.6
+  },
+  {
+    "text": "more",
+    "start": 259.6,
+    "end": 259.76
+  },
+  {
+    "text": "output.",
+    "start": 259.76,
+    "end": 260.56
+  },
+  {
+    "text": "Fifth,",
+    "start": 260.56,
+    "end": 261.2
+  },
+  {
+    "text": "check",
+    "start": 261.2,
+    "end": 261.52
+  },
+  {
+    "text": "again",
+    "start": 261.52,
+    "end": 261.76
+  },
+  {
+    "text": "because",
+    "start": 261.84,
+    "end": 262.08
+  },
+  {
+    "text": "the",
+    "start": 262.08,
+    "end": 262.24
+  },
+  {
+    "text": "constraint",
+    "start": 262.24,
+    "end": 262.72
+  },
+  {
+    "text": "can",
+    "start": 262.72,
+    "end": 262.96
+  },
+  {
+    "text": "move.",
+    "start": 262.96,
+    "end": 263.6
+  },
+  {
+    "text": "Here's",
+    "start": 263.6,
+    "end": 263.92
+  },
+  {
+    "text": "why",
+    "start": 263.92,
+    "end": 264.16
+  },
+  {
+    "text": "step",
+    "start": 264.16,
+    "end": 264.48
+  },
+  {
+    "text": "two",
+    "start": 264.48,
+    "end": 264.64
+  },
+  {
+    "text": "matters.",
+    "start": 264.8,
+    "end": 265.2
+  },
+  {
+    "text": "Go",
+    "start": 265.36,
+    "end": 265.6
+  },
+  {
+    "text": "back",
+    "start": 265.6,
+    "end": 265.76
+  },
+  {
+    "text": "to",
+    "start": 265.76,
+    "end": 265.92
+  },
+  {
+    "text": "the",
+    "start": 265.92,
+    "end": 266
+  },
+  {
+    "text": "original",
+    "start": 266,
+    "end": 266.4
+  },
+  {
+    "text": "line.",
+    "start": 266.4,
+    "end": 266.88
+  },
+  {
+    "text": "A",
+    "start": 266.88,
+    "end": 267.04
+  },
+  {
+    "text": "ten",
+    "start": 267.04,
+    "end": 267.2
+  },
+  {
+    "text": "minute",
+    "start": 267.36,
+    "end": 267.68
+  },
+  {
+    "text": "drill",
+    "start": 267.68,
+    "end": 268
+  },
+  {
+    "text": "stoppage",
+    "start": 268,
+    "end": 268.56
+  },
+  {
+    "text": "costs",
+    "start": 268.56,
+    "end": 268.96
+  },
+  {
+    "text": "ten",
+    "start": 268.96,
+    "end": 269.12
+  },
+  {
+    "text": "drilling",
+    "start": 269.28,
+    "end": 269.76
+  },
+  {
+    "text": "cycles.",
+    "start": 269.76,
+    "end": 270.48
+  },
+  {
+    "text": "If",
+    "start": 270.48,
+    "end": 270.64
+  },
+  {
+    "text": "the",
+    "start": 270.64,
+    "end": 270.8
+  },
+  {
+    "text": "drill",
+    "start": 270.8,
+    "end": 271.12
+  },
+  {
+    "text": "was",
+    "start": 271.12,
+    "end": 271.28
+  },
+  {
+    "text": "already",
+    "start": 271.28,
+    "end": 271.52
+  },
+  {
+    "text": "booked",
+    "start": 271.52,
+    "end": 271.92
+  },
+  {
+    "text": "for",
+    "start": 271.92,
+    "end": 272
+  },
+  {
+    "text": "the",
+    "start": 272,
+    "end": 272.08
+  },
+  {
+    "text": "full",
+    "start": 272.08,
+    "end": 272.32
+  },
+  {
+    "text": "shift",
+    "start": 272.32,
+    "end": 272.56
+  },
+  {
+    "text": "and",
+    "start": 272.64,
+    "end": 272.8
+  },
+  {
+    "text": "we",
+    "start": 272.8,
+    "end": 272.96
+  },
+  {
+    "text": "can't",
+    "start": 272.96,
+    "end": 273.2
+  },
+  {
+    "text": "extend",
+    "start": 273.2,
+    "end": 273.6
+  },
+  {
+    "text": "the",
+    "start": 273.6,
+    "end": 273.68
+  },
+  {
+    "text": "shift,",
+    "start": 273.68,
+    "end": 274.24
+  },
+  {
+    "text": "it",
+    "start": 274.24,
+    "end": 274.4
+  },
+  {
+    "text": "has",
+    "start": 274.4,
+    "end": 274.64
+  },
+  {
+    "text": "no",
+    "start": 274.64,
+    "end": 274.8
+  },
+  {
+    "text": "spare",
+    "start": 274.8,
+    "end": 275.12
+  },
+  {
+    "text": "time",
+    "start": 275.12,
+    "end": 275.36
+  },
+  {
+    "text": "to",
+    "start": 275.36,
+    "end": 275.44
+  },
+  {
+    "text": "make",
+    "start": 275.44,
+    "end": 275.68
+  },
+  {
+    "text": "up",
+    "start": 275.68,
+    "end": 275.84
+  },
+  {
+    "text": "those",
+    "start": 275.84,
+    "end": 276.08
+  },
+  {
+    "text": "cycles.",
+    "start": 276.08,
+    "end": 276.72
+  },
+  {
+    "text": "Once",
+    "start": 276.72,
+    "end": 276.96
+  },
+  {
+    "text": "the",
+    "start": 276.96,
+    "end": 277.12
+  },
+  {
+    "text": "parts",
+    "start": 277.12,
+    "end": 277.44
+  },
+  {
+    "text": "already",
+    "start": 277.52,
+    "end": 277.84
+  },
+  {
+    "text": "in",
+    "start": 277.84,
+    "end": 278
+  },
+  {
+    "text": "painting",
+    "start": 278,
+    "end": 278.56
+  },
+  {
+    "text": "clear,",
+    "start": 278.56,
+    "end": 279.04
+  },
+  {
+    "text": "the",
+    "start": 279.04,
+    "end": 279.2
+  },
+  {
+    "text": "shift",
+    "start": 279.2,
+    "end": 279.52
+  },
+  {
+    "text": "ends",
+    "start": 279.52,
+    "end": 279.92
+  },
+  {
+    "text": "ten",
+    "start": 279.92,
+    "end": 280
+  },
+  {
+    "text": "finished",
+    "start": 280.16,
+    "end": 280.56
+  },
+  {
+    "text": "parts",
+    "start": 280.56,
+    "end": 280.96
+  },
+  {
+    "text": "short.",
+    "start": 280.96,
+    "end": 281.6
+  },
+  {
+    "text": "Now",
+    "start": 281.6,
+    "end": 281.84
+  },
+  {
+    "text": "say",
+    "start": 281.92,
+    "end": 282.16
+  },
+  {
+    "text": "the",
+    "start": 282.16,
+    "end": 282.32
+  },
+  {
+    "text": "cutter",
+    "start": 282.32,
+    "end": 282.72
+  },
+  {
+    "text": "stops",
+    "start": 282.72,
+    "end": 283.04
+  },
+  {
+    "text": "for",
+    "start": 283.04,
+    "end": 283.2
+  },
+  {
+    "text": "ten",
+    "start": 283.2,
+    "end": 283.36
+  },
+  {
+    "text": "minutes",
+    "start": 283.44,
+    "end": 283.76
+  },
+  {
+    "text": "instead.",
+    "start": 283.76,
+    "end": 284.4
+  },
+  {
+    "text": "A",
+    "start": 284.4,
+    "end": 284.56
+  },
+  {
+    "text": "buff",
+    "start": 284.56,
+    "end": 284.96
+  },
+  {
+    "text": "of",
+    "start": 284.96,
+    "end": 285.04
+  },
+  {
+    "text": "ten",
+    "start": 285.04,
+    "end": 285.2
+  },
+  {
+    "text": "cut",
+    "start": 285.36,
+    "end": 285.68
+  },
+  {
+    "text": "parts",
+    "start": 285.68,
+    "end": 286.08
+  },
+  {
+    "text": "can",
+    "start": 286.08,
+    "end": 286.24
+  },
+  {
+    "text": "keep",
+    "start": 286.24,
+    "end": 286.4
+  },
+  {
+    "text": "the",
+    "start": 286.4,
+    "end": 286.48
+  },
+  {
+    "text": "drill",
+    "start": 286.48,
+    "end": 286.8
+  },
+  {
+    "text": "going.",
+    "start": 286.8,
+    "end": 287.28
+  },
+  {
+    "text": "Once",
+    "start": 287.28,
+    "end": 287.52
+  },
+  {
+    "text": "the",
+    "start": 287.52,
+    "end": 287.6
+  },
+  {
+    "text": "cutter",
+    "start": 287.6,
+    "end": 288.08
+  },
+  {
+    "text": "restarts,",
+    "start": 288.08,
+    "end": 288.8
+  },
+  {
+    "text": "its",
+    "start": 288.8,
+    "end": 289.04
+  },
+  {
+    "text": "spare",
+    "start": 289.04,
+    "end": 289.44
+  },
+  {
+    "text": "capacity",
+    "start": 289.44,
+    "end": 289.92
+  },
+  {
+    "text": "lets",
+    "start": 289.92,
+    "end": 290.16
+  },
+  {
+    "text": "it",
+    "start": 290.16,
+    "end": 290.32
+  },
+  {
+    "text": "rebuild",
+    "start": 290.32,
+    "end": 290.8
+  },
+  {
+    "text": "the",
+    "start": 290.8,
+    "end": 290.88
+  },
+  {
+    "text": "buffer.",
+    "start": 290.88,
+    "end": 291.52
+  },
+  {
+    "text": "Spare",
+    "start": 291.52,
+    "end": 291.92
+  },
+  {
+    "text": "capacity",
+    "start": 291.92,
+    "end": 292.48
+  },
+  {
+    "text": "upstream",
+    "start": 292.48,
+    "end": 292.96
+  },
+  {
+    "text": "protects",
+    "start": 293.12,
+    "end": 293.6
+  },
+  {
+    "text": "output.",
+    "start": 293.6,
+    "end": 294.32
+  },
+  {
+    "text": "Lost",
+    "start": 294.32,
+    "end": 294.8
+  },
+  {
+    "text": "time",
+    "start": 294.8,
+    "end": 294.96
+  },
+  {
+    "text": "at",
+    "start": 294.96,
+    "end": 295.04
+  },
+  {
+    "text": "the",
+    "start": 295.04,
+    "end": 295.2
+  },
+  {
+    "text": "bottleneck",
+    "start": 295.2,
+    "end": 295.92
+  },
+  {
+    "text": "is",
+    "start": 295.92,
+    "end": 296.08
+  },
+  {
+    "text": "much",
+    "start": 296.08,
+    "end": 296.24
+  },
+  {
+    "text": "harder",
+    "start": 296.24,
+    "end": 296.56
+  },
+  {
+    "text": "to",
+    "start": 296.56,
+    "end": 296.64
+  },
+  {
+    "text": "win",
+    "start": 296.64,
+    "end": 297.04
+  },
+  {
+    "text": "back.",
+    "start": 297.04,
+    "end": 297.68
+  },
+  {
+    "text": "You",
+    "start": 297.68,
+    "end": 297.84
+  },
+  {
+    "text": "can",
+    "start": 297.84,
+    "end": 298
+  },
+  {
+    "text": "see",
+    "start": 298,
+    "end": 298.24
+  },
+  {
+    "text": "the",
+    "start": 298.24,
+    "end": 298.32
+  },
+  {
+    "text": "same",
+    "start": 298.32,
+    "end": 298.56
+  },
+  {
+    "text": "idea",
+    "start": 298.56,
+    "end": 298.88
+  },
+  {
+    "text": "at",
+    "start": 298.88,
+    "end": 299.04
+  },
+  {
+    "text": "a",
+    "start": 299.04,
+    "end": 299.12
+  },
+  {
+    "text": "coffee",
+    "start": 299.12,
+    "end": 299.52
+  },
+  {
+    "text": "shop.",
+    "start": 299.52,
+    "end": 300.08
+  },
+  {
+    "text": "Say",
+    "start": 300.08,
+    "end": 300.48
+  },
+  {
+    "text": "every",
+    "start": 300.48,
+    "end": 300.8
+  },
+  {
+    "text": "order",
+    "start": 300.8,
+    "end": 301.12
+  },
+  {
+    "text": "is",
+    "start": 301.12,
+    "end": 301.28
+  },
+  {
+    "text": "one",
+    "start": 301.28,
+    "end": 301.52
+  },
+  {
+    "text": "drink,",
+    "start": 301.52,
+    "end": 301.92
+  },
+  {
+    "text": "and",
+    "start": 301.92,
+    "end": 302.08
+  },
+  {
+    "text": "there",
+    "start": 302.08,
+    "end": 302.16
+  },
+  {
+    "text": "are",
+    "start": 302.16,
+    "end": 302.24
+  },
+  {
+    "text": "always",
+    "start": 302.32,
+    "end": 302.56
+  },
+  {
+    "text": "enough",
+    "start": 302.56,
+    "end": 302.8
+  },
+  {
+    "text": "customers",
+    "start": 302.8,
+    "end": 303.12
+  },
+  {
+    "text": "to",
+    "start": 303.12,
+    "end": 303.2
+  },
+  {
+    "text": "keep",
+    "start": 303.2,
+    "end": 303.36
+  },
+  {
+    "text": "the",
+    "start": 303.36,
+    "end": 303.52
+  },
+  {
+    "text": "barista",
+    "start": 303.52,
+    "end": 304.24
+  },
+  {
+    "text": "busy.",
+    "start": 304.24,
+    "end": 304.64
+  },
+  {
+    "text": "The",
+    "start": 304.65,
+    "end": 304.81
+  },
+  {
+    "text": "cashier",
+    "start": 304.81,
+    "end": 305.29
+  },
+  {
+    "text": "takes",
+    "start": 305.45,
+    "end": 305.69
+  },
+  {
+    "text": "20",
+    "start": 305.69,
+    "end": 306.01
+  },
+  {
+    "text": "seconds",
+    "start": 306.01,
+    "end": 306.33
+  },
+  {
+    "text": "per",
+    "start": 306.33,
+    "end": 306.49
+  },
+  {
+    "text": "order,",
+    "start": 306.49,
+    "end": 306.89
+  },
+  {
+    "text": "so",
+    "start": 306.89,
+    "end": 307.13
+  },
+  {
+    "text": "the",
+    "start": 307.13,
+    "end": 307.21
+  },
+  {
+    "text": "register",
+    "start": 307.21,
+    "end": 307.77
+  },
+  {
+    "text": "could",
+    "start": 307.77,
+    "end": 307.93
+  },
+  {
+    "text": "handle",
+    "start": 307.93,
+    "end": 308.25
+  },
+  {
+    "text": "180",
+    "start": 308.25,
+    "end": 309.05
+  },
+  {
+    "text": "orders",
+    "start": 309.05,
+    "end": 309.37
+  },
+  {
+    "text": "an",
+    "start": 309.37,
+    "end": 309.45
+  },
+  {
+    "text": "hour.",
+    "start": 309.45,
+    "end": 309.85
+  },
+  {
+    "text": "The",
+    "start": 309.85,
+    "end": 310.01
+  },
+  {
+    "text": "barista",
+    "start": 310.01,
+    "end": 310.73
+  },
+  {
+    "text": "needs",
+    "start": 310.73,
+    "end": 310.89
+  },
+  {
+    "text": "a",
+    "start": 310.89,
+    "end": 310.97
+  },
+  {
+    "text": "minute",
+    "start": 310.97,
+    "end": 311.21
+  },
+  {
+    "text": "per",
+    "start": 311.21,
+    "end": 311.37
+  },
+  {
+    "text": "drink,",
+    "start": 311.37,
+    "end": 311.85
+  },
+  {
+    "text": "so",
+    "start": 311.85,
+    "end": 312.09
+  },
+  {
+    "text": "the",
+    "start": 312.09,
+    "end": 312.17
+  },
+  {
+    "text": "shop",
+    "start": 312.17,
+    "end": 312.49
+  },
+  {
+    "text": "tops",
+    "start": 312.49,
+    "end": 312.81
+  },
+  {
+    "text": "out",
+    "start": 312.81,
+    "end": 312.97
+  },
+  {
+    "text": "at",
+    "start": 312.97,
+    "end": 313.13
+  },
+  {
+    "text": "60",
+    "start": 313.13,
+    "end": 313.53
+  },
+  {
+    "text": "drinks",
+    "start": 313.53,
+    "end": 313.85
+  },
+  {
+    "text": "an",
+    "start": 313.85,
+    "end": 313.93
+  },
+  {
+    "text": "hour.",
+    "start": 313.93,
+    "end": 314.33
+  },
+  {
+    "text": "A",
+    "start": 314.33,
+    "end": 314.49
+  },
+  {
+    "text": "faster",
+    "start": 314.49,
+    "end": 314.89
+  },
+  {
+    "text": "cashier",
+    "start": 314.89,
+    "end": 315.45
+  },
+  {
+    "text": "can",
+    "start": 315.45,
+    "end": 315.61
+  },
+  {
+    "text": "move",
+    "start": 315.61,
+    "end": 315.85
+  },
+  {
+    "text": "some",
+    "start": 315.85,
+    "end": 316.01
+  },
+  {
+    "text": "of",
+    "start": 316.01,
+    "end": 316.09
+  },
+  {
+    "text": "the",
+    "start": 316.09,
+    "end": 316.17
+  },
+  {
+    "text": "waiting",
+    "start": 316.17,
+    "end": 316.65
+  },
+  {
+    "text": "from",
+    "start": 316.65,
+    "end": 316.81
+  },
+  {
+    "text": "the",
+    "start": 316.81,
+    "end": 316.89
+  },
+  {
+    "text": "register",
+    "start": 316.89,
+    "end": 317.37
+  },
+  {
+    "text": "to",
+    "start": 317.37,
+    "end": 317.53
+  },
+  {
+    "text": "the",
+    "start": 317.53,
+    "end": 317.61
+  },
+  {
+    "text": "pickup",
+    "start": 317.61,
+    "end": 318.01
+  },
+  {
+    "text": "counter,",
+    "start": 318.01,
+    "end": 318.57
+  },
+  {
+    "text": "but",
+    "start": 318.57,
+    "end": 318.73
+  },
+  {
+    "text": "the",
+    "start": 318.73,
+    "end": 318.81
+  },
+  {
+    "text": "shop",
+    "start": 318.81,
+    "end": 319.13
+  },
+  {
+    "text": "still",
+    "start": 319.13,
+    "end": 319.37
+  },
+  {
+    "text": "makes",
+    "start": 319.37,
+    "end": 319.69
+  },
+  {
+    "text": "60",
+    "start": 319.69,
+    "end": 320.09
+  },
+  {
+    "text": "drinks",
+    "start": 320.09,
+    "end": 320.49
+  },
+  {
+    "text": "an",
+    "start": 320.49,
+    "end": 320.57
+  },
+  {
+    "text": "hour.",
+    "start": 320.57,
+    "end": 321.05
+  },
+  {
+    "text": "Now",
+    "start": 321.05,
+    "end": 321.29
+  },
+  {
+    "text": "add",
+    "start": 321.37,
+    "end": 321.61
+  },
+  {
+    "text": "a",
+    "start": 321.61,
+    "end": 321.69
+  },
+  {
+    "text": "second",
+    "start": 321.69,
+    "end": 321.93
+  },
+  {
+    "text": "barista",
+    "start": 321.93,
+    "end": 322.65
+  },
+  {
+    "text": "with",
+    "start": 322.81,
+    "end": 322.97
+  },
+  {
+    "text": "their",
+    "start": 322.97,
+    "end": 323.13
+  },
+  {
+    "text": "own",
+    "start": 323.13,
+    "end": 323.29
+  },
+  {
+    "text": "equipment",
+    "start": 323.29,
+    "end": 323.69
+  },
+  {
+    "text": "and",
+    "start": 323.69,
+    "end": 323.85
+  },
+  {
+    "text": "room",
+    "start": 323.85,
+    "end": 324.17
+  },
+  {
+    "text": "to",
+    "start": 324.17,
+    "end": 324.33
+  },
+  {
+    "text": "work.",
+    "start": 324.33,
+    "end": 324.73
+  },
+  {
+    "text": "Together",
+    "start": 324.73,
+    "end": 325.13
+  },
+  {
+    "text": "they",
+    "start": 325.21,
+    "end": 325.37
+  },
+  {
+    "text": "can",
+    "start": 325.37,
+    "end": 325.53
+  },
+  {
+    "text": "reach",
+    "start": 325.53,
+    "end": 325.77
+  },
+  {
+    "text": "120",
+    "start": 325.77,
+    "end": 326.49
+  },
+  {
+    "text": "drinks",
+    "start": 326.49,
+    "end": 326.81
+  },
+  {
+    "text": "an",
+    "start": 326.81,
+    "end": 326.97
+  },
+  {
+    "text": "hour.",
+    "start": 326.97,
+    "end": 327.45
+  },
+  {
+    "text": "Bottlenecks",
+    "start": 327.45,
+    "end": 328.25
+  },
+  {
+    "text": "show",
+    "start": 328.33,
+    "end": 328.57
+  },
+  {
+    "text": "up",
+    "start": 328.57,
+    "end": 328.73
+  },
+  {
+    "text": "in",
+    "start": 328.73,
+    "end": 328.89
+  },
+  {
+    "text": "lots",
+    "start": 328.89,
+    "end": 329.13
+  },
+  {
+    "text": "of",
+    "start": 329.13,
+    "end": 329.21
+  },
+  {
+    "text": "places,",
+    "start": 329.21,
+    "end": 329.69
+  },
+  {
+    "text": "and",
+    "start": 329.69,
+    "end": 329.93
+  },
+  {
+    "text": "they",
+    "start": 329.93,
+    "end": 330.09
+  },
+  {
+    "text": "can",
+    "start": 330.09,
+    "end": 330.33
+  },
+  {
+    "text": "change",
+    "start": 330.33,
+    "end": 330.65
+  },
+  {
+    "text": "over",
+    "start": 330.65,
+    "end": 330.97
+  },
+  {
+    "text": "time.",
+    "start": 330.97,
+    "end": 331.53
+  },
+  {
+    "text": "A",
+    "start": 331.53,
+    "end": 331.69
+  },
+  {
+    "text": "lane",
+    "start": 331.69,
+    "end": 332.09
+  },
+  {
+    "text": "closure",
+    "start": 332.09,
+    "end": 332.65
+  },
+  {
+    "text": "can",
+    "start": 332.65,
+    "end": 332.81
+  },
+  {
+    "text": "create",
+    "start": 332.81,
+    "end": 333.05
+  },
+  {
+    "text": "one",
+    "start": 333.05,
+    "end": 333.29
+  },
+  {
+    "text": "when",
+    "start": 333.29,
+    "end": 333.53
+  },
+  {
+    "text": "traffic",
+    "start": 333.53,
+    "end": 333.85
+  },
+  {
+    "text": "is",
+    "start": 333.85,
+    "end": 334.01
+  },
+  {
+    "text": "heavier",
+    "start": 334.01,
+    "end": 334.41
+  },
+  {
+    "text": "than",
+    "start": 334.41,
+    "end": 334.57
+  },
+  {
+    "text": "the",
+    "start": 334.57,
+    "end": 334.65
+  },
+  {
+    "text": "remaining",
+    "start": 334.65,
+    "end": 335.05
+  },
+  {
+    "text": "lanes",
+    "start": 335.05,
+    "end": 335.45
+  },
+  {
+    "text": "can",
+    "start": 335.45,
+    "end": 335.61
+  },
+  {
+    "text": "carry.",
+    "start": 335.61,
+    "end": 336.17
+  },
+  {
+    "text": "At",
+    "start": 336.17,
+    "end": 336.41
+  },
+  {
+    "text": "a",
+    "start": 336.41,
+    "end": 336.49
+  },
+  {
+    "text": "busy",
+    "start": 336.49,
+    "end": 336.81
+  },
+  {
+    "text": "airport,",
+    "start": 336.81,
+    "end": 337.37
+  },
+  {
+    "text": "the",
+    "start": 337.37,
+    "end": 337.53
+  },
+  {
+    "text": "security",
+    "start": 337.53,
+    "end": 337.93
+  },
+  {
+    "text": "checkpoint",
+    "start": 337.93,
+    "end": 338.41
+  },
+  {
+    "text": "can",
+    "start": 338.41,
+    "end": 338.57
+  },
+  {
+    "text": "set",
+    "start": 338.57,
+    "end": 338.89
+  },
+  {
+    "text": "the",
+    "start": 338.89,
+    "end": 338.97
+  },
+  {
+    "text": "pace.",
+    "start": 338.97,
+    "end": 339.69
+  },
+  {
+    "text": "In",
+    "start": 339.69,
+    "end": 339.85
+  },
+  {
+    "text": "an",
+    "start": 339.85,
+    "end": 340.09
+  },
+  {
+    "text": "emergency",
+    "start": 340.09,
+    "end": 340.65
+  },
+  {
+    "text": "room,",
+    "start": 340.65,
+    "end": 340.97
+  },
+  {
+    "text": "the",
+    "start": 340.97,
+    "end": 341.13
+  },
+  {
+    "text": "limit",
+    "start": 341.13,
+    "end": 341.53
+  },
+  {
+    "text": "might",
+    "start": 341.53,
+    "end": 341.77
+  },
+  {
+    "text": "be",
+    "start": 341.77,
+    "end": 341.93
+  },
+  {
+    "text": "a",
+    "start": 341.93,
+    "end": 342.09
+  },
+  {
+    "text": "shortage",
+    "start": 342.09,
+    "end": 342.49
+  },
+  {
+    "text": "of",
+    "start": 342.49,
+    "end": 342.65
+  },
+  {
+    "text": "staffed",
+    "start": 342.65,
+    "end": 343.21
+  },
+  {
+    "text": "treatment",
+    "start": 343.21,
+    "end": 343.61
+  },
+  {
+    "text": "beds,",
+    "start": 343.61,
+    "end": 344.09
+  },
+  {
+    "text": "at",
+    "start": 344.09,
+    "end": 344.17
+  },
+  {
+    "text": "least",
+    "start": 344.17,
+    "end": 344.33
+  },
+  {
+    "text": "on",
+    "start": 344.33,
+    "end": 344.49
+  },
+  {
+    "text": "a",
+    "start": 344.49,
+    "end": 344.57
+  },
+  {
+    "text": "busy",
+    "start": 344.57,
+    "end": 344.89
+  },
+  {
+    "text": "night.",
+    "start": 344.89,
+    "end": 345.53
+  },
+  {
+    "text": "The",
+    "start": 345.53,
+    "end": 345.69
+  },
+  {
+    "text": "question",
+    "start": 345.69,
+    "end": 346.09
+  },
+  {
+    "text": "is",
+    "start": 346.09,
+    "end": 346.33
+  },
+  {
+    "text": "always",
+    "start": 346.33,
+    "end": 346.65
+  },
+  {
+    "text": "the",
+    "start": 346.65,
+    "end": 346.81
+  },
+  {
+    "text": "same.",
+    "start": 346.81,
+    "end": 347.37
+  },
+  {
+    "text": "What's",
+    "start": 347.37,
+    "end": 347.77
+  },
+  {
+    "text": "limiting",
+    "start": 347.77,
+    "end": 348.33
+  },
+  {
+    "text": "output",
+    "start": 348.33,
+    "end": 348.81
+  },
+  {
+    "text": "right",
+    "start": 348.89,
+    "end": 349.21
+  },
+  {
+    "text": "now?",
+    "start": 349.21,
+    "end": 349.77
+  },
+  {
+    "text": "So",
+    "start": 350.01,
+    "end": 350.25
+  },
+  {
+    "text": "back",
+    "start": 350.41,
+    "end": 350.65
+  },
+  {
+    "text": "to",
+    "start": 350.65,
+    "end": 350.81
+  },
+  {
+    "text": "our",
+    "start": 350.81,
+    "end": 351.05
+  },
+  {
+    "text": "factory.",
+    "start": 351.05,
+    "end": 351.69
+  },
+  {
+    "text": "The",
+    "start": 351.69,
+    "end": 351.85
+  },
+  {
+    "text": "new",
+    "start": 351.85,
+    "end": 352.09
+  },
+  {
+    "text": "cutter",
+    "start": 352.09,
+    "end": 352.49
+  },
+  {
+    "text": "can",
+    "start": 352.49,
+    "end": 352.65
+  },
+  {
+    "text": "make",
+    "start": 352.65,
+    "end": 352.89
+  },
+  {
+    "text": "240",
+    "start": 352.89,
+    "end": 353.69
+  },
+  {
+    "text": "parts",
+    "start": 353.69,
+    "end": 354.09
+  },
+  {
+    "text": "an",
+    "start": 354.09,
+    "end": 354.17
+  },
+  {
+    "text": "hour,",
+    "start": 354.17,
+    "end": 354.57
+  },
+  {
+    "text": "but",
+    "start": 354.57,
+    "end": 354.81
+  },
+  {
+    "text": "the",
+    "start": 354.81,
+    "end": 354.89
+  },
+  {
+    "text": "cutter",
+    "start": 354.89,
+    "end": 355.29
+  },
+  {
+    "text": "was",
+    "start": 355.29,
+    "end": 355.45
+  },
+  {
+    "text": "never",
+    "start": 355.45,
+    "end": 355.69
+  },
+  {
+    "text": "the",
+    "start": 355.69,
+    "end": 355.85
+  },
+  {
+    "text": "constraint.",
+    "start": 355.85,
+    "end": 356.65
+  },
+  {
+    "text": "Upgrading",
+    "start": 356.65,
+    "end": 357.21
+  },
+  {
+    "text": "the",
+    "start": 357.21,
+    "end": 357.29
+  },
+  {
+    "text": "drill",
+    "start": 357.29,
+    "end": 357.77
+  },
+  {
+    "text": "would",
+    "start": 357.77,
+    "end": 357.93
+  },
+  {
+    "text": "have",
+    "start": 357.93,
+    "end": 358.09
+  },
+  {
+    "text": "raised",
+    "start": 358.09,
+    "end": 358.41
+  },
+  {
+    "text": "output",
+    "start": 358.41,
+    "end": 358.73
+  },
+  {
+    "text": "from",
+    "start": 358.73,
+    "end": 358.97
+  },
+  {
+    "text": "60",
+    "start": 358.97,
+    "end": 359.45
+  },
+  {
+    "text": "to",
+    "start": 359.45,
+    "end": 359.61
+  },
+  {
+    "text": "90",
+    "start": 359.61,
+    "end": 360.01
+  },
+  {
+    "text": "parts",
+    "start": 360.01,
+    "end": 360.33
+  },
+  {
+    "text": "an",
+    "start": 360.33,
+    "end": 360.41
+  },
+  {
+    "text": "hour.",
+    "start": 360.41,
+    "end": 360.89
+  },
+  {
+    "text": "Then",
+    "start": 360.89,
+    "end": 361.13
+  },
+  {
+    "text": "after",
+    "start": 361.13,
+    "end": 361.37
+  },
+  {
+    "text": "that,",
+    "start": 361.37,
+    "end": 361.77
+  },
+  {
+    "text": "if",
+    "start": 361.77,
+    "end": 361.93
+  },
+  {
+    "text": "the",
+    "start": 361.93,
+    "end": 362.09
+  },
+  {
+    "text": "factory",
+    "start": 362.09,
+    "end": 362.57
+  },
+  {
+    "text": "still",
+    "start": 362.57,
+    "end": 362.81
+  },
+  {
+    "text": "needs",
+    "start": 362.81,
+    "end": 363.05
+  },
+  {
+    "text": "more,",
+    "start": 363.05,
+    "end": 363.53
+  },
+  {
+    "text": "the",
+    "start": 363.53,
+    "end": 363.69
+  },
+  {
+    "text": "next",
+    "start": 363.69,
+    "end": 363.93
+  },
+  {
+    "text": "place",
+    "start": 363.93,
+    "end": 364.17
+  },
+  {
+    "text": "to",
+    "start": 364.17,
+    "end": 364.25
+  },
+  {
+    "text": "look",
+    "start": 364.25,
+    "end": 364.49
+  },
+  {
+    "text": "is",
+    "start": 364.49,
+    "end": 364.65
+  },
+  {
+    "text": "the",
+    "start": 364.65,
+    "end": 364.81
+  },
+  {
+    "text": "paint",
+    "start": 364.81,
+    "end": 365.29
+  },
+  {
+    "text": "station,",
+    "start": 365.29,
+    "end": 365.77
+  },
+  {
+    "text": "because",
+    "start": 365.77,
+    "end": 366.09
+  },
+  {
+    "text": "then",
+    "start": 366.09,
+    "end": 366.33
+  },
+  {
+    "text": "it's",
+    "start": 366.33,
+    "end": 366.65
+  },
+  {
+    "text": "the",
+    "start": 366.65,
+    "end": 366.81
+  },
+  {
+    "text": "limit.",
+    "start": 366.81,
+    "end": 367.69
+  },
+  {
+    "text": "So",
+    "start": 367.69,
+    "end": 367.85
+  },
+  {
+    "text": "if",
+    "start": 367.93,
+    "end": 368.17
+  },
+  {
+    "text": "you",
+    "start": 368.17,
+    "end": 368.25
+  },
+  {
+    "text": "want",
+    "start": 368.25,
+    "end": 368.49
+  },
+  {
+    "text": "more",
+    "start": 368.49,
+    "end": 368.65
+  },
+  {
+    "text": "finished",
+    "start": 368.65,
+    "end": 368.97
+  },
+  {
+    "text": "parts.",
+    "start": 368.97,
+    "end": 369.45
+  },
+  {
+    "text": "Find",
+    "start": 369.5,
+    "end": 369.9
+  },
+  {
+    "text": "what",
+    "start": 369.9,
+    "end": 370.06
+  },
+  {
+    "text": "limits",
+    "start": 370.06,
+    "end": 370.54
+  },
+  {
+    "text": "output.",
+    "start": 370.54,
+    "end": 371.18
+  },
+  {
+    "text": "Keep",
+    "start": 371.18,
+    "end": 371.5
+  },
+  {
+    "text": "that",
+    "start": 371.5,
+    "end": 371.66
+  },
+  {
+    "text": "step",
+    "start": 371.66,
+    "end": 371.98
+  },
+  {
+    "text": "working.",
+    "start": 371.98,
+    "end": 372.62
+  },
+  {
+    "text": "If",
+    "start": 372.62,
+    "end": 372.78
+  },
+  {
+    "text": "you",
+    "start": 372.78,
+    "end": 372.94
+  },
+  {
+    "text": "still",
+    "start": 372.94,
+    "end": 373.18
+  },
+  {
+    "text": "need",
+    "start": 373.18,
+    "end": 373.42
+  },
+  {
+    "text": "more",
+    "start": 373.42,
+    "end": 373.58
+  },
+  {
+    "text": "capacity,",
+    "start": 373.58,
+    "end": 374.38
+  },
+  {
+    "text": "improve",
+    "start": 374.38,
+    "end": 374.86
+  },
+  {
+    "text": "that",
+    "start": 374.86,
+    "end": 375.02
+  },
+  {
+    "text": "step",
+    "start": 375.02,
+    "end": 375.34
+  },
+  {
+    "text": "and",
+    "start": 375.34,
+    "end": 375.5
+  },
+  {
+    "text": "check",
+    "start": 375.5,
+    "end": 375.82
+  },
+  {
+    "text": "where",
+    "start": 375.82,
+    "end": 376.06
+  },
+  {
+    "text": "the",
+    "start": 376.06,
+    "end": 376.14
+  },
+  {
+    "text": "limit",
+    "start": 376.14,
+    "end": 376.54
+  },
+  {
+    "text": "moves.",
+    "start": 376.54,
+    "end": 377.42
+  },
+  {
+    "text": "If",
+    "start": 377.42,
+    "end": 377.66
+  },
+  {
+    "text": "this",
+    "start": 377.66,
+    "end": 377.9
+  },
+  {
+    "text": "helped,",
+    "start": 377.9,
+    "end": 378.3
+  },
+  {
+    "text": "please",
+    "start": 378.3,
+    "end": 378.62
+  },
+  {
+    "text": "give",
+    "start": 378.62,
+    "end": 378.78
+  },
+  {
+    "text": "the",
+    "start": 378.78,
+    "end": 378.86
+  },
+  {
+    "text": "video",
+    "start": 378.86,
+    "end": 379.1
+  },
+  {
+    "text": "a",
+    "start": 379.1,
+    "end": 379.18
+  },
+  {
+    "text": "like",
+    "start": 379.18,
+    "end": 379.42
+  },
+  {
+    "text": "and",
+    "start": 379.5,
+    "end": 379.66
+  },
+  {
+    "text": "subscribe",
+    "start": 379.66,
+    "end": 380.14
+  },
+  {
+    "text": "for",
+    "start": 380.14,
+    "end": 380.3
+  },
+  {
+    "text": "more",
+    "start": 380.3,
+    "end": 380.46
+  },
+  {
+    "text": "everyday",
+    "start": 380.46,
+    "end": 381.02
+  },
+  {
+    "text": "engineering.",
+    "start": 381.02,
+    "end": 381.66
+  },
+  {
+    "text": "Thanks",
+    "start": 381.66,
+    "end": 381.98
+  },
+  {
+    "text": "for",
+    "start": 381.98,
+    "end": 382.06
+  },
+  {
+    "text": "watching.",
+    "start": 382.06,
+    "end": 382.54
+  }
+]
