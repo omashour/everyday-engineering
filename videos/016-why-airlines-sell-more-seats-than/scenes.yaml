@@ -133,8 +133,8 @@ scenes:
     params:
       heading: "Our model"
       lines:
-        - {text: "Each boarded passenger: **+$200**", cue: "every passenger who boards"}
-        - {text: "Each passenger over capacity: **−$800**", cue: "with no seat"}
+        - {text: "Each boarded passenger: +$200", cue: "every passenger who boards"}
+        - {text: "Each passenger over capacity: −$800", cue: "with no seat"}
         - {text: "Assume: demand for extra bookings", cue: "enough demand"}
         - {tex: "\\$800 = 4 \\times \\$200", circle: true, note: "4× worse", cue: "four times what"}
 
@@ -196,8 +196,8 @@ scenes:
     params:
       heading: "Should we take one more booking?"
       lines:
-        - {text: "They don't show: **no change**", cue: "nothing changes"}
-        - {text: "Seat free: **+$200** · Others fill it: **−$800**", cue: "goes up by"}
+        - {text: "They don't show: no change", cue: "nothing changes"}
+        - {text: "Seat free: +$200 · Others fill it: −$800", cue: "goes up by"}
         - {tex: "\\text{take it if } P(\\text{others} \\ge 100) < \\dfrac{200}{200+800} = 20\\%", mark: true, box: true, cue: "two hundred over"}
         - {tex: "107 \\text{ bookings: } \\approx 15\\% \\;\\rightarrow\\; \\text{take one more}", cue: "fifteen percent"}
         - {tex: "108 \\text{ bookings: } \\approx 24\\% \\;\\rightarrow\\; \\text{stop}", circle: true, cue: "twenty four"}

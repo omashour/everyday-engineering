@@ -55,8 +55,8 @@ shorts:
         params:
           size: l
           lines:
-            - {text: "Seat free: **+$200**", cue: "brings in two"}
-            - {text: "No seat: **−$800**", cue: "no seat costs"}
+            - {text: "Seat free: +$200", cue: "brings in two"}
+            - {text: "No seat: −$800", cue: "no seat costs"}
             - {tex: "P(\\text{others} \\ge 100) < \\dfrac{200}{1000} = 20\\%", box: true, cue: "take it only"}
       - id: B2
         component: big-fact
