@@ -1,0 +1,12 @@
+0:00 100 seats, 108 bookings
+0:17 Why seats go empty
+0:53 Counting who shows up
+1:21 The curve of show-ups
+1:59 Empty seat vs overbooked passenger
+2:28 Trying every number
+3:09 The 20% rule
+3:52 What 108 looks like
+4:33 What changes the answer
+4:59 The same trade-off elsewhere
+5:24 Back at the gate
+5:37 Remember this
