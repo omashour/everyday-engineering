@@ -1,0 +1,811 @@
+1
+00:00:00,000 --> 00:00:02,160
+Imagine a factory that buys a cutter twice
+
+2
+00:00:02,160 --> 00:00:03,760
+as fast as its old one.
+
+3
+00:00:03,760 --> 00:00:06,080
+Before the upgrade, the line makes sixty
+
+4
+00:00:06,080 --> 00:00:07,360
+finished parts an hour.
+
+5
+00:00:07,360 --> 00:00:08,640
+After the upgrade?
+
+6
+00:00:08,640 --> 00:00:10,960
+Still sixty. Let's find out what's holding
+
+7
+00:00:10,960 --> 00:00:11,920
+the line back.
+
+8
+00:00:11,920 --> 00:00:13,920
+All it takes is a little arithmetic with
+
+9
+00:00:13,920 --> 00:00:14,640
+rates.
+
+10
+00:00:14,640 --> 00:00:15,760
+Here's the line.
+
+11
+00:00:15,760 --> 00:00:17,760
+Every part goes through three stations, in
+
+12
+00:00:17,760 --> 00:00:19,280
+order. First it's cut.
+
+13
+00:00:19,280 --> 00:00:20,240
+Then it's drilled.
+
+14
+00:00:20,240 --> 00:00:21,440
+Then it's painted.
+
+15
+00:00:21,440 --> 00:00:23,600
+Cutting takes thirty seconds per part.
+
+16
+00:00:23,600 --> 00:00:25,200
+Drilling takes sixty seconds.
+
+17
+00:00:25,200 --> 00:00:26,960
+Painting takes forty seconds.
+
+18
+00:00:26,960 --> 00:00:28,560
+To keep things simple, each station has
+
+19
+00:00:28,560 --> 00:00:30,560
+one machine, the times never change,
+
+20
+00:00:30,560 --> 00:00:32,400
+there's always enough material and demand,
+
+21
+00:00:32,400 --> 00:00:33,840
+and nothing breaks down.
+
+22
+00:00:33,840 --> 00:00:36,240
+To compare the stations, turn each time
+
+23
+00:00:36,240 --> 00:00:38,400
+into a capacity: the most parts it can
+
+24
+00:00:38,400 --> 00:00:39,600
+handle in an hour.
+
+25
+00:00:39,600 --> 00:00:41,040
+There are three thousand six hundred
+
+26
+00:00:41,040 --> 00:00:42,240
+seconds in an hour.
+
+27
+00:00:42,240 --> 00:00:44,320
+Cutting at thirty seconds a part gives a
+
+28
+00:00:44,320 --> 00:00:46,240
+capacity of one hundred twenty parts an
+
+29
+00:00:46,240 --> 00:00:48,560
+hour. Drilling at sixty seconds gives
+
+30
+00:00:48,560 --> 00:00:49,680
+sixty an hour.
+
+31
+00:00:49,680 --> 00:00:51,920
+Painting at forty seconds gives ninety an
+
+32
+00:00:51,920 --> 00:00:52,640
+hour.
+
+33
+00:00:52,640 --> 00:00:54,720
+So what's the most the line can finish
+
+34
+00:00:54,720 --> 00:00:56,390
+each hour? Cutting could handle one
+
+35
+00:00:56,400 --> 00:00:57,520
+hundred twenty.
+
+36
+00:00:57,520 --> 00:00:59,840
+But drilling can only take sixty of them.
+
+37
+00:01:00,010 --> 00:01:01,770
+And painting can only paint what drilling
+
+38
+00:01:01,770 --> 00:01:03,290
+sends it, which is sixty.
+
+39
+00:01:03,290 --> 00:01:05,450
+So the line tops out at sixty parts an
+
+40
+00:01:05,450 --> 00:01:08,250
+hour. In this example, the lowest station
+
+41
+00:01:08,250 --> 00:01:10,730
+capacity sets the line's maximum sustained
+
+42
+00:01:10,730 --> 00:01:12,970
+output. Not the average of the three.
+
+43
+00:01:12,970 --> 00:01:15,210
+The lowest. Engineers call that station
+
+44
+00:01:15,210 --> 00:01:16,330
+the bottleneck.
+
+45
+00:01:16,330 --> 00:01:18,490
+The name comes from an ordinary bottle.
+
+46
+00:01:18,490 --> 00:01:20,490
+Think of water pouring through a bottle's
+
+47
+00:01:20,490 --> 00:01:22,890
+narrow neck. The bottle can hold a lot of
+
+48
+00:01:22,890 --> 00:01:24,970
+water, but all of it still has to pass
+
+49
+00:01:24,970 --> 00:01:26,250
+through that opening.
+
+50
+00:01:26,250 --> 00:01:28,250
+Here, every part has to pass through the
+
+51
+00:01:28,250 --> 00:01:29,050
+drill.
+
+52
+00:01:29,050 --> 00:01:30,730
+Now back to the upgrade.
+
+53
+00:01:30,730 --> 00:01:32,970
+The new cutter takes fifteen seconds per
+
+54
+00:01:32,970 --> 00:01:34,410
+part instead of thirty.
+
+55
+00:01:34,410 --> 00:01:36,250
+That's a capacity of two hundred forty
+
+56
+00:01:36,250 --> 00:01:37,290
+parts an hour.
+
+57
+00:01:37,290 --> 00:01:40,010
+But the drill can still handle only sixty.
+
+58
+00:01:40,010 --> 00:01:42,133
+So the line's maximum is the minimum of
+
+59
+00:01:42,143 --> 00:01:44,890
+two hundred forty, sixty and ninety.
+
+60
+00:01:44,890 --> 00:01:47,130
+Still sixty finished parts an hour.
+
+61
+00:01:47,130 --> 00:01:48,890
+So what happens to everything the faster
+
+62
+00:01:48,890 --> 00:01:50,010
+cutter makes?
+
+63
+00:01:50,010 --> 00:01:52,090
+If we feed the new cutter enough material
+
+64
+00:01:52,090 --> 00:01:54,170
+to run flat out, and there's room to store
+
+65
+00:01:54,170 --> 00:01:56,330
+everything it cuts, it sends two hundred
+
+66
+00:01:56,410 --> 00:01:58,410
+forty parts an hour toward a drill that
+
+67
+00:01:58,410 --> 00:01:59,930
+can handle only sixty.
+
+68
+00:02:00,100 --> 00:02:01,530
+That's a net buildup of about one hundred
+
+69
+00:02:01,540 --> 00:02:04,090
+eighty unfinished parts an hour, or about
+
+70
+00:02:04,100 --> 00:02:06,340
+fourteen hundred forty over an eight hour
+
+71
+00:02:06,340 --> 00:02:07,700
+shift at those rates.
+
+72
+00:02:07,700 --> 00:02:10,020
+Those parts take up space and tie up
+
+73
+00:02:10,020 --> 00:02:11,940
+money. But if we release work at the
+
+74
+00:02:11,940 --> 00:02:14,020
+drill's pace, that pile doesn't have to
+
+75
+00:02:14,020 --> 00:02:14,820
+build up.
+
+76
+00:02:14,820 --> 00:02:16,900
+Now go back to the original line, with the
+
+77
+00:02:16,900 --> 00:02:19,060
+old cutter, and pace the work at sixty
+
+78
+00:02:19,060 --> 00:02:20,020
+parts an hour.
+
+79
+00:02:20,020 --> 00:02:22,100
+To make sixty parts, the cutter needs
+
+80
+00:02:22,100 --> 00:02:23,890
+thirty minutes of cutting, so it's busy
+
+81
+00:02:23,900 --> 00:02:25,540
+fifty percent of the time.
+
+82
+00:02:25,540 --> 00:02:27,700
+The drill needs sixty seconds for every
+
+83
+00:02:27,700 --> 00:02:29,700
+part, which fills the whole hour.
+
+84
+00:02:29,700 --> 00:02:32,100
+In this ideal, fully supplied example,
+
+85
+00:02:32,100 --> 00:02:34,500
+it's busy one hundred percent of the time.
+
+86
+00:02:34,500 --> 00:02:36,820
+The paint station needs forty minutes, so
+
+87
+00:02:36,820 --> 00:02:39,060
+it's busy about sixty seven percent.
+
+88
+00:02:39,060 --> 00:02:40,820
+And the new, faster cutter?
+
+89
+00:02:40,820 --> 00:02:42,660
+It would need only fifteen minutes an
+
+90
+00:02:42,660 --> 00:02:44,900
+hour, twenty five percent of its time, to
+
+91
+00:02:44,900 --> 00:02:47,220
+supply the same sixty parts.
+
+92
+00:02:47,220 --> 00:02:49,060
+Now picture a different choice.
+
+93
+00:02:49,060 --> 00:02:51,060
+Instead of buying the faster cutter, the
+
+94
+00:02:51,060 --> 00:02:52,820
+factory doubles the drill.
+
+95
+00:02:52,820 --> 00:02:54,330
+The original cutter is back at one hundred
+
+96
+00:02:54,340 --> 00:02:55,780
+twenty an hour.
+
+97
+00:02:55,780 --> 00:02:57,780
+Drilling drops from sixty seconds to
+
+98
+00:02:57,780 --> 00:02:59,717
+thirty, so its capacity rises to one
+
+99
+00:02:59,727 --> 00:03:00,900
+hundred twenty.
+
+100
+00:03:00,900 --> 00:03:02,580
+Painting stays at ninety.
+
+101
+00:03:02,650 --> 00:03:04,890
+The line's maximum is now ninety parts an
+
+102
+00:03:04,890 --> 00:03:07,050
+hour, a fifty percent increase.
+
+103
+00:03:07,050 --> 00:03:08,810
+And here's a useful detail.
+
+104
+00:03:08,810 --> 00:03:10,810
+The drill only needs to reach ninety an
+
+105
+00:03:10,810 --> 00:03:12,490
+hour before painting takes over.
+
+106
+00:03:12,490 --> 00:03:14,410
+That's forty seconds per part.
+
+107
+00:03:14,410 --> 00:03:16,810
+Here's the same idea on one graph.
+
+108
+00:03:16,810 --> 00:03:18,810
+Across the bottom is the capacity of the
+
+109
+00:03:18,810 --> 00:03:20,250
+station we're changing.
+
+110
+00:03:20,250 --> 00:03:23,050
+Up the side is the line's maximum output.
+
+111
+00:03:23,050 --> 00:03:25,210
+For each curve, the other two stations
+
+112
+00:03:25,210 --> 00:03:27,210
+stay at their original capacities.
+
+113
+00:03:27,210 --> 00:03:28,730
+The blue curve is the cutter.
+
+114
+00:03:28,730 --> 00:03:31,210
+It rises until sixty, then goes flat.
+
+115
+00:03:31,210 --> 00:03:33,130
+The original cutter at one hundred twenty
+
+116
+00:03:33,210 --> 00:03:34,320
+and the doubled cutter at two hundred
+
+117
+00:03:34,330 --> 00:03:36,730
+forty both give sixty.
+
+118
+00:03:36,730 --> 00:03:38,490
+The red curve is the drill.
+
+119
+00:03:38,490 --> 00:03:40,250
+Today it sits at sixty.
+
+120
+00:03:40,250 --> 00:03:42,490
+It climbs until ninety, where drilling and
+
+121
+00:03:42,490 --> 00:03:43,530
+painting tie.
+
+122
+00:03:43,530 --> 00:03:45,850
+Above that, painting alone sets the limit,
+
+123
+00:03:45,850 --> 00:03:47,930
+so the doubled drill gives ninety.
+
+124
+00:03:47,930 --> 00:03:50,730
+Fix one constraint, and the limit moves.
+
+125
+00:03:50,730 --> 00:03:53,290
+In nineteen eighty four, Eliyahu Goldratt
+
+126
+00:03:53,450 --> 00:03:55,290
+and Jeff Cox wrote a business novel called
+
+127
+00:03:55,290 --> 00:03:57,610
+The Goal. It made these ideas famous as
+
+128
+00:03:57,610 --> 00:03:59,530
+the theory of constraints, which gives us
+
+129
+00:03:59,530 --> 00:04:02,240
+five steps. First, find what limits
+
+130
+00:04:02,240 --> 00:04:04,320
+output. Here, that's the drill.
+
+131
+00:04:04,320 --> 00:04:06,480
+Second, make the best use of it with what
+
+132
+00:04:06,480 --> 00:04:08,320
+you already have, like never letting it
+
+133
+00:04:08,320 --> 00:04:09,520
+wait for parts.
+
+134
+00:04:09,520 --> 00:04:11,440
+Third, organize the rest of the line
+
+135
+00:04:11,440 --> 00:04:13,280
+around it. For example, keep a small
+
+136
+00:04:13,280 --> 00:04:15,120
+buffer in front of the drill, and pace the
+
+137
+00:04:15,120 --> 00:04:17,440
+cutter so that queue doesn't keep growing.
+
+138
+00:04:17,440 --> 00:04:19,600
+Fourth, add capacity if you still need
+
+139
+00:04:19,600 --> 00:04:22,080
+more output. Fifth, check again, because
+
+140
+00:04:22,080 --> 00:04:23,600
+the constraint can move.
+
+141
+00:04:23,600 --> 00:04:25,200
+Here's why step two matters.
+
+142
+00:04:25,360 --> 00:04:26,880
+Go back to the original line.
+
+143
+00:04:26,880 --> 00:04:29,120
+A ten minute drill stoppage costs ten
+
+144
+00:04:29,280 --> 00:04:30,480
+drilling cycles.
+
+145
+00:04:30,480 --> 00:04:32,080
+If the drill was already booked for the
+
+146
+00:04:32,080 --> 00:04:34,240
+full shift, and we can't extend the shift,
+
+147
+00:04:34,240 --> 00:04:36,080
+it has no spare time to make up those
+
+148
+00:04:36,080 --> 00:04:38,560
+cycles. Once the parts already in painting
+
+149
+00:04:38,560 --> 00:04:40,960
+clear, the shift ends ten finished parts
+
+150
+00:04:40,960 --> 00:04:43,360
+short. Now say the cutter stops for ten
+
+151
+00:04:43,440 --> 00:04:44,400
+minutes instead.
+
+152
+00:04:44,400 --> 00:04:46,480
+A buffer of ten cut parts can keep the
+
+153
+00:04:46,480 --> 00:04:49,040
+drill going. Once the cutter restarts, its
+
+154
+00:04:49,040 --> 00:04:51,520
+spare capacity lets it rebuild the buffer.
+
+155
+00:04:51,520 --> 00:04:54,320
+Spare capacity upstream protects output.
+
+156
+00:04:54,320 --> 00:04:56,560
+Lost time at the bottleneck is much harder
+
+157
+00:04:56,560 --> 00:04:57,680
+to win back.
+
+158
+00:04:57,680 --> 00:04:59,520
+You can see the same idea at a coffee
+
+159
+00:04:59,520 --> 00:05:02,080
+shop. Say every order is one drink, and
+
+160
+00:05:02,080 --> 00:05:03,360
+there are always enough customers to keep
+
+161
+00:05:03,360 --> 00:05:04,640
+the barista busy.
+
+162
+00:05:04,650 --> 00:05:06,490
+The cashier takes twenty seconds per
+
+163
+00:05:06,490 --> 00:05:08,133
+order, so the register could handle one
+
+164
+00:05:08,143 --> 00:05:09,850
+hundred eighty orders an hour.
+
+165
+00:05:09,850 --> 00:05:12,090
+The barista needs a minute per drink, so
+
+166
+00:05:12,090 --> 00:05:14,330
+the shop tops out at sixty drinks an hour.
+
+167
+00:05:14,330 --> 00:05:16,170
+A faster cashier can move some of the
+
+168
+00:05:16,170 --> 00:05:18,010
+waiting from the register to the pickup
+
+169
+00:05:18,010 --> 00:05:20,090
+counter, but the shop still makes sixty
+
+170
+00:05:20,090 --> 00:05:21,050
+drinks an hour.
+
+171
+00:05:21,050 --> 00:05:23,290
+Now add a second barista, with their own
+
+172
+00:05:23,290 --> 00:05:24,730
+equipment and room to work.
+
+173
+00:05:24,730 --> 00:05:26,490
+Together they can reach one hundred twenty
+
+174
+00:05:26,490 --> 00:05:27,450
+drinks an hour.
+
+175
+00:05:27,450 --> 00:05:29,930
+Bottlenecks show up in lots of places, and
+
+176
+00:05:29,930 --> 00:05:31,530
+they can change over time.
+
+177
+00:05:31,530 --> 00:05:33,850
+A lane closure can create one when traffic
+
+178
+00:05:33,850 --> 00:05:35,610
+is heavier than the remaining lanes can
+
+179
+00:05:35,610 --> 00:05:37,930
+carry. At a busy airport, the security
+
+180
+00:05:37,930 --> 00:05:39,690
+checkpoint can set the pace.
+
+181
+00:05:39,690 --> 00:05:42,090
+In an emergency room, the limit might be a
+
+182
+00:05:42,090 --> 00:05:44,170
+shortage of staffed treatment beds, at
+
+183
+00:05:44,170 --> 00:05:45,530
+least on a busy night.
+
+184
+00:05:45,530 --> 00:05:47,370
+The question is always the same.
+
+185
+00:05:47,370 --> 00:05:49,770
+What's limiting output right now?
+
+186
+00:05:50,010 --> 00:05:51,690
+So back to our factory.
+
+187
+00:05:51,690 --> 00:05:53,690
+The new cutter can make two hundred forty
+
+188
+00:05:53,690 --> 00:05:55,690
+parts an hour, but the cutter was never
+
+189
+00:05:55,690 --> 00:05:56,650
+the constraint.
+
+190
+00:05:56,650 --> 00:05:58,410
+Upgrading the drill would have raised
+
+191
+00:05:58,410 --> 00:06:00,890
+output from sixty to ninety parts an hour.
+
+192
+00:06:00,890 --> 00:06:03,050
+And after that, if the factory still needs
+
+193
+00:06:03,050 --> 00:06:05,290
+more, the next place to look is the paint
+
+194
+00:06:05,290 --> 00:06:07,690
+station, because then it's the limit.
+
+195
+00:06:07,690 --> 00:06:09,900
+So if you want more finished parts, find
+
+196
+00:06:09,900 --> 00:06:11,180
+what limits output.
+
+197
+00:06:11,180 --> 00:06:12,620
+Keep that step working.
+
+198
+00:06:12,620 --> 00:06:14,860
+If you still need more capacity, improve
+
+199
+00:06:14,860 --> 00:06:16,540
+that step, and check where the limit
+
+200
+00:06:16,540 --> 00:06:17,420
+moves.
+
+201
+00:06:17,420 --> 00:06:19,180
+If this helped, please give the video a
+
+202
+00:06:19,180 --> 00:06:21,020
+like and subscribe for more everyday
+
+203
+00:06:21,020 --> 00:06:22,540
+engineering. Thanks for watching!
