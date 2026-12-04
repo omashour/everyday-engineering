@@ -1,0 +1,731 @@
+1
+00:00:00,000 --> 00:00:02,640
+Imagine a plane with one hundred seats.
+
+2
+00:00:02,640 --> 00:00:04,320
+The airline takes one hundred and eight
+
+3
+00:00:04,480 --> 00:00:06,800
+bookings. Why eight extra?
+
+4
+00:00:06,800 --> 00:00:08,160
+It isn't a mistake.
+
+5
+00:00:08,160 --> 00:00:10,320
+A little probability can tell the airline
+
+6
+00:00:10,400 --> 00:00:12,560
+how many extra bookings to take.
+
+7
+00:00:12,560 --> 00:00:15,120
+Let's find that number ourselves, with one
+
+8
+00:00:15,120 --> 00:00:17,360
+curve and one simple rule.
+
+9
+00:00:17,600 --> 00:00:19,040
+Here's the problem.
+
+10
+00:00:19,040 --> 00:00:21,520
+Not everyone who books a flight shows up.
+
+11
+00:00:21,520 --> 00:00:23,040
+Some people miss a connection.
+
+12
+00:00:23,040 --> 00:00:24,480
+Some change their plans.
+
+13
+00:00:24,480 --> 00:00:26,320
+Some move to a later flight.
+
+14
+00:00:26,320 --> 00:00:28,720
+How often this happens varies by route and
+
+15
+00:00:28,720 --> 00:00:31,440
+season, so let's build a simple example.
+
+16
+00:00:31,440 --> 00:00:33,520
+We'll assume each person with a booking
+
+17
+00:00:33,520 --> 00:00:35,670
+has a ninety percent chance of showing up,
+
+18
+00:00:35,680 --> 00:00:37,840
+and that each person decides independently
+
+19
+00:00:37,840 --> 00:00:39,280
+of everyone else.
+
+20
+00:00:39,280 --> 00:00:41,200
+So what happens if the airline plays it
+
+21
+00:00:41,200 --> 00:00:43,200
+safe and takes exactly one hundred
+
+22
+00:00:43,200 --> 00:00:46,160
+bookings? On average, ninety people show
+
+23
+00:00:46,160 --> 00:00:48,960
+up. That leaves ten empty seats on
+
+24
+00:00:48,960 --> 00:00:51,360
+average. Some flights do better, some do
+
+25
+00:00:51,360 --> 00:00:54,240
+worse, but the plane rarely leaves full.
+
+26
+00:00:54,240 --> 00:00:56,560
+To do better, we need to know how many
+
+27
+00:00:56,560 --> 00:00:58,910
+people show up, not just on average, but
+
+28
+00:00:58,910 --> 00:01:00,750
+how much that number varies.
+
+29
+00:01:00,750 --> 00:01:03,030
+Think of each booking as a weighted coin
+
+30
+00:01:03,070 --> 00:01:05,310
+that lands on show up ninety percent of
+
+31
+00:01:05,310 --> 00:01:07,790
+the time. Flip one hundred of those coins
+
+32
+00:01:07,790 --> 00:01:09,550
+and the count follows a binomial
+
+33
+00:01:09,630 --> 00:01:10,430
+distribution.
+
+34
+00:01:10,430 --> 00:01:12,110
+This formula gives the chance of each
+
+35
+00:01:12,110 --> 00:01:14,430
+count. You don't need to work it by hand.
+
+36
+00:01:14,430 --> 00:01:17,230
+What matters is the average, n times p,
+
+37
+00:01:17,230 --> 00:01:19,310
+which is ninety, and the spread, the
+
+38
+00:01:19,310 --> 00:01:21,310
+standard deviation, which here works out
+
+39
+00:01:21,310 --> 00:01:22,110
+to three.
+
+40
+00:01:22,110 --> 00:01:23,710
+Here's what that looks like.
+
+41
+00:01:23,710 --> 00:01:25,710
+With one hundred bookings, the number who
+
+42
+00:01:25,710 --> 00:01:28,270
+show up piles up around ninety.
+
+43
+00:01:28,270 --> 00:01:30,430
+About ninety seven percent of flights land
+
+44
+00:01:30,430 --> 00:01:32,750
+between eighty four and ninety six.
+
+45
+00:01:32,750 --> 00:01:34,910
+Now look at the capacity line at one
+
+46
+00:01:34,910 --> 00:01:37,150
+hundred. The curve barely reaches it.
+
+47
+00:01:37,310 --> 00:01:39,230
+With exactly one hundred bookings, the
+
+48
+00:01:39,230 --> 00:01:41,310
+plane is almost never full.
+
+49
+00:01:41,310 --> 00:01:43,390
+So let's get bold and take one hundred and
+
+50
+00:01:43,390 --> 00:01:44,430
+ten bookings.
+
+51
+00:01:44,430 --> 00:01:46,350
+The whole curve slides right.
+
+52
+00:01:46,350 --> 00:01:48,590
+The average is now ninety nine, almost a
+
+53
+00:01:48,590 --> 00:01:51,230
+full plane. But look at the shaded part,
+
+54
+00:01:51,230 --> 00:01:52,670
+one hundred and one or more.
+
+55
+00:01:52,700 --> 00:01:54,540
+That's every flight where more people show
+
+56
+00:01:54,540 --> 00:01:55,820
+up than there are seats.
+
+57
+00:01:55,820 --> 00:01:57,900
+It happens on about one flight in three.
+
+58
+00:01:57,900 --> 00:01:59,500
+That's a lot of rebooking.
+
+59
+00:01:59,500 --> 00:02:01,660
+So there's a trade off, and we need
+
+60
+00:02:01,660 --> 00:02:03,260
+numbers for both sides.
+
+61
+00:02:03,260 --> 00:02:05,820
+In our model, every passenger who boards
+
+62
+00:02:05,820 --> 00:02:07,660
+brings in two hundred dollars.
+
+63
+00:02:07,660 --> 00:02:09,820
+Every passenger who shows up with no seat
+
+64
+00:02:09,820 --> 00:02:12,220
+costs a net eight hundred dollars, for
+
+65
+00:02:12,220 --> 00:02:14,860
+compensation, rebooking, maybe a hotel,
+
+66
+00:02:14,860 --> 00:02:16,620
+and an unhappy customer.
+
+67
+00:02:16,620 --> 00:02:18,380
+We'll also assume there's enough demand to
+
+68
+00:02:18,380 --> 00:02:21,100
+fill any extra booking we decide to take.
+
+69
+00:02:21,100 --> 00:02:23,660
+An overbooked passenger costs four times
+
+70
+00:02:23,660 --> 00:02:25,660
+what a boarded one brings in, so the
+
+71
+00:02:25,660 --> 00:02:27,100
+airline should be careful.
+
+72
+00:02:27,100 --> 00:02:28,540
+But not too careful.
+
+73
+00:02:28,540 --> 00:02:30,940
+Now we can try each number of bookings and
+
+74
+00:02:30,940 --> 00:02:33,260
+work out the expected return, the average
+
+75
+00:02:33,260 --> 00:02:34,620
+result in our model.
+
+76
+00:02:34,620 --> 00:02:36,860
+At one hundred bookings, it's eighteen
+
+77
+00:02:36,860 --> 00:02:38,300
+thousand dollars per flight.
+
+78
+00:02:38,300 --> 00:02:40,620
+At one hundred and four, a bit more.
+
+79
+00:02:40,620 --> 00:02:43,020
+At one hundred and six, more again.
+
+80
+00:02:43,020 --> 00:02:45,500
+At one hundred and eight, it peaks at
+
+81
+00:02:45,500 --> 00:02:45,696
+about nineteen thousand one hundred and
+
+82
+00:02:45,706 --> 00:02:49,590
+sixty seven. At one hundred and ten,
+
+83
+00:02:49,590 --> 00:02:50,710
+it's already falling.
+
+84
+00:02:50,710 --> 00:02:53,190
+At one hundred and twelve, the overbooking
+
+85
+00:02:53,190 --> 00:02:55,510
+costs eat even more of the gain.
+
+86
+00:02:55,510 --> 00:02:58,150
+Plot those results and you get a hill.
+
+87
+00:02:58,150 --> 00:03:00,550
+Take too few bookings and seats go empty.
+
+88
+00:03:00,550 --> 00:03:02,550
+Take too many and you pay for passengers
+
+89
+00:03:02,550 --> 00:03:03,670
+who can't board.
+
+90
+00:03:03,670 --> 00:03:05,800
+In our example, the top of the hill is at
+
+91
+00:03:05,810 --> 00:03:07,590
+one hundred and eight bookings.
+
+92
+00:03:07,590 --> 00:03:09,510
+That's the number from the start.
+
+93
+00:03:09,510 --> 00:03:11,590
+Trying every number works, but there's a
+
+94
+00:03:11,590 --> 00:03:14,150
+faster rule. Think about taking just one
+
+95
+00:03:14,150 --> 00:03:15,190
+more booking.
+
+96
+00:03:15,190 --> 00:03:17,350
+If that person doesn't show up, nothing
+
+97
+00:03:17,350 --> 00:03:19,500
+changes. If they show up and fewer than
+
+98
+00:03:19,510 --> 00:03:21,270
+one hundred of the other bookings showed
+
+99
+00:03:21,270 --> 00:03:22,870
+up, there's a seat for them, and the
+
+100
+00:03:22,870 --> 00:03:25,110
+return goes up by two hundred dollars.
+
+101
+00:03:25,110 --> 00:03:26,790
+If at least one hundred of the others
+
+102
+00:03:26,870 --> 00:03:29,350
+already showed up, there's no seat, and it
+
+103
+00:03:29,350 --> 00:03:31,110
+goes down by eight hundred.
+
+104
+00:03:31,110 --> 00:03:33,430
+So the extra booking is worth taking only
+
+105
+00:03:33,430 --> 00:03:35,430
+if the chance that the others fill every
+
+106
+00:03:35,430 --> 00:03:38,230
+seat is below two hundred over two hundred
+
+107
+00:03:38,310 --> 00:03:39,350
+plus eight hundred.
+
+108
+00:03:39,350 --> 00:03:40,790
+That's twenty percent.
+
+109
+00:03:40,790 --> 00:03:42,550
+With one hundred and seven bookings, that
+
+110
+00:03:42,550 --> 00:03:44,390
+chance is about fifteen percent.
+
+111
+00:03:44,390 --> 00:03:46,340
+Below twenty, so take booking one hundred
+
+112
+00:03:46,350 --> 00:03:48,790
+and eight. With one hundred and eight,
+
+113
+00:03:48,790 --> 00:03:50,470
+it's about twenty four percent.
+
+114
+00:03:50,470 --> 00:03:52,390
+Above twenty, so stop.
+
+115
+00:03:52,760 --> 00:03:54,440
+Here's the curve for one hundred and eight
+
+116
+00:03:54,600 --> 00:03:56,430
+bookings. The average is about ninety
+
+117
+00:03:56,440 --> 00:03:57,640
+seven people.
+
+118
+00:03:57,640 --> 00:03:59,800
+On about one flight in seven, more
+
+119
+00:03:59,800 --> 00:04:01,800
+passengers show up than there are seats.
+
+120
+00:04:01,800 --> 00:04:03,577
+That's fourteen percent, not the twenty
+
+121
+00:04:03,587 --> 00:04:05,560
+four percent from a moment ago.
+
+122
+00:04:05,560 --> 00:04:07,080
+The difference is the flights where
+
+123
+00:04:07,080 --> 00:04:08,920
+exactly one hundred show up.
+
+124
+00:04:08,920 --> 00:04:11,400
+The plane is full, but nobody's left over.
+
+125
+00:04:11,400 --> 00:04:13,640
+On average, that's about one passenger
+
+126
+00:04:13,640 --> 00:04:15,800
+every four flights who needs another seat,
+
+127
+00:04:15,800 --> 00:04:17,960
+and some of them will be volunteers.
+
+128
+00:04:17,960 --> 00:04:19,560
+And here's the payoff.
+
+129
+00:04:19,560 --> 00:04:21,720
+Compared with taking exactly one hundred
+
+130
+00:04:21,720 --> 00:04:24,040
+bookings, the expected return in our model
+
+131
+00:04:24,200 --> 00:04:24,900
+goes up by about one thousand one hundred
+
+132
+00:04:24,910 --> 00:04:28,600
+and sixty seven dollars per departure.
+
+133
+00:04:28,600 --> 00:04:30,760
+That's about six and a half percent, just
+
+134
+00:04:30,760 --> 00:04:32,440
+from choosing the number of bookings more
+
+135
+00:04:32,440 --> 00:04:33,480
+carefully.
+
+136
+00:04:33,480 --> 00:04:35,320
+The best number isn't fixed.
+
+137
+00:04:35,320 --> 00:04:36,760
+It moves with the inputs.
+
+138
+00:04:36,760 --> 00:04:38,680
+Keep everything else the same, but make an
+
+139
+00:04:38,680 --> 00:04:40,190
+overbooked passenger cost two thousand
+
+140
+00:04:40,200 --> 00:04:42,600
+dollars instead of eight hundred, and the
+
+141
+00:04:42,600 --> 00:04:43,630
+best number drops to one hundred and
+
+142
+00:04:43,640 --> 00:04:46,360
+seven. Or keep the costs and raise the
+
+143
+00:04:46,360 --> 00:04:48,600
+show up chance to ninety five percent, and
+
+144
+00:04:48,600 --> 00:04:50,360
+it drops to one hundred and three.
+
+145
+00:04:50,550 --> 00:04:52,630
+In real life, the cost depends a lot on
+
+146
+00:04:52,630 --> 00:04:53,910
+who gives up the seat.
+
+147
+00:04:53,910 --> 00:04:54,870
+On covered U.S.
+
+148
+00:04:54,950 --> 00:04:57,190
+flights, airlines must ask for volunteers
+
+149
+00:04:57,190 --> 00:04:58,870
+before denying anyone boarding
+
+150
+00:04:58,870 --> 00:05:00,070
+involuntarily.
+
+151
+00:05:00,070 --> 00:05:02,710
+This is a classic industrial engineering
+
+152
+00:05:02,710 --> 00:05:04,950
+problem, and versions of it show up far
+
+153
+00:05:04,950 --> 00:05:06,070
+beyond airports.
+
+154
+00:05:06,070 --> 00:05:08,470
+Hotels overbook rooms for the same reason.
+
+155
+00:05:08,470 --> 00:05:10,790
+A bakery deciding how many loaves to bake
+
+156
+00:05:10,870 --> 00:05:13,190
+faces a similar trade off, too many left
+
+157
+00:05:13,190 --> 00:05:15,030
+over or too few to sell.
+
+158
+00:05:15,030 --> 00:05:17,270
+The details differ, but the idea is the
+
+159
+00:05:17,270 --> 00:05:19,430
+same. Compare the cost of having too
+
+160
+00:05:19,430 --> 00:05:21,590
+little with the cost of having too much,
+
+161
+00:05:21,590 --> 00:05:23,590
+and that comparison tells you where to
+
+162
+00:05:23,590 --> 00:05:24,470
+stop.
+
+163
+00:05:24,470 --> 00:05:26,710
+So the next time you hear a gate agent ask
+
+164
+00:05:26,710 --> 00:05:28,630
+for volunteers, you'll know what's behind
+
+165
+00:05:28,630 --> 00:05:31,670
+it. Every extra booking is a bet.
+
+166
+00:05:31,670 --> 00:05:33,430
+Most of the time it fills a seat that
+
+167
+00:05:33,430 --> 00:05:34,630
+would have flown empty.
+
+168
+00:05:34,630 --> 00:05:36,870
+Sometimes it means finding someone another
+
+169
+00:05:36,870 --> 00:05:37,750
+flight.
+
+170
+00:05:37,750 --> 00:05:38,950
+So remember this.
+
+171
+00:05:38,950 --> 00:05:41,350
+In our example, show ups follow a roughly
+
+172
+00:05:41,350 --> 00:05:42,870
+bell shaped curve.
+
+173
+00:05:42,870 --> 00:05:45,270
+An empty seat and an overbooked passenger
+
+174
+00:05:45,270 --> 00:05:46,790
+have different costs.
+
+175
+00:05:46,790 --> 00:05:49,030
+And you keep adding bookings while the
+
+176
+00:05:49,030 --> 00:05:51,590
+chance the others fill every seat stays
+
+177
+00:05:51,590 --> 00:05:53,350
+below the cost ratio.
+
+178
+00:05:53,500 --> 00:05:55,580
+Real airlines use the same idea with
+
+179
+00:05:55,580 --> 00:05:57,740
+booking and cancellation forecasts, and
+
+180
+00:05:57,740 --> 00:06:00,220
+the inputs change from flight to flight.
+
+181
+00:06:00,220 --> 00:06:02,140
+If you enjoyed this video, please give it
+
+182
+00:06:02,140 --> 00:06:04,140
+a like and subscribe for more everyday
+
+183
+00:06:04,140 --> 00:06:05,980
+engineering. Thanks for watching!
