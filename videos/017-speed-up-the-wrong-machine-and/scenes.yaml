@@ -12,23 +12,23 @@ video:
 scenes:
   - id: S01
     component: photo-overlay
-    chapter: "Twice as fast, zero extra"
+    chapter: "Twice as fast, same output"
     say: >-
-      This factory just bought a cutting machine twice as fast as the old one.
-      Output the next day? Exactly the same. Not one extra part.
-      By the end, you'll know which machine to speed up, and why.
+      Imagine a factory that buys a cutter twice as fast as its old one.
+      Before the upgrade, the line makes sixty finished parts an hour.
+      After the upgrade? Still sixty. Let's find out what's holding the line back.
     params:
       src: factory-line.jpg
       credit: "Image: AI-generated"
-      title: "2× faster machine → 0 extra parts"
+      title: "2× faster cutter → same output"
       overlays:
-        - {type: label, pos: [18, 70], text: "Cutting: 2× faster", cue: "twice as fast"}
-        - {type: label, pos: [60, 30], text: "Output: unchanged", cue: "Exactly the same"}
-        - {type: label, pos: [60, 48], text: "Extra parts: 0", cue: "Not one extra"}
+        - {type: label, pos: [18, 70], text: "Cutter: 2× faster", cue: "twice as fast"}
+        - {type: label, pos: [60, 30], text: "Before: 60 parts/hour", cue: "Before the upgrade"}
+        - {type: label, pos: [60, 48], text: "After: 60 parts/hour", cue: "Still sixty"}
 
   - id: S02
     component: title-card
-    say: Let's find out where those extra parts really go.
+    say: All it takes is a little arithmetic with rates.
     params: {kicker: "Everyday Engineering · Industrial Engineering", title: "Speed Up the Wrong Machine and Nothing Changes"}
 
   - id: S03
@@ -38,8 +38,9 @@ scenes:
       Here's the line. Every part goes through three stations, in order.
       First it's cut. Then it's drilled. Then it's painted.
       Cutting takes thirty seconds per part. Drilling takes sixty seconds.
-      Painting takes forty seconds. A part can't be drilled before it's cut,
-      and it can't be painted before it's drilled.
+      Painting takes forty seconds. To keep things simple, each station has one machine,
+      the times never change, there's always enough material and demand,
+      and nothing breaks down.
     params:
       heading: "One part, three stations"
       view: [1000, 600]
@@ -52,18 +53,19 @@ scenes:
         - {type: text, pos: [170, 400], text: "30 s per part", cue: "thirty seconds per part"}
         - {type: text, pos: [500, 400], text: "60 s per part", cue: "Drilling takes sixty"}
         - {type: text, pos: [830, 400], text: "40 s per part", cue: "Painting takes forty"}
+      caption: "Simple example: one machine each, steady times, no downtime"
 
   - id: S04
     component: table
-    chapter: "From seconds to parts per hour"
+    chapter: "From seconds to capacity"
     say: >-
-      To compare the stations, turn each time into a rate. There are three thousand
-      six hundred seconds in an hour. Cutting at thirty seconds a part gives one hundred
-      twenty parts an hour. Drilling at sixty seconds gives sixty an hour.
-      Painting at forty seconds gives ninety an hour.
+      To compare the stations, turn each time into a capacity: the most parts it can
+      handle in an hour. There are three thousand six hundred seconds in an hour.
+      Cutting at thirty seconds a part gives a capacity of one hundred twenty parts an hour.
+      Drilling at sixty seconds gives sixty an hour. Painting at forty seconds gives ninety an hour.
     params:
-      heading: "Rate = 3600 s ÷ time per part"
-      headers: ["Station", "Time per part", "Parts per hour"]
+      heading: "Capacity = 3600 s ÷ time per part"
+      headers: ["Station", "Time per part", "Capacity (parts/hour)"]
       rows:
         - ["Cut", "30 s", "$3600/30 = 120$"]
         - ["Drill", "60 s", "$3600/60 = 60$"]
@@ -72,238 +74,248 @@ scenes:
 
   - id: S05
     component: equation-steps
-    chapter: "The slowest step wins"
+    chapter: "The lowest capacity wins"
     say: >-
-      So how many finished parts leave the line each hour? Cutting could handle one
-      hundred twenty. But drilling can only take sixty of them. And painting can only
-      paint what drilling sends it, which is sixty. So the whole line makes sixty parts
-      an hour. Not the average of the three rates. The minimum. A line runs at the speed
-      of its slowest step, and engineers call that step the bottleneck.
+      So what's the most the line can finish each hour? Cutting could handle one hundred
+      twenty. But drilling can only take sixty of them. And painting can only paint what
+      drilling sends it, which is sixty. So the line tops out at sixty parts an hour.
+      In this example, the lowest station capacity sets the line's maximum sustained output.
+      Not the average of the three. The lowest. Engineers call that station the bottleneck.
     params:
-      heading: "What the line makes"
+      heading: "The line's maximum output"
       size: l
       lines:
-        - {tex: "\\text{output} = \\min(120,\\ 60,\\ 90)", cue: "how many finished"}
-        - {tex: "= 60\\ \\text{parts/hour}", box: true, note: "not the average", note_cue: "Not the average", cue: "the whole line"}
-        - {text: "Slowest step = the **bottleneck**", mark: true, cue: "engineers call that"}
+        - {tex: "\\text{max output} = \\min(120,\\ 60,\\ 90)", cue: "the most the"}
+        - {tex: "= 60\\ \\text{parts/hour}", box: true, note: "not the average", note_cue: "Not the average", cue: "tops out at"}
+        - {text: "Lowest capacity = the **bottleneck**", mark: true, cue: "Engineers call that"}
 
   - id: S06
     component: photo-overlay
     chapter: "Why it's called a bottleneck"
     say: >-
-      The name comes from an ordinary bottle. Tip it over, and the body is wide,
-      but the water can only leave as fast as the narrow neck lets it.
-      A wider body doesn't pour any faster. Only a wider neck does.
-      A factory line works the same way.
+      The name comes from an ordinary bottle. Think of water pouring through a bottle's
+      narrow neck. The bottle can hold a lot of water, but all of it still has to pass
+      through that opening. Here, every part has to pass through the drill.
     params:
       src: bottle.jpg
       credit: "Image: AI-generated"
-      title: "The neck sets the flow"
+      title: "Everything passes the neck"
       overlays:
-        - {type: callout, pos: [35, 40], text: "Wide body", side: left, cue: "the body is wide"}
-        - {type: callout, pos: [66, 48], text: "Narrow neck sets the flow", side: right, cue: "narrow neck"}
-        - {type: arrow, from: [72, 58], to: [78, 82], cue: "pour any faster"}
+        - {type: callout, pos: [35, 40], text: "Holds a lot", side: left, cue: "hold a lot"}
+        - {type: callout, pos: [66, 48], text: "Everything passes here", side: right, cue: "narrow neck"}
+        - {type: arrow, from: [72, 58], to: [78, 82], cue: "that opening"}
 
   - id: S07
     component: equation-steps
     chapter: "Doubling the wrong machine"
     say: >-
-      Now the factory buys a cutting machine twice as fast. Cutting drops from thirty
-      seconds to fifteen. That's two hundred forty parts an hour. But drilling still
-      takes sixty seconds a part. So the output is the minimum of two hundred forty,
-      sixty and ninety. Still sixty. The new machine is twice as fast, and the factory
-      makes exactly zero extra parts.
+      Now back to the upgrade. The new cutter takes fifteen seconds per part instead of
+      thirty. That's a capacity of two hundred forty parts an hour. But the drill can still
+      handle only sixty. So the line's maximum is the minimum of two hundred forty, sixty
+      and ninety. Still sixty finished parts an hour.
     params:
       heading: "Double the cutter"
       lines:
-        - {tex: "\\text{Cut: } 30\\text{ s} \\to 15\\text{ s}", cue: "thirty seconds to fifteen"}
+        - {tex: "\\text{Cut: } 30\\text{ s} \\to 15\\text{ s}", cue: "fifteen seconds per part"}
         - {tex: "\\tfrac{3600}{15} = 240\\ \\text{parts/hour}", cue: "two hundred forty parts"}
-        - {tex: "\\min(240,\\ 60,\\ 90) = 60", box: true, circle: true, note: "no change!", note_cue: "exactly zero", cue: "the output is"}
+        - {tex: "\\min(240,\\ 60,\\ 90) = 60", box: true, circle: true, note: "no change!", note_cue: "Still sixty finished", cue: "the line's maximum"}
 
   - id: S08
     component: photo-overlay
-    chapter: "Where the extra parts go"
+    chapter: "Where the extra cut parts go"
     say: >-
-      So where do the extra parts go? Into a pile, right in front of the drill.
-      The cutter now makes two hundred forty parts an hour, but the drill takes only sixty.
-      The pile grows by one hundred eighty parts every hour. After an eight hour shift,
-      that's one thousand four hundred forty parts sitting on the floor. They take up space,
-      they tie up money, and they can get damaged. Speeding up the wrong machine didn't
-      make more product. It made more waiting.
+      So what happens to everything the faster cutter makes? If we feed the new cutter
+      enough material to run flat out, and there's room to store everything it cuts,
+      it sends two hundred forty parts an hour toward a drill that can handle only sixty.
+      That's a net buildup of about one hundred eighty unfinished parts an hour, or about
+      fourteen hundred forty over an eight hour shift at those rates. Those parts take up
+      space and tie up money. But if we release work at the drill's pace, that pile
+      doesn't have to build up.
     params:
       src: parts-pile.jpg
       credit: "Image: AI-generated"
-      title: "Fast cutter → a growing pile"
+      title: "Running flat out → a growing buffer"
       overlays:
-        - {type: box, pos: [12, 48], size: [42, 40], label: "Waiting parts", cue: "Into a pile"}
-        - {type: callout, pos: [78, 40], text: "Drill: 60 parts/hour", side: left, cue: "takes only sixty"}
-        - {type: label, pos: [33, 20], text: "+180 parts every hour", cue: "one hundred eighty"}
-        - {type: label, pos: [33, 36], text: "8 hours → 1,440 parts", cue: "eight hour shift"}
+        - {type: box, pos: [12, 48], size: [42, 40], label: "Unfinished parts waiting", cue: "room to store"}
+        - {type: callout, pos: [78, 40], text: "Drill: 60 parts/hour", side: left, cue: "handle only sixty"}
+        - {type: label, pos: [33, 20], text: "+180 unfinished parts/hour", cue: "one hundred eighty"}
+        - {type: label, pos: [33, 36], text: "8 hours → about 1,440", cue: "eight hour shift"}
 
   - id: S09
     component: table
     chapter: "How busy is each machine?"
     say: >-
-      Here's another way to see it. To make sixty parts an hour, the cutter needs thirty
-      minutes of cutting. So it's busy fifty percent of the time. The drill needs sixty
-      seconds for every part, which is the full hour. It's busy one hundred percent of the
-      time. The paint station needs forty minutes, so it's busy about sixty seven percent.
-      Two of the three machines spend part of every hour waiting. The bottleneck never does.
+      Now go back to the original line, with the old cutter, and pace the work at sixty
+      parts an hour. To make sixty parts, the cutter needs thirty minutes of cutting,
+      so it's busy fifty percent of the time. The drill needs sixty seconds for every part,
+      which fills the whole hour. In this ideal, fully supplied example, it's busy one hundred
+      percent of the time. The paint station needs forty minutes, so it's busy about sixty
+      seven percent. And the new, faster cutter? It would need only fifteen minutes an hour,
+      twenty five percent of its time, to supply the same sixty parts.
     params:
-      heading: "Busy time at 60 parts per hour"
+      heading: "Busy time at 60 parts/hour"
       headers: ["Station", "Work per hour", "Busy"]
       rows:
-        - ["Cut", "$60 \\times 30$ s = 30 min", "50%"]
+        - ["Cut (original)", "$60 \\times 30$ s = 30 min", "50%"]
         - ["Drill", "$60 \\times 60$ s = 60 min", "100%"]
         - ["Paint", "$60 \\times 40$ s = 40 min", "67%"]
-      row_cues: ["the cutter needs", "The drill needs", "The paint station"]
-      highlight: {row: 1, cue: "The bottleneck never"}
+        - ["Cut (new, 2×)", "$60 \\times 15$ s = 15 min", "25%"]
+      row_cues: ["the cutter needs", "The drill needs", "The paint station", "faster cutter"]
+      highlight: {row: 1, cue: "one hundred percent"}
 
   - id: S10
     component: equation-steps
     chapter: "Doubling the right machine"
     say: >-
-      So let's double the right machine instead. Drilling drops from sixty seconds to
-      thirty. That's one hundred twenty parts an hour. Now the output is the minimum of
-      one hundred twenty, one hundred twenty and ninety. That's ninety parts an hour.
-      Fifty percent more, from changing one machine. But notice it's not double.
-      Something else is now the slowest step.
+      Now picture a different choice. Instead of buying the faster cutter, the factory
+      doubles the drill. The original cutter is back at one hundred twenty an hour.
+      Drilling drops from sixty seconds to thirty, so its capacity rises to one hundred
+      twenty. Painting stays at ninety. The line's maximum is now ninety parts an hour,
+      a fifty percent increase. And here's a useful detail. The drill only needs to reach
+      ninety an hour before painting takes over. That's forty seconds per part.
     params:
-      heading: "Double the drill"
+      heading: "Instead: double the drill"
       lines:
-        - {tex: "\\text{Drill: } 60\\text{ s} \\to 30\\text{ s}", cue: "sixty seconds to"}
-        - {tex: "\\tfrac{3600}{30} = 120\\ \\text{parts/hour}", cue: "one hundred twenty parts"}
-        - {tex: "\\min(120,\\ 120,\\ 90) = 90", box: true, note: "+50%, not 2×", note_cue: "Fifty percent more", cue: "Now the output"}
+        - {tex: "\\text{Drill: } 60\\text{ s} \\to 30\\text{ s} = 120/\\text{h}", cue: "sixty seconds to"}
+        - {tex: "\\min(120,\\ 120,\\ 90) = 90", box: true, note: "+50%", note_cue: "fifty percent increase", cue: "The line's maximum"}
+        - {tex: "\\text{Enough: } 40\\text{ s} \\Rightarrow 90/\\text{h}", mark: true, cue: "forty seconds per"}
 
   - id: S11
     component: graph
     chapter: "The bottleneck moves"
     say: >-
-      Here's the whole story on one graph. Across the bottom is the speed of one machine,
-      in parts per hour. Up the side is what the line actually makes. The blue curve is the
-      cutter. Speed it up as much as you like. Past sixty, the line is flat. The red curve is
-      the drill. Output climbs with every bit of extra drilling speed, until it hits ninety.
-      That's where the paint station takes over as the bottleneck. Fix one bottleneck,
-      and another one appears.
+      Here's the same idea on one graph. Across the bottom is the capacity of the station
+      we're changing. Up the side is the line's maximum output. For each curve, the other
+      two stations stay at their original capacities. The blue curve is the cutter. It rises
+      until sixty, then goes flat. The original cutter at one hundred twenty and the doubled
+      cutter at two hundred forty both give sixty. The red curve is the drill. Today it sits
+      at sixty. It climbs until ninety, where drilling and painting tie. Above that, painting
+      alone sets the limit, so the doubled drill gives ninety. Fix one constraint, and the
+      limit moves.
     params:
-      heading: "Speed up one machine"
+      heading: "Change one station at a time"
       x_range: [0, 250]
       y_range: [0, 150]
-      x_label: "one machine's speed (parts/hour)"
-      y_label: "line output (parts/hour)"
+      x_label: "Capacity of the station being changed (parts/hour)"
+      y_label: "Maximum line output (parts/hour)"
       functions:
-        - {expr: "min(x, 60)", label: "speed up cutting", color: blue, cue: "The blue curve"}
-        - {expr: "min(x, 90)", label: "speed up drilling", color: red, dashed: true, cue: "The red curve"}
+        - {expr: "min(x, 60)", label: "change the cutter", color: blue, cue: "The blue curve"}
+        - {expr: "min(x, 90)", label: "change the drill", color: red, dashed: true, cue: "The red curve"}
       points:
-        - {x: 240, y: 60, label: "cutter 2×: 60", cue: "the line is flat"}
-        - {x: 120, y: 90, label: "drill 2×: 90", cue: "until it hits ninety"}
+        - {x: 120, y: 60, cue: "The original cutter"}
+        - {x: 240, y: 60, label: "cutter 2×: 60", cue: "both give sixty"}
+        - {x: 60, y: 60, label: "drill today: 60", cue: "Today it sits"}
+        - {x: 120, y: 90, label: "drill 2×: 90", cue: "the doubled drill"}
       side:
-        - {tex: "\\text{output} = \\min(\\text{all rates})", cue: "Fix one bottleneck"}
+        - {tex: "\\text{drill} > 90:\\ \\text{painting limits}", cue: "painting alone"}
+        - {tex: "\\text{max output} = \\min(\\text{capacities})", cue: "Fix one constraint"}
 
   - id: S12
     component: bullets
     chapter: "Five steps engineers use"
     say: >-
-      In nineteen eighty four, the physicist Eliyahu Goldratt built a business novel
-      around this idea. It's called The Goal. His approach, the theory of constraints,
-      is often summed up in five steps. One, find the bottleneck. Two, never let it sit idle.
-      Three, pace every other machine to it. Four, only then, add capacity there.
-      And five, go back to step one, because the bottleneck will move.
+      In nineteen eighty four, Eliyahu Goldratt and Jeff Cox wrote a business novel called
+      The Goal. It made these ideas famous as the theory of constraints, which gives us five
+      steps. First, find what limits output. Here, that's the drill. Second, make the best use
+      of it with what you already have, like never letting it wait for parts. Third, organize
+      the rest of the line around it. For example, keep a small buffer in front of the drill,
+      and pace the cutter so that queue doesn't keep growing. Fourth, add capacity if you still
+      need more output. Fifth, check again, because the constraint can move.
     params:
-      heading: "Theory of constraints"
+      heading: "Theory of constraints: five steps"
       items:
-        - {text: "Find the bottleneck", icon: search, cue: "find the bottleneck"}
-        - {text: "Never let it sit idle", icon: clock, cue: "never let it"}
-        - {text: "Pace everything else to it", icon: adjustments, cue: "pace every other"}
-        - {text: "Then add capacity there", icon: plus, cue: "add capacity there"}
-        - {text: "Repeat: the bottleneck moves", icon: refresh, cue: "go back to"}
+        - {text: "Find what limits output", icon: search, cue: "find what limits"}
+        - {text: "Make the best use of it", icon: clock, cue: "make the best"}
+        - {text: "Organize the rest around it", icon: adjustments, cue: "organize the rest"}
+        - {text: "Add capacity if needed", icon: plus, cue: "add capacity if"}
+        - {text: "Check again: it can move", icon: refresh, cue: "check again"}
 
   - id: S13
     component: equation-steps
-    chapter: "Every minute at the bottleneck counts"
+    chapter: "Lost time at the bottleneck"
     say: >-
-      Step two hides a surprising rule. Say the drill stops for a ten minute break, and
-      nobody covers it. The drill makes one part a minute, so the whole factory loses ten
-      parts. Those parts are gone for good. Now say the cutter stops for ten minutes instead.
-      As long as a few cut parts are waiting in front of the drill, the factory loses nothing.
-      The cutter is only busy half the time, so it easily catches up. A minute lost at the
-      bottleneck is a minute lost for the whole factory. A minute saved anywhere else
-      saves nothing.
+      Here's why step two matters. Go back to the original line. A ten minute drill stoppage
+      costs ten drilling cycles. If the drill was already booked for the full shift, and we
+      can't extend the shift, it has no spare time to make up those cycles. Once the parts
+      already in painting clear, the shift ends ten finished parts short. Now say the cutter
+      stops for ten minutes instead. A buffer of ten cut parts can keep the drill going.
+      Once the cutter restarts, its spare capacity lets it rebuild the buffer.
+      Spare capacity upstream protects output. Lost time at the bottleneck is much harder
+      to win back.
     params:
       heading: "A 10-minute stop"
       lines:
-        - {tex: "\\text{Drill stops 10 min} \\Rightarrow 10\\ \\text{parts lost}", circle: true, cue: "loses ten"}
-        - {tex: "\\text{Cutter stops 10 min} \\Rightarrow 0\\ \\text{parts lost}", cue: "the factory loses nothing"}
-        - {text: "Lost at the bottleneck = lost for good", mark: true, cue: "A minute lost"}
+        - {tex: "\\text{Drill stops 10 min} \\Rightarrow 10\\ \\text{cycles lost}", circle: true, cue: "drill stoppage costs"}
+        - {tex: "\\text{Cutter stops 10 min} \\Rightarrow \\text{buffer covers it}", cue: "cutter stops for"}
+        - {text: "Spare capacity upstream protects output", mark: true, cue: "Spare capacity upstream"}
 
   - id: S14
     component: photo-overlay
-    chapter: "The same rule at a coffee shop"
+    chapter: "The same idea at a coffee shop"
     say: >-
-      You can see the same rule at a coffee shop. Say the cashier takes twenty seconds per
-      order, and the barista needs a minute per drink. The cashier could handle one hundred
-      eighty orders an hour. The barista can make only sixty drinks. Hire a faster cashier,
-      and the line at the register shrinks, but the crowd at the pickup counter grows.
-      You still get sixty drinks an hour. Add a second barista instead, and you get twice
-      as many, one hundred twenty an hour.
+      You can see the same idea at a coffee shop. Say every order is one drink, and there are
+      always enough customers to keep the barista busy. The cashier takes twenty seconds per
+      order, so the register could handle one hundred eighty orders an hour. The barista needs
+      a minute per drink, so the shop tops out at sixty drinks an hour. A faster cashier can move
+      some of the waiting from the register to the pickup counter, but the shop still makes
+      sixty drinks an hour. Now add a second barista, with their own equipment and room to work.
+      Together they can reach one hundred twenty drinks an hour.
     params:
       src: coffee-shop.jpg
       credit: "Image: AI-generated"
-      title: "Which step is slowest?"
+      title: "Which step limits output?"
       overlays:
-        - {type: callout, pos: [25, 55], text: "Cashier: 180 orders/hour", side: left, cue: "twenty seconds per order"}
-        - {type: callout, pos: [72, 52], text: "Barista: 60 drinks/hour", side: right, cue: "a minute per drink"}
-        - {type: label, pos: [72, 32], text: "Bottleneck", cue: "only sixty drinks"}
+        - {type: callout, pos: [25, 55], text: "Cashier: 180 orders/hour", side: left, cue: "twenty seconds per"}
+        - {type: callout, pos: [72, 52], text: "Barista: 60 drinks/hour", side: right, cue: "a minute per"}
+        - {type: label, pos: [72, 32], text: "Bottleneck", cue: "tops out at"}
         - {type: label, pos: [50, 86], text: "2 baristas → 120/hour", cue: "a second barista"}
 
   - id: S15
     component: bullets
     chapter: "Bottlenecks everywhere"
     say: >-
-      Once you start looking, bottlenecks are everywhere. A highway can only carry as many
-      cars as its narrowest stretch, so one closed lane jams the road behind it. At an airport,
-      the security checkpoint often sets the pace, not the check-in desks. In an emergency room,
-      the limit can be beds or doctors, not the size of the waiting room. The question is always
-      the same. Which step is the slowest?
+      Bottlenecks show up in lots of places, and they can change over time. A lane closure
+      can create one when traffic is heavier than the remaining lanes can carry. At a busy
+      airport, the security checkpoint can set the pace. In an emergency room, the limit might
+      be a shortage of staffed treatment beds, at least on a busy night. The question is always
+      the same. What's limiting output right now?
     params:
-      heading: "Same rule, everywhere"
+      heading: "Possible bottlenecks"
       items:
-        - {text: "Highway: the narrowest stretch", icon: road, cue: "A highway"}
-        - {text: "Airport: often the security line", icon: plane, cue: "At an airport"}
-        - {text: "Hospital: beds or doctors", icon: building-hospital, cue: "emergency room"}
-        - {text: "Always ask: which step is slowest?", icon: question-mark, cue: "The question is"}
+        - {text: "Road: a lane closure in heavy traffic", icon: road, cue: "A lane closure"}
+        - {text: "Airport: security at busy times", icon: plane, cue: "busy airport"}
+        - {text: "ER: staffed treatment beds", icon: building-hospital, cue: "emergency room"}
+        - {text: "Ask: what limits output now?", icon: question-mark, cue: "The question is"}
 
   - id: S16
     component: photo-overlay
-    chapter: "Back to the new machine"
+    chapter: "Back to the new cutter"
     say: >-
-      So back to our factory. The new cutter can make two hundred forty parts an hour.
-      It didn't fail. It was simply the wrong machine. The money should have gone to the
-      drill, the bottleneck. That would have raised output from sixty to ninety parts an hour.
-      And after that, the next dollar goes to the paint station, because then it's the
-      slowest step.
+      So back to our factory. The new cutter can make two hundred forty parts an hour,
+      but the cutter was never the constraint. Upgrading the drill would have raised output
+      from sixty to ninety parts an hour. And after that, if the factory still needs more,
+      the next place to look is the paint station, because then it's the limit.
     params:
       src: factory-line.jpg
       credit: "Image: AI-generated"
-      title: "Spend where the bottleneck is"
+      title: "Spend where the limit is"
       overlays:
         - {type: label, pos: [18, 72], text: "Cut: 240/hour", cue: "two hundred forty"}
-        - {type: label, pos: [50, 28], text: "Drill: the bottleneck", cue: "gone to the"}
+        - {type: label, pos: [50, 28], text: "Drill: the constraint", cue: "Upgrading the drill"}
         - {type: label, pos: [50, 88], text: "60 → 90 parts/hour", cue: "from sixty to ninety"}
-        - {type: label, pos: [82, 72], text: "Paint: next bottleneck", cue: "the paint station"}
+        - {type: label, pos: [82, 72], text: "Paint: next limit", cue: "the paint station"}
 
   - id: S17
     component: big-fact
     chapter: "Remember this"
     say: >-
-      So remember this. A line runs at the speed of its slowest step. Speed up anything else,
-      and you get piles of parts, not more product. Find the bottleneck first.
-      Then make it faster.
+      So if you want more finished parts, find what limits output. Keep that step working.
+      If you still need more capacity, improve that step, and check where the limit moves.
     params:
-      label: "A line runs at the speed of"
-      value: "its slowest step"
-      sub: "Speed up the bottleneck first"
-      cue: "slowest step"
+      label: "Want more output?"
+      value: "Find the limit"
+      sub: "Keep it working · improve it · check again"
+      cue: "find what limits"
 
   - id: S18
     component: end-card

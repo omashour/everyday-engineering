@@ -2,12 +2,12 @@ shorts:
   - title: "A 2× faster machine made 0 extra parts #shorts"
     hook: "2× faster machine, 0 extra parts"
     end: "Full video on the channel"
-    description: "A factory doubled one machine's speed and made zero extra parts. One minimum explains it.\n\nFull video: [paste the main video's link]"
+    description: "Imagine doubling one machine's capacity and getting zero extra finished parts. One minimum explains it.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: A1
         component: photo-overlay
         say: >-
-          This factory doubled a machine's speed and made zero extra parts. Here's why.
+          Imagine doubling a machine's speed and getting zero extra parts. Here's why.
         params:
           src: factory-line.jpg
           credit: "Image: AI-generated"
@@ -17,35 +17,37 @@ shorts:
       - id: A2
         component: equation-steps
         say: >-
-          Every part is cut, then drilled, then painted. Cutting makes one hundred twenty parts
-          an hour. Drilling makes sixty. Painting makes ninety. The line can only run as fast as
-          its slowest step, so it makes sixty. Double the cutter to two hundred forty, and it's
+          Every part is cut, then drilled, then painted. The cutter has capacity for one hundred
+          twenty parts an hour. The drill, sixty. Painting, ninety. The lowest capacity sets the
+          line's output, so it makes sixty. Double the cutter to two hundred forty, and it's
           still sixty.
         params:
           lines:
-            - {tex: "\\min(120,\\ 60,\\ 90) = 60", cue: "Cutting makes"}
+            - {tex: "\\min(120,\\ 60,\\ 90) = 60", cue: "The cutter has"}
             - {tex: "\\min(240,\\ 60,\\ 90) = 60", circle: true, cue: "Double the cutter"}
       - id: A3
         component: big-fact
         say: >-
-          The drill is the bottleneck. Speed it up instead, and output jumps to ninety.
-          The full video shows how to find the bottleneck anywhere.
+          The drill is the bottleneck. Double the drill instead, and the line goes from sixty to
+          ninety finished parts an hour, because painting becomes the limit. The full video shows
+          how to spot the bottleneck before you buy the upgrade.
         params:
-          label: "Speed up the drill instead"
+          label: "Double the drill instead"
           value: "60 → 90"
-          sub: "parts per hour"
-          cue: "output jumps"
-  - title: "Why a faster cashier won't get you coffee sooner #shorts"
-    hook: "A faster cashier won't help"
+          sub: "then painting is the limit"
+          cue: "Double the drill"
+  - title: "Why a Faster Cashier May Not Mean Faster Coffee #shorts"
+    hook: "Faster cashier, same drinks per hour"
     end: "Full video on the channel"
-    description: "Why hiring a faster cashier doesn't get more coffee out the door. It's all about the slowest step.\n\nFull video: [paste the main video's link]"
+    description: "When the barista is already at full speed, a faster cashier can take more orders, but the shop still makes the same number of drinks.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: B1
         component: photo-overlay
         say: >-
-          A faster cashier won't get you your coffee any sooner. Say the cashier takes twenty
-          seconds per order, and the barista takes a minute per drink. The cashier could handle
-          one hundred eighty customers an hour. The barista can make only sixty drinks.
+          A faster cashier can take more orders. But if the barista is already at full speed,
+          the shop still makes sixty drinks an hour. Say every order is one drink. The cashier
+          takes twenty seconds per order, so one hundred eighty orders an hour. The barista takes
+          a minute per drink, so sixty.
         params:
           src: coffee-shop.jpg
           credit: "Image: AI-generated"
@@ -55,16 +57,17 @@ shorts:
       - id: B2
         component: equation-steps
         say: >-
-          So hiring a faster cashier just moves the crowd from the register to the pickup counter.
-          Still sixty drinks an hour. Add a second barista instead, and it doubles to one hundred twenty.
+          So a faster cashier mostly moves some of the waiting to the pickup counter. Add a
+          second barista, with their own machine and space, and the shop can make one hundred twenty.
         params:
           lines:
-            - {tex: "\\min(180,\\ 60) = 60", cue: "Still sixty"}
-            - {tex: "\\min(180,\\ 120) = 120", box: true, cue: "Add a second"}
+            - {tex: "\\min(180,\\ 60) = 60", cue: "a faster cashier"}
+            - {tex: "\\min(180,\\ 120) = 120", box: true, cue: "Add a"}
       - id: B3
         component: big-fact
         say: >-
-          Always speed up the slowest step. The full video shows the math.
+          If you want more drinks per hour, find what's limiting the shop first.
+          The full video shows the math.
         params:
-          value: "Speed up the slowest step"
-          cue: "Always speed up"
+          value: "Find the limit first"
+          cue: "If you want"
