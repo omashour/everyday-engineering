@@ -13,7 +13,7 @@ Why Lines Explode When Workers Are Almost Busy
 ```
 Alternates: 5% Busier Means Twice the Wait · Why a 95% Busy Cashier Doubles Your Wait
 
-## Description (1166 characters)
+## Description (1141 characters)
 ```text
 A cashier who is busy 90% of the time gives an average wait of 9 minutes. Make her 95% busy and the wait jumps to 19. Just three more customers an hour doubles the line.
 
@@ -34,7 +34,7 @@ Chapters
 3:43 Three more customers an hour
 4:08 What to remember
 
-New videos every Friday: math, physics and engineering, explained through everyday things.
+Math, physics and engineering, explained through everyday things.
 Subscribe: https://www.youtube.com/@EverydayEngineeringExplained
 
 #engineering #math #EverydayEngineering
