@@ -1,5 +1,5 @@
 video:
-  id: "009"
+  id: "016"
   topic: T23
   title: "Why Airlines Sell More Seats Than They Have"
   style: "B hook + C body"
@@ -77,7 +77,7 @@ scenes:
       lines:
         - {tex: "P(k \\text{ show}) = \\binom{n}{k}\\,0.9^{k}\\,0.1^{\\,n-k}", cue: "This formula"}
         - {tex: "\\text{average} = np = 100 \\times 0.9 = 90", mark: true, cue: "n times p"}
-        - {tex: "\\text{spread} = \\sqrt{np(1-p)} = \\sqrt{9} = 3", circle: true, note: "only ±3", cue: "works out to three"}
+        - {tex: "\\text{spread} = \\sqrt{np(1-p)} = \\sqrt{9} = 3", circle: true, note: "only ±3", cue: "the spread"}
 
   - id: S06
     component: graph
@@ -91,7 +91,7 @@ scenes:
       heading: "100 bookings"
       x_range: [75, 115]
       y_range: [0, 15]
-      x_label: "number of passengers who show up"
+      x_label: "show-ups"
       y_label: "share of flights (%)"
       functions:
         - {expr: "100*exp(-((x-90)^2)/18)/7.52", color: blue, cue: "piles up"}
@@ -111,7 +111,7 @@ scenes:
       heading: "110 bookings"
       x_range: [75, 115]
       y_range: [0, 15]
-      x_label: "number of passengers who show up"
+      x_label: "show-ups"
       y_label: "share of flights (%)"
       functions:
         - {expr: "100*exp(-((x-90)^2)/18)/7.52", color: muted, dashed: true, cue: "slides right"}
@@ -197,7 +197,7 @@ scenes:
       heading: "Should we take one more booking?"
       lines:
         - {text: "They don't show: no change", cue: "nothing changes"}
-        - {text: "Seat free: +$200 · Others fill it: −$800", cue: "goes up by"}
+        - {text: "Seat free: +$200 · No seat: −$800", cue: "goes up by"}
         - {tex: "\\text{take it if } P(\\text{others} \\ge 100) < \\dfrac{200}{200+800} = 20\\%", mark: true, box: true, cue: "two hundred over"}
         - {tex: "107 \\text{ bookings: } \\approx 15\\% \\;\\rightarrow\\; \\text{take one more}", cue: "fifteen percent"}
         - {tex: "108 \\text{ bookings: } \\approx 24\\% \\;\\rightarrow\\; \\text{stop}", circle: true, cue: "twenty four"}
@@ -216,7 +216,7 @@ scenes:
       heading: "108 bookings"
       x_range: [75, 115]
       y_range: [0, 15]
-      x_label: "number of passengers who show up"
+      x_label: "show-ups"
       y_label: "share of flights (%)"
       functions:
         - {expr: "100*exp(-((x-97.2)^2)/19.44)/7.815", color: blue, cue: "ninety seven"}
@@ -287,7 +287,7 @@ scenes:
       title: "Every extra booking is a bet"
       overlays:
         - {type: callout, pos: [28, 50], text: "Volunteers wanted", side: left, cue: "ask for volunteers"}
-        - {type: label, pos: [72, 32], text: "Fill a seat, or rebook?", cue: "Every extra booking"}
+        - {type: label, pos: [72, 32], text: "A bet", cue: "Every extra booking"}
 
   - id: S17
     component: bullets
@@ -301,7 +301,7 @@ scenes:
     params:
       heading: "Remember this"
       items:
-        - {text: "Show-ups: a roughly bell-shaped curve", icon: chart-bell, cue: "bell-shaped curve"}
+        - {text: "Show-ups: a roughly bell-shaped curve", icon: chart-histogram, cue: "bell-shaped curve"}
         - {text: "Empty seat ≠ overbooked passenger", icon: armchair, cue: "different costs"}
         - {text: "Add bookings while $P$ < cost ratio", icon: ticket, cue: "keep adding"}
 

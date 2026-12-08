@@ -1,4 +1,4 @@
-# Assets needed: 009 Why Airlines Sell More Seats Than They Have
+# Assets needed: 016 Why Airlines Sell More Seats Than They Have
 
 ## gate.jpg
 Used in S01, S16, the photo thumbnail and Short 1 (A1).
