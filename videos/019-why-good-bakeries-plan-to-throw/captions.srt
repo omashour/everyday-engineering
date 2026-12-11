@@ -1,0 +1,707 @@
+1
+00:00:00,000 --> 00:00:01,920
+This bakery bakes more bread than it
+
+2
+00:00:01,920 --> 00:00:03,120
+expects to sell.
+
+3
+00:00:03,120 --> 00:00:04,480
+Every single day.
+
+4
+00:00:04,480 --> 00:00:06,240
+Some of it goes unsold.
+
+5
+00:00:06,240 --> 00:00:07,520
+That's not a mistake.
+
+6
+00:00:07,520 --> 00:00:10,000
+For this example bakery, a simple model
+
+7
+00:00:10,000 --> 00:00:11,920
+says it's exactly the plan that makes the
+
+8
+00:00:11,920 --> 00:00:12,800
+most money.
+
+9
+00:00:12,800 --> 00:00:14,560
+Let's work out why, with one of the
+
+10
+00:00:14,560 --> 00:00:16,080
+classic problems in industrial
+
+11
+00:00:16,080 --> 00:00:17,040
+engineering.
+
+12
+00:00:17,040 --> 00:00:18,800
+Here's our example bakery.
+
+13
+00:00:18,800 --> 00:00:21,040
+A loaf sells for four dollars and costs
+
+14
+00:00:21,040 --> 00:00:22,240
+one dollar to bake.
+
+15
+00:00:22,240 --> 00:00:24,560
+In the base case, anything unsold at
+
+16
+00:00:24,560 --> 00:00:26,080
+closing is worth nothing.
+
+17
+00:00:26,080 --> 00:00:28,400
+Profit here is just sales minus baking
+
+18
+00:00:28,400 --> 00:00:30,960
+costs. The bakery bakes once each morning,
+
+19
+00:00:30,960 --> 00:00:32,160
+with no second batch.
+
+20
+00:00:32,160 --> 00:00:33,760
+And demand is uncertain.
+
+21
+00:00:33,760 --> 00:00:35,680
+In our model, the bread customers want
+
+22
+00:00:35,760 --> 00:00:38,000
+each day is spread evenly between sixty
+
+23
+00:00:38,000 --> 00:00:39,600
+and one hundred forty loaves.
+
+24
+00:00:39,600 --> 00:00:41,360
+We'll treat it as a smooth range, which
+
+25
+00:00:41,360 --> 00:00:42,400
+keeps the math clean.
+
+26
+00:00:42,400 --> 00:00:44,320
+That's an average of one hundred.
+
+27
+00:00:44,320 --> 00:00:46,320
+Every morning, the baker can get it wrong
+
+28
+00:00:46,320 --> 00:00:48,960
+in two ways. Bake too few, and a customer
+
+29
+00:00:48,960 --> 00:00:51,280
+walks away. That's a missed sale, worth
+
+30
+00:00:51,280 --> 00:00:53,640
+four dollars minus one, so three dollars
+
+31
+00:00:53,680 --> 00:00:54,800
+of lost profit.
+
+32
+00:00:54,800 --> 00:00:56,880
+Engineers call it the underage cost.
+
+33
+00:00:57,190 --> 00:00:59,510
+Bake too many, and a loaf goes unsold.
+
+34
+00:00:59,510 --> 00:01:01,510
+That's the one dollar it cost to bake, the
+
+35
+00:01:01,510 --> 00:01:02,710
+overage cost.
+
+36
+00:01:02,710 --> 00:01:04,950
+Running out costs three times as much as
+
+37
+00:01:04,950 --> 00:01:06,390
+baking one too many.
+
+38
+00:01:06,390 --> 00:01:08,070
+So what should the baker do?
+
+39
+00:01:08,070 --> 00:01:10,150
+The obvious answer is to bake the average,
+
+40
+00:01:10,150 --> 00:01:11,430
+one hundred loaves.
+
+41
+00:01:11,430 --> 00:01:13,350
+But then, whenever customers want more
+
+42
+00:01:13,350 --> 00:01:15,190
+than one hundred, some go home without
+
+43
+00:01:15,190 --> 00:01:17,430
+bread. In our model, that's about half of
+
+44
+00:01:17,430 --> 00:01:18,230
+all days.
+
+45
+00:01:18,230 --> 00:01:19,750
+Here's a better way to think.
+
+46
+00:01:19,750 --> 00:01:22,070
+Ask about one extra loaf at a time.
+
+47
+00:01:22,070 --> 00:01:24,710
+Say p is the chance that loaf sells.
+
+48
+00:01:24,710 --> 00:01:26,950
+If it sells, you gain three dollars.
+
+49
+00:01:26,950 --> 00:01:29,110
+If it doesn't, you lose one dollar.
+
+50
+00:01:29,110 --> 00:01:31,670
+So the extra loaf is worth baking when p
+
+51
+00:01:31,830 --> 00:01:34,310
+times three is more than one minus p,
+
+52
+00:01:34,550 --> 00:01:37,110
+times one. Solve that, and you get p
+
+53
+00:01:37,270 --> 00:01:38,790
+greater than one quarter.
+
+54
+00:01:38,790 --> 00:01:41,510
+At exactly one in four, it breaks even.
+
+55
+00:01:41,510 --> 00:01:43,910
+So keep baking while the next loaf has
+
+56
+00:01:43,910 --> 00:01:46,310
+more than a one in four chance of selling.
+
+57
+00:01:46,310 --> 00:01:48,390
+Written in general, that rule is called
+
+58
+00:01:48,390 --> 00:01:49,750
+the critical ratio.
+
+59
+00:01:49,750 --> 00:01:51,830
+It's the underage cost divided by the
+
+60
+00:01:51,830 --> 00:01:54,470
+underage cost plus the overage cost.
+
+61
+00:01:54,470 --> 00:01:56,630
+Three over three plus one is three
+
+62
+00:01:56,630 --> 00:01:58,550
+quarters. So bake enough to meet all
+
+63
+00:01:58,550 --> 00:02:00,870
+demand on seventy five percent of days.
+
+64
+00:02:00,900 --> 00:02:02,500
+Operations researchers call this the
+
+65
+00:02:02,900 --> 00:02:04,660
+newsvendor problem, after a newspaper
+
+66
+00:02:04,660 --> 00:02:06,580
+seller deciding how many papers to buy
+
+67
+00:02:06,580 --> 00:02:07,700
+each morning.
+
+68
+00:02:07,700 --> 00:02:09,460
+Now turn that into loaves.
+
+69
+00:02:09,460 --> 00:02:11,700
+This graph shows the chance that demand is
+
+70
+00:02:11,700 --> 00:02:13,380
+at or below each number.
+
+71
+00:02:13,380 --> 00:02:15,700
+It climbs in a straight line, from zero at
+
+72
+00:02:15,700 --> 00:02:18,260
+sixty to one at one hundred forty.
+
+73
+00:02:18,260 --> 00:02:20,500
+Find seventy five percent on the side, go
+
+74
+00:02:20,500 --> 00:02:22,090
+across to the line, and down.
+
+75
+00:02:22,100 --> 00:02:24,180
+One hundred twenty loaves.
+
+76
+00:02:24,180 --> 00:02:25,690
+On three days out of four, one hundred
+
+77
+00:02:25,700 --> 00:02:27,300
+twenty is enough.
+
+78
+00:02:27,300 --> 00:02:29,860
+On the fourth, some customers miss out.
+
+79
+00:02:29,860 --> 00:02:31,300
+Does it really pay?
+
+80
+00:02:31,300 --> 00:02:33,300
+Here's the average daily profit for every
+
+81
+00:02:33,300 --> 00:02:35,940
+batch size. Bake sixty, and you sell every
+
+82
+00:02:35,940 --> 00:02:37,130
+loaf, but you only make one hundred eighty
+
+83
+00:02:37,140 --> 00:02:40,420
+dollars. The curve rises, peaks, and
+
+84
+00:02:40,420 --> 00:02:42,500
+falls. The peak is at one hundred twenty
+
+85
+00:02:42,500 --> 00:02:45,060
+loaves, two hundred seventy dollars a day.
+
+86
+00:02:45,060 --> 00:02:47,210
+Baking the average, one hundred, earns two
+
+87
+00:02:47,220 --> 00:02:48,340
+hundred sixty.
+
+88
+00:02:48,340 --> 00:02:49,780
+Let's check the peak.
+
+89
+00:02:49,780 --> 00:02:52,420
+When demand is spread evenly between sixty
+
+90
+00:02:52,420 --> 00:02:54,260
+and one hundred forty, the average
+
+91
+00:02:54,260 --> 00:02:57,227
+leftover is Q minus sixty, squared, over
+
+92
+00:02:57,237 --> 00:02:58,570
+one hundred sixty.
+
+93
+00:02:58,570 --> 00:03:00,240
+At one hundred twenty loaves, that's
+
+94
+00:03:00,250 --> 00:03:02,570
+twenty two and a half left over, so you
+
+95
+00:03:02,570 --> 00:03:04,410
+sell ninety seven and a half loaves on
+
+96
+00:03:04,410 --> 00:03:06,112
+average. Four dollars times ninety seven
+
+97
+00:03:06,122 --> 00:03:08,490
+and a half is three hundred ninety dollars
+
+98
+00:03:08,810 --> 00:03:10,320
+of sales. Subtract the one hundred twenty
+
+99
+00:03:10,330 --> 00:03:12,587
+dollars it cost to bake, and you get two
+
+100
+00:03:12,597 --> 00:03:14,010
+hundred seventy.
+
+101
+00:03:14,010 --> 00:03:15,210
+Side by side.
+
+102
+00:03:15,210 --> 00:03:17,040
+Baking one hundred twenty instead of one
+
+103
+00:03:17,050 --> 00:03:19,130
+hundred, some customers miss out on a
+
+104
+00:03:19,130 --> 00:03:20,970
+quarter of days instead of half.
+
+105
+00:03:20,970 --> 00:03:23,050
+You sell seven and a half more loaves on
+
+106
+00:03:23,050 --> 00:03:25,210
+average. You also have twelve and a half
+
+107
+00:03:25,210 --> 00:03:26,170
+more left over.
+
+108
+00:03:26,170 --> 00:03:28,120
+But profit goes from two hundred sixty to
+
+109
+00:03:28,130 --> 00:03:29,610
+two hundred seventy dollars a day.
+
+110
+00:03:29,610 --> 00:03:31,930
+Ten dollars a day doesn't sound like much.
+
+111
+00:03:31,930 --> 00:03:33,930
+But if the bakery opens every day of the
+
+112
+00:03:33,930 --> 00:03:34,800
+year, that's about three thousand six
+
+113
+00:03:34,810 --> 00:03:37,850
+hundred fifty dollars, with the same oven
+
+114
+00:03:37,850 --> 00:03:39,530
+and the same customers.
+
+115
+00:03:39,530 --> 00:03:41,850
+The answer depends on the costs, not just
+
+116
+00:03:41,850 --> 00:03:44,490
+the demand. If a loaf costs two dollars to
+
+117
+00:03:44,490 --> 00:03:46,570
+bake, running out and over baking cost the
+
+118
+00:03:46,570 --> 00:03:49,050
+same, and the ratio drops to one half.
+
+119
+00:03:49,050 --> 00:03:50,970
+Then baking the average is right.
+
+120
+00:03:50,970 --> 00:03:52,970
+If it costs three dollars, bake only
+
+121
+00:03:52,970 --> 00:03:55,740
+eighty. Now go back to a one dollar loaf,
+
+122
+00:03:55,740 --> 00:03:57,900
+but say day old loaves sell for fifty
+
+123
+00:03:57,900 --> 00:04:00,380
+cents. A leftover then loses only fifty
+
+124
+00:04:00,380 --> 00:04:02,370
+cents. The ratio rises to about eighty six
+
+125
+00:04:02,380 --> 00:04:04,210
+percent. Bake about one hundred twenty
+
+126
+00:04:04,220 --> 00:04:05,340
+nine.
+
+127
+00:04:05,500 --> 00:04:07,740
+Once you see it, the same problem is
+
+128
+00:04:07,740 --> 00:04:09,980
+everywhere. Anything you order once,
+
+129
+00:04:10,060 --> 00:04:11,580
+before you know the demand.
+
+130
+00:04:11,580 --> 00:04:13,180
+Fresh food and flowers.
+
+131
+00:04:13,180 --> 00:04:15,900
+Newspapers. Seasonal clothes and holiday
+
+132
+00:04:15,900 --> 00:04:17,580
+toys, ordered months ahead.
+
+133
+00:04:17,580 --> 00:04:19,740
+Food and merchandise for a concert or a
+
+134
+00:04:19,740 --> 00:04:22,220
+game. Each time, the answer starts the
+
+135
+00:04:22,220 --> 00:04:24,540
+same way. Compare the cost of running out
+
+136
+00:04:24,540 --> 00:04:26,860
+with the cost of having too much.
+
+137
+00:04:26,860 --> 00:04:28,300
+Some fine print.
+
+138
+00:04:28,300 --> 00:04:30,620
+Our smooth, evenly spread demand is a
+
+139
+00:04:30,620 --> 00:04:31,740
+simplification.
+
+140
+00:04:31,740 --> 00:04:33,740
+Real bakeries estimate demand from their
+
+141
+00:04:33,740 --> 00:04:34,700
+sales history.
+
+142
+00:04:34,700 --> 00:04:36,860
+But on days they sell out, the record
+
+143
+00:04:36,860 --> 00:04:39,340
+misses customers who wanted more, so sales
+
+144
+00:04:39,340 --> 00:04:40,860
+can understate demand.
+
+145
+00:04:41,100 --> 00:04:43,180
+The critical ratio rule works with other
+
+146
+00:04:43,180 --> 00:04:44,770
+demand patterns too, and the seventy five
+
+147
+00:04:44,780 --> 00:04:47,180
+percent comes from these costs.
+
+148
+00:04:47,180 --> 00:04:49,260
+If a customer who finds empty shelves
+
+149
+00:04:49,260 --> 00:04:51,420
+might not come back, running out costs
+
+150
+00:04:51,420 --> 00:04:53,260
+more than three dollars, so the model
+
+151
+00:04:53,260 --> 00:04:55,020
+favors baking even more.
+
+152
+00:04:55,020 --> 00:04:57,180
+And leftovers that are donated or sold at
+
+153
+00:04:57,180 --> 00:04:58,700
+a discount don't go to waste.
+
+154
+00:04:58,750 --> 00:05:00,590
+If they bring money back, they lower the
+
+155
+00:05:00,590 --> 00:05:01,870
+overage cost.
+
+156
+00:05:01,870 --> 00:05:03,550
+So back to our bakery.
+
+157
+00:05:03,550 --> 00:05:05,470
+With average demand of one hundred, the
+
+158
+00:05:05,470 --> 00:05:07,113
+best plan in our model is to bake one
+
+159
+00:05:07,123 --> 00:05:09,140
+hundred twenty, and expect about twenty
+
+160
+00:05:09,150 --> 00:05:11,390
+two and a half loaves left over on an
+
+161
+00:05:11,390 --> 00:05:14,030
+average day. That leftover bread isn't a
+
+162
+00:05:14,030 --> 00:05:16,430
+mistake. It's what it costs to turn far
+
+163
+00:05:16,430 --> 00:05:18,750
+fewer customers away, one day in four
+
+164
+00:05:18,830 --> 00:05:20,270
+instead of one day in two.
+
+165
+00:05:20,270 --> 00:05:21,310
+Remember this.
+
+166
+00:05:21,310 --> 00:05:23,630
+Making too little and making too much are
+
+167
+00:05:23,630 --> 00:05:26,190
+two mistakes, with two different costs.
+
+168
+00:05:26,190 --> 00:05:29,070
+The critical ratio is the underage cost
+
+169
+00:05:29,070 --> 00:05:30,750
+over the sum of both.
+
+170
+00:05:30,750 --> 00:05:32,830
+Make enough to meet all demand on that
+
+171
+00:05:32,830 --> 00:05:33,950
+share of days.
+
+172
+00:05:33,950 --> 00:05:36,030
+And when a missed sale costs more than a
+
+173
+00:05:36,030 --> 00:05:38,510
+leftover, the model says bake above
+
+174
+00:05:38,510 --> 00:05:39,630
+average demand.
+
+175
+00:05:39,630 --> 00:05:41,470
+If you liked this video, please give it a
+
+176
+00:05:41,470 --> 00:05:43,310
+like and subscribe for more everyday
+
+177
+00:05:43,310 --> 00:05:44,588
+engineering. Thanks for watching!
