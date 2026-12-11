@@ -1,9 +1,10 @@
 variants:
   - template: equation
-    text: ""
-    highlight: []
-    tex: ""
+    text: "1 LINE BEATS 5"
+    highlight: ["1 LINE"]
+    tex: "16 \\text{ min} \\to 2.2 \\text{ min}"
+    note: "same cashiers!"
   - template: photo
-    image: ""
-    text: ""
-    highlight: []
+    image: serpentine-line.jpg
+    text: "One Line, 7× Shorter Wait"
+    highlight: ["7×"]

@@ -1,5 +1,72 @@
 shorts:
-  - title: ""
-    hook: ""
-    scenes: []
+  - title: "Why one long line beats five short ones #shorts"
+    hook: "One long line, 7× shorter wait"
     end: "Full video on the channel"
+    description: "Five cashiers, five lines: a 16-minute average wait. One shared line: about 2 minutes. Here's why.\n\nFull video: [paste the main video's link]"
+    scenes:
+      - id: A1
+        component: photo-overlay
+        say: >-
+          Five cashiers, five lines. Your average wait is sixteen minutes. Put everyone in
+          one long line, and it drops to about two.
+        params:
+          src: checkout.jpg
+          credit: "Image: AI-generated"
+          overlays:
+            - {type: label, pos: [30, 45], text: "5 lines: 16 min", cue: "sixteen minutes"}
+            - {type: label, pos: [70, 65], text: "1 line: ≈ 2 min", cue: "one long line"}
+      - id: A2
+        component: bullets
+        say: >-
+          Why? In separate lines, a cashier can sit idle while you're stuck behind a full
+          cart in another lane. A simulation shows that happens about two thirds of the time.
+          One shared line makes it impossible. The next free cashier always takes the next
+          person.
+        params:
+          items:
+            - {text: "Idle cashier, stuck customer", icon: user-x, cue: "sit idle"}
+            - {text: "≈ 2/3 of the time", icon: clock, cue: "two thirds"}
+            - {text: "One line: never happens", icon: user-check, cue: "impossible"}
+      - id: A3
+        component: big-fact
+        say: >-
+          Same cashiers, same customers, and about seven times shorter wait. The full video
+          shows the math.
+        params:
+          value: "7×"
+          label: "shorter average wait"
+          cue: "seven times"
+  - title: "Why the other line always moves faster #shorts"
+    hook: "Why the other line wins"
+    end: "Full video on the channel"
+    description: "With five lanes, yours is the fastest only about 1 time in 5. Here's the fix engineers use.\n\nFull video: [paste the main video's link]"
+    scenes:
+      - id: B1
+        component: photo-overlay
+        say: >-
+          Ever notice the other line always moves faster? It's not bad luck. It's math.
+        params:
+          src: checkout.jpg
+          credit: "Image: AI-generated"
+          overlays:
+            - {type: label, pos: [30, 60], text: "your lane", cue: "other line"}
+            - {type: label, pos: [70, 40], text: "the other lane", cue: "moves faster"}
+      - id: B2
+        component: big-fact
+        say: >-
+          With five lanes, yours is the fastest only about one time in five. Four times out
+          of five, some other lane wins. And one slow cart ahead of you blocks your whole lane.
+        params:
+          value: "1 in 5"
+          label: "chance your lane is fastest"
+          cue: "one time in five"
+      - id: B3
+        component: big-fact
+        say: >-
+          The fix is one shared line, where the next free cashier takes the next person.
+          In our example, the average wait drops from sixteen minutes to about two. The full
+          video shows why.
+        params:
+          value: "16 → 2 min"
+          label: "one shared line"
+          cue: "sixteen minutes"

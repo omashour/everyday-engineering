@@ -1,25 +1,378 @@
-# Narration (say) and visuals for every scene. Written by Claude, checked by `npm run validate -- 018`.
 video:
-  id: "018"
+  id: "017"
   topic: T48
   title: "One Long Line Beats Five Short Ones"
-  style: ""            # e.g. "B hook + A body"
-  playlist: math-for-engineers
+  style: "B hook + C body"
+  playlist: industrial-engineering
+  phase: industrial
+  series: null
   voice_note: ""
-  pronounce: {}
+  pronounce: {Erlang: AIR-lahng}
 
 scenes:
   - id: S01
-    component: title-card
-    chapter: "Intro"
+    component: photo-overlay
+    chapter: "16 minutes or 2?"
     say: >-
-      Replace me with the hook.
+      Five cashiers, five short lines. Or one long line that snakes across the room.
+      The long line looks worse. But with the same cashiers, your average wait drops
+      from sixteen minutes to about two.
     params:
-      title: "One Long Line Beats Five Short Ones"
+      src: checkout.jpg
+      credit: "Image: AI-generated"
+      title: "Five short lines or one long one?"
+      overlays:
+        - {type: callout, pos: [25, 50], text: "5 separate lines", side: left, cue: "five short lines"}
+        - {type: label, pos: [72, 30], text: "Average wait: 16 min", cue: "sixteen minutes"}
+        - {type: label, pos: [72, 55], text: "One shared line: ≈ 2 min", cue: "about two"}
 
-  - id: S99
-    component: end-card
+  - id: S02
+    component: title-card
+    say: Let's find out why, with the math engineers use to design waiting lines.
+    params: {kicker: "Everyday Engineering · Industrial Engineering", title: "One Long Line Beats Five Short Ones"}
+
+  - id: S03
+    component: bullets
+    chapter: "The setup"
     say: >-
-      See you in the next one.
+      Here's the setup. A store has five cashiers. Each one takes four minutes per customer,
+      on average. Customers arrive at random, sixty an hour in total. Some have a few items
+      and some have a full cart, so service times are random too. And for now, nobody
+      switches lines.
     params:
-      line: ""
+      heading: "The store"
+      items:
+        - {text: "5 cashiers", icon: building-store, cue: "five cashiers"}
+        - {text: "4 min per customer, on average", icon: clock, cue: "four minutes"}
+        - {text: "60 customers an hour, at random", icon: users, cue: "sixty an hour"}
+        - {text: "Random service times", icon: shopping-cart, cue: "random too"}
+        - {text: "No line switching (for now)", icon: arrows-exchange, cue: "nobody switches lines"}
+
+  - id: S04
+    component: equation-steps
+    chapter: "Eighty percent busy"
+    say: >-
+      First, how busy is each cashier? One cashier serves fifteen customers an hour,
+      because sixty minutes divided by four is fifteen. Five cashiers can serve seventy five
+      an hour. Sixty arrive. That's lambda, the arrival rate. Sixty over seventy five is
+      zero point eight. Every cashier is busy eighty percent of the time. Engineers call this
+      the utilization, written with the Greek letter rho.
+    params:
+      heading: "How busy is each cashier?"
+      size: l
+      lines:
+        - {tex: "\\mu = \\dfrac{60}{4} = 15 \\text{ per hour}", cue: "fifteen customers an hour"}
+        - {tex: "c\\,\\mu = 5 \\times 15 = 75 \\text{ per hour}", cue: "seventy five"}
+        - {tex: "\\rho = \\dfrac{\\lambda}{c\\,\\mu} = \\dfrac{60}{75} = 0.8", mark: true, box: true, note: "80% busy", cue: "zero point eight"}
+
+  - id: S05
+    component: equation-steps
+    chapter: "Five separate lines"
+    say: >-
+      Start with five separate lines. Each customer picks a lane and stays in it. So each
+      lane gets twelve customers an hour, and each cashier is still eighty percent busy.
+      A line with one server has a simple formula. If you saw our video on waiting lines,
+      it's the same one. The average wait in line is rho over one minus rho, times the
+      service time. Zero point eight over zero point two is four. Four times four minutes
+      is sixteen minutes.
+    params:
+      heading: "Five separate lines"
+      figure_side: left
+      figure:
+        view: [600, 360]
+        items:
+          - {type: rect, pos: [20, 30], size: [80, 40], fill: navy, cue: "five separate lines"}
+          - {type: rect, pos: [135, 30], size: [80, 40], fill: navy, cue: "five separate lines"}
+          - {type: rect, pos: [250, 30], size: [80, 40], fill: navy, cue: "five separate lines"}
+          - {type: rect, pos: [365, 30], size: [80, 40], fill: navy, cue: "five separate lines"}
+          - {type: rect, pos: [480, 30], size: [80, 40], fill: navy, cue: "five separate lines"}
+          - {type: circle, pos: [60, 110], r: 16, fill: blue, cue: "picks a lane"}
+          - {type: circle, pos: [60, 160], r: 16, fill: blue, cue: "picks a lane"}
+          - {type: circle, pos: [60, 210], r: 16, fill: blue, cue: "picks a lane"}
+          - {type: circle, pos: [290, 110], r: 16, fill: blue, cue: "picks a lane"}
+          - {type: circle, pos: [290, 160], r: 16, fill: blue, cue: "picks a lane"}
+          - {type: circle, pos: [405, 110], r: 16, fill: blue, cue: "picks a lane"}
+          - {type: circle, pos: [405, 160], r: 16, fill: blue, cue: "picks a lane"}
+          - {type: circle, pos: [405, 210], r: 16, fill: blue, cue: "picks a lane"}
+          - {type: circle, pos: [405, 260], r: 16, fill: blue, cue: "picks a lane"}
+          - {type: circle, pos: [520, 110], r: 16, fill: blue, cue: "picks a lane"}
+      lines:
+        - {tex: "\\lambda_{\\text{lane}} = 60/5 = 12 \\text{ per hour}", cue: "twelve customers an hour"}
+        - {tex: "W_q = \\dfrac{\\rho}{1-\\rho} \\times \\text{service time}", mark: true, cue: "rho over one minus rho"}
+        - {tex: "W_q = \\dfrac{0.8}{0.2} \\times 4 = 16 \\text{ min}", box: true, circle: true, cue: "is sixteen minutes"}
+
+  - id: S06
+    component: diagram
+    chapter: "The idle cashier"
+    say: >-
+      But look at what happens in real lanes. Lane two is empty, and its cashier is standing
+      there with nothing to do. Lane four has four people waiting. That free cashier can't
+      help them, because they're stuck in the wrong line. A computer simulation of these
+      five lanes shows how often this happens. About two thirds of the time, at least one
+      cashier is idle while somebody else is waiting.
+    params:
+      heading: "The wasted cashier"
+      view: [1000, 560]
+      caption: "Simulation: 5 separate lanes, 80% busy, no switching"
+      items:
+        - {type: rect, pos: [70, 50], size: [100, 50], fill: navy, cue: "real lanes"}
+        - {type: rect, pos: [250, 50], size: [100, 50], fill: navy, cue: "real lanes"}
+        - {type: rect, pos: [430, 50], size: [100, 50], fill: navy, cue: "real lanes"}
+        - {type: rect, pos: [610, 50], size: [100, 50], fill: navy, cue: "real lanes"}
+        - {type: rect, pos: [790, 50], size: [100, 50], fill: navy, cue: "real lanes"}
+        - {type: circle, pos: [120, 150], r: 22, fill: blue, cue: "real lanes"}
+        - {type: circle, pos: [120, 210], r: 22, fill: blue, cue: "real lanes"}
+        - {type: circle, pos: [120, 270], r: 22, fill: blue, cue: "real lanes"}
+        - {type: circle, pos: [480, 150], r: 22, fill: blue, cue: "real lanes"}
+        - {type: circle, pos: [480, 210], r: 22, fill: blue, cue: "real lanes"}
+        - {type: circle, pos: [660, 150], r: 22, fill: blue, cue: "real lanes"}
+        - {type: circle, pos: [660, 210], r: 22, fill: blue, cue: "real lanes"}
+        - {type: circle, pos: [660, 270], r: 22, fill: blue, cue: "real lanes"}
+        - {type: circle, pos: [660, 330], r: 22, fill: blue, cue: "real lanes"}
+        - {type: circle, pos: [840, 150], r: 22, fill: blue, cue: "real lanes"}
+        - {type: text, pos: [300, 170], text: "idle!", hand: true, size: l, color: red, cue: "nothing to do"}
+        - {type: arrow, from: [630, 330], to: [330, 120], color: red, dashed: true, cue: "can't help them"}
+        - {type: text, pos: [700, 430], text: "stuck in the wrong line", hand: true, color: red, cue: "the wrong line"}
+
+  - id: S07
+    component: big-fact
+    say: >-
+      Two thirds of the time. That's capacity the store is paying for and throwing away.
+      Every minute a cashier stands idle while you wait in another lane is a minute of
+      wasted work.
+    params:
+      value: "≈ 2/3"
+      label: "of the time, a cashier sits idle"
+      sub: "while someone else is waiting"
+      cue: "Two thirds"
+
+  - id: S08
+    component: diagram
+    chapter: "One shared line"
+    say: >-
+      Now put everyone in one line. The person at the front goes to whichever cashier is
+      free next. With one shared line, it's impossible for a cashier to sit idle while
+      someone is waiting. The moment any cashier frees up, the next person walks over.
+      The same five cashiers, the same sixty customers, the same four minutes each.
+      Only the line changed.
+    params:
+      heading: "One shared line"
+      view: [1000, 560]
+      items:
+        - {type: rect, pos: [70, 50], size: [100, 50], fill: navy, cue: "everyone in one line"}
+        - {type: rect, pos: [250, 50], size: [100, 50], fill: navy, cue: "everyone in one line"}
+        - {type: rect, pos: [430, 50], size: [100, 50], fill: navy, cue: "everyone in one line"}
+        - {type: rect, pos: [610, 50], size: [100, 50], fill: navy, cue: "everyone in one line"}
+        - {type: rect, pos: [790, 50], size: [100, 50], fill: navy, cue: "everyone in one line"}
+        - {type: line, from: [160, 295], to: [860, 295], color: muted, dashed: true, cue: "everyone in one line"}
+        - {type: line, from: [160, 365], to: [860, 365], color: muted, dashed: true, cue: "everyone in one line"}
+        - {type: circle, pos: [200, 330], r: 22, fill: blue, cue: "everyone in one line"}
+        - {type: circle, pos: [320, 330], r: 22, fill: blue, cue: "everyone in one line"}
+        - {type: circle, pos: [440, 330], r: 22, fill: blue, cue: "everyone in one line"}
+        - {type: circle, pos: [560, 330], r: 22, fill: blue, cue: "everyone in one line"}
+        - {type: circle, pos: [680, 330], r: 22, fill: blue, cue: "everyone in one line"}
+        - {type: circle, pos: [800, 330], r: 22, fill: blue, cue: "everyone in one line"}
+        - {type: text, pos: [200, 400], text: "front", size: s, cue: "at the front"}
+        - {type: arrow, from: [210, 300], to: [300, 115], color: red, cue: "free next"}
+        - {type: text, pos: [500, 480], text: "no cashier idles while anyone waits", hand: true, color: red, cue: "impossible"}
+
+  - id: S09
+    component: equation-steps
+    chapter: "The Erlang C formula"
+    say: >-
+      To get the wait for one shared line, engineers use a formula from about a hundred
+      years ago. Agner Erlang, a Danish engineer, worked it out for telephone exchanges,
+      where calls wait for a free line. It's called the Erlang C formula. It gives the chance
+      that an arriving customer has to wait at all. It looks heavy, but it only needs two
+      numbers. c is the number of cashiers. a is the load, the arrival rate times the
+      service time.
+    params:
+      heading: "The Erlang C formula"
+      lines:
+        - {tex: "C(c,a) = \\dfrac{\\frac{a^c}{c!}\\cdot\\frac{1}{1-\\rho}}{\\sum_{k=0}^{c-1}\\frac{a^k}{k!} + \\frac{a^c}{c!}\\cdot\\frac{1}{1-\\rho}}", mark: true, note: "chance you wait", cue: "Erlang C formula"}
+        - {tex: "c = \\text{number of cashiers}", cue: "number of cashiers"}
+        - {tex: "a = \\lambda \\times \\text{service time}, \\quad \\rho = a/c", cue: "the load"}
+
+  - id: S10
+    component: equation-steps
+    chapter: "Plugging in"
+    say: >-
+      For our store, sixty customers an hour is one customer per minute. One per minute
+      times four minutes gives a load of four. Put c equals five and a equals four into the
+      formula, and you get zero point five five four. So in one shared line, you have to
+      wait only about fifty five percent of the time. The average wait is that chance times
+      the service time, divided by c times one minus rho. That's zero point five five four
+      times four, over one. About two point two minutes.
+    params:
+      heading: "One shared line, 80% busy"
+      lines:
+        - {tex: "a = 1 \\text{ per min} \\times 4 \\text{ min} = 4", cue: "a load of four"}
+        - {tex: "C(5,4) \\approx 0.554", circle: true, cue: "zero point five five four. So"}
+        - {tex: "W_q = \\dfrac{C \\times \\text{service time}}{c\\,(1-\\rho)}", cue: "divided by c"}
+        - {tex: "W_q = \\dfrac{0.554 \\times 4}{5 \\times 0.2} \\approx 2.2 \\text{ min}", box: true, cue: "two point two minutes"}
+
+  - id: S11
+    component: table
+    chapter: "Side by side"
+    say: >-
+      Here they are side by side. With separate lines, you have to wait eighty percent of
+      the time. With one line, fifty five percent. The average wait drops from sixteen
+      minutes to two point two. That's about seven times shorter. And the long waits almost
+      vanish. The chance of waiting more than ten minutes falls from almost one in two to
+      about one in twenty two.
+    params:
+      heading: "At 80% busy (random arrivals and service)"
+      headers: ["", "5 separate lines", "1 shared line"]
+      rows:
+        - ["Chance you wait at all", "80%", "55%"]
+        - ["Average wait", "16 min", "2.2 min"]
+        - ["Chance of waiting over 10 min", "49%", "4.5%"]
+      row_cues: ["you have to wait", "sixteen minutes", "more than ten minutes"]
+      highlight: {row: 1, cue: "seven times shorter"}
+
+  - id: S12
+    component: graph
+    chapter: "The two curves"
+    say: >-
+      Here's the whole story as a graph. Across the bottom is how busy the cashiers are.
+      Up the side is the average wait. The red curve is five separate lines. The blue curve
+      is one shared line. Both curves shoot up as the cashiers get close to full. But the
+      red one takes off much earlier. At eighty percent busy, it's already at sixteen
+      minutes, while the blue curve has barely left the floor.
+    params:
+      heading: "Average wait vs. how busy (5 cashiers, 4 min each)"
+      x_range: [50, 95]
+      y_range: [0, 40]
+      x_label: "how busy each cashier is (%)"
+      y_label: "average wait (min)"
+      functions:
+        - {expr: "4*(x/100)/(1-x/100)", label: "5 separate lines", color: red, cue: "red curve"}
+        - {expr: "(((x/20)^5/120)/(1-x/100))/(1+x/20+(x/20)^2/2+(x/20)^3/6+(x/20)^4/24+((x/20)^5/120)/(1-x/100))*4/(5*(1-x/100))", label: "1 shared line", color: blue, cue: "blue curve"}
+      vlines: [{x: 80, cue: "eighty percent busy"}]
+      points:
+        - {x: 80, y: 16, label: "16 min", cue: "already at sixteen"}
+        - {x: 80, y: 2.2, cue: "barely left the floor"}
+      side:
+        - {tex: "\\text{At } 80\\%:\\ 16 \\text{ vs } 2.2 \\text{ min}", cue: "barely left"}
+
+  - id: S13
+    component: table
+    chapter: "Busier and busier"
+    say: >-
+      What if the store gets busier, or quieter? At fifty percent busy, separate lines
+      average four minutes, and one line averages a fraction of a minute. At seventy
+      percent, about nine minutes against one. At eighty percent, sixteen against two point
+      two. At ninety percent, it's thirty six minutes against about six. At ninety five
+      percent, seventy six minutes against fourteen. The gap in minutes keeps growing.
+      Busy systems need pooling the most.
+    params:
+      heading: "Average wait, 5 cashiers, 4 min each"
+      headers: ["How busy", "5 separate lines", "1 shared line"]
+      rows:
+        - ["50%", "4.0 min", "0.2 min"]
+        - ["70%", "9.3 min", "1.0 min"]
+        - ["80%", "16 min", "2.2 min"]
+        - ["90%", "36 min", "6.1 min"]
+        - ["95%", "76 min", "14 min"]
+      row_cues: ["fifty percent busy", "seventy percent", "eighty percent", "ninety percent", "ninety five percent"]
+      highlight: {row: 4, cue: "keeps growing"}
+
+  - id: S14
+    component: bullets
+    chapter: "Why pooling wins"
+    say: >-
+      So why does one line win? Three reasons. First, a cashier is never idle while someone
+      waits. Second, a slow customer can only tie up one cashier. In separate lines, a slow
+      customer ahead of you blocks your whole lane. Third, bad luck is shared by everyone,
+      instead of landing on whoever picked the wrong lane. And as a bonus, it's fair.
+      First come, first served, every time.
+    params:
+      heading: "Why one line wins"
+      items:
+        - {text: "No cashier idles while anyone waits", icon: user-check, cue: "never idle"}
+        - {text: "A slow customer can't trap your lane", icon: shopping-cart, cue: "slow customer can"}
+        - {text: "Bad luck is shared by everyone", icon: dice, cue: "shared by everyone"}
+        - {text: "First come, first served", icon: list-numbers, cue: "First come"}
+
+  - id: S15
+    component: big-fact
+    chapter: "The other line"
+    say: >-
+      That's also why the other line always seems to move faster. With five lanes, your lane
+      is the fastest only about one time in five. Four times out of five, some other lane
+      beats yours. With one shared line, there is no other lane to envy.
+    params:
+      value: "1 in 5"
+      label: "chance your lane is the fastest"
+      sub: "with five separate lines"
+      cue: "one time in five"
+
+  - id: S16
+    component: photo-overlay
+    chapter: "Where engineers use this"
+    say: >-
+      Once you know this, you'll see it everywhere. Airport check in and security. Banks
+      and post offices. Theme park rides. That snaking line with ropes, feeding the next
+      free counter, is pooling. Call centers do it with phone calls. All calls wait in one
+      queue, and the next free agent takes the next call. That's exactly the telephone
+      problem Erlang was solving.
+    params:
+      src: serpentine-line.jpg
+      credit: "Image: AI-generated"
+      title: "One line, many counters"
+      overlays:
+        - {type: callout, pos: [30, 68], text: "one shared line", side: left, cue: "snaking line"}
+        - {type: label, pos: [74, 36], text: "next free counter", cue: "next free counter"}
+        - {type: label, pos: [74, 60], text: "call centers do it too", cue: "Call centers"}
+
+  - id: S17
+    component: bullets
+    chapter: "The fine print"
+    say: >-
+      There's some fine print. Our model assumed nobody switches lanes. Real shoppers do,
+      and that narrows the gap, but it rarely closes it completely, because you can't see
+      who has the slow cart. Walking from the front of the line to a free counter adds a
+      few seconds per customer. A single line needs floor space. And a long line looks
+      slower, even when it isn't. That's why some stores use one line with a screen calling
+      the next free cashier.
+    params:
+      heading: "The fine print"
+      items:
+        - {text: "People switch lanes, which narrows the gap", icon: arrows-exchange, cue: "Real shoppers do"}
+        - {text: "Walking to a counter takes seconds", icon: walk, cue: "few seconds"}
+        - {text: "A long line needs floor space", icon: ruler-measure, cue: "floor space"}
+        - {text: "A long line looks slower", icon: eye, cue: "looks slower"}
+
+  - id: S18
+    component: big-fact
+    chapter: "Back to the checkout"
+    say: >-
+      So back to our store. Same five cashiers. Same sixty customers an hour. Same four
+      minutes each. Just turning five lines into one cuts the average wait from sixteen
+      minutes to about two. No new staff, no faster scanners. Just better math.
+    params:
+      value: "16 → 2.2 min"
+      label: "Same 5 cashiers, same customers"
+      sub: "only the line changed"
+      cue: "sixteen minutes to about two"
+
+  - id: S19
+    component: bullets
+    chapter: "Remember this"
+    say: >-
+      Remember this. Separate lines waste capacity, because a server can sit idle while you
+      wait. One shared line pools the servers, so that never happens. The Erlang C formula
+      tells you exactly how much that's worth. And the busier the system, the more pooling
+      matters.
+    params:
+      heading: "Remember this"
+      items:
+        - {text: "Separate lines waste idle servers", icon: user-x, cue: "waste capacity"}
+        - {text: "One shared line pools the servers", icon: users-group, cue: "pools the servers"}
+        - {text: "Erlang C gives the shared-line wait", icon: math-function, cue: "Erlang C formula"}
+        - {text: "Busier systems gain the most", icon: trending-up, cue: "busier the system"}
+
+  - id: S20
+    component: end-card
+    say: If you enjoyed this one, please give it a like and subscribe for more everyday engineering. Thanks for watching!
+    params: {line: "Thanks for watching"}
