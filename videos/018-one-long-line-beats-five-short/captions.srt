@@ -1,0 +1,859 @@
+1
+00:00:00,000 --> 00:00:02,400
+Five cashiers, five short lines.
+
+2
+00:00:02,400 --> 00:00:04,800
+Or one long line that snakes across the
+
+3
+00:00:04,800 --> 00:00:07,360
+room. The long line looks worse.
+
+4
+00:00:07,360 --> 00:00:09,360
+But in a standard queueing model, your
+
+5
+00:00:09,360 --> 00:00:11,920
+average wait drops from sixteen minutes to
+
+6
+00:00:11,920 --> 00:00:13,120
+just over two.
+
+7
+00:00:13,120 --> 00:00:15,120
+Let's find out why, with the math
+
+8
+00:00:15,120 --> 00:00:17,760
+engineers use to design waiting lines.
+
+9
+00:00:17,760 --> 00:00:19,040
+Here's the setup.
+
+10
+00:00:19,040 --> 00:00:21,520
+A store has five cashiers, all working at
+
+11
+00:00:21,520 --> 00:00:22,400
+the same speed.
+
+12
+00:00:22,400 --> 00:00:24,960
+Customers arrive randomly, averaging sixty
+
+13
+00:00:24,960 --> 00:00:27,120
+an hour. For the math, we'll model
+
+14
+00:00:27,120 --> 00:00:28,800
+checkout times with an exponential
+
+15
+00:00:28,800 --> 00:00:31,200
+distribution that averages four minutes.
+
+16
+00:00:31,200 --> 00:00:33,680
+With five lines, each shopper picks a lane
+
+17
+00:00:33,680 --> 00:00:35,200
+at random, with an equal chance of
+
+18
+00:00:35,200 --> 00:00:37,200
+choosing any lane, and stays there.
+
+19
+00:00:37,200 --> 00:00:39,200
+No switching, no hunting for the shortest
+
+20
+00:00:39,200 --> 00:00:41,600
+line, and nobody gives up and leaves.
+
+21
+00:00:41,600 --> 00:00:44,160
+First, how busy is each cashier?
+
+22
+00:00:44,160 --> 00:00:46,720
+One cashier serves fifteen customers an
+
+23
+00:00:46,720 --> 00:00:48,720
+hour, because sixty minutes divided by
+
+24
+00:00:48,720 --> 00:00:50,080
+four is fifteen.
+
+25
+00:00:50,080 --> 00:00:52,480
+Five cashiers can serve seventy five an
+
+26
+00:00:52,480 --> 00:00:54,080
+hour. Sixty arrive.
+
+27
+00:00:54,080 --> 00:00:56,080
+That's lambda, the arrival rate.
+
+28
+00:00:56,080 --> 00:00:57,510
+Sixty over seventy five is zero point
+
+29
+00:00:57,520 --> 00:00:59,830
+eight. Every cashier is busy eighty
+
+30
+00:00:59,840 --> 00:01:01,040
+percent of the time.
+
+31
+00:01:01,250 --> 00:01:03,250
+Engineers call this the utilization,
+
+32
+00:01:03,250 --> 00:01:05,490
+written with the Greek letter rho.
+
+33
+00:01:05,490 --> 00:01:07,330
+Start with five separate lines.
+
+34
+00:01:07,330 --> 00:01:09,330
+Because shoppers pick lanes at random,
+
+35
+00:01:09,330 --> 00:01:11,250
+each lane gets its own random stream of
+
+36
+00:01:11,250 --> 00:01:13,490
+twelve customers an hour, and each cashier
+
+37
+00:01:13,570 --> 00:01:15,250
+is still eighty percent busy.
+
+38
+00:01:15,250 --> 00:01:17,250
+A line with one server has a simple
+
+39
+00:01:17,250 --> 00:01:19,490
+formula. If you saw our video on waiting
+
+40
+00:01:19,490 --> 00:01:21,090
+lines, it's the same one.
+
+41
+00:01:21,090 --> 00:01:23,010
+The average time waiting before checkout
+
+42
+00:01:23,010 --> 00:01:25,570
+is rho over one minus rho, times the
+
+43
+00:01:25,570 --> 00:01:26,690
+checkout time.
+
+44
+00:01:26,690 --> 00:01:28,610
+That average includes the lucky shoppers
+
+45
+00:01:28,610 --> 00:01:29,480
+who don't wait at all.
+
+46
+00:01:29,490 --> 00:01:31,970
+Zero point eight over zero point two is
+
+47
+00:01:31,970 --> 00:01:34,530
+four. Four times four minutes is sixteen
+
+48
+00:01:34,530 --> 00:01:35,080
+minutes.
+
+49
+00:01:35,090 --> 00:01:37,170
+But look at what happens in real lanes.
+
+50
+00:01:37,170 --> 00:01:39,410
+Lane two is empty, and its cashier is
+
+51
+00:01:39,410 --> 00:01:42,370
+free. Lane four has four people, and three
+
+52
+00:01:42,370 --> 00:01:43,410
+of them are waiting.
+
+53
+00:01:43,410 --> 00:01:45,650
+That free cashier can't help them, because
+
+54
+00:01:45,650 --> 00:01:47,650
+they're committed to a different lane.
+
+55
+00:01:47,650 --> 00:01:49,330
+How often does this happen?
+
+56
+00:01:49,330 --> 00:01:51,410
+Each lane's chances are easy to work out,
+
+57
+00:01:51,410 --> 00:01:53,250
+so we can combine them exactly.
+
+58
+00:01:53,250 --> 00:01:56,050
+In our five line model, about two thirds
+
+59
+00:01:56,050 --> 00:01:58,210
+of the time, at least one cashier is free
+
+60
+00:01:58,290 --> 00:01:59,970
+while someone is still waiting in another
+
+61
+00:01:59,970 --> 00:02:00,600
+lane.
+
+62
+00:02:00,610 --> 00:02:02,530
+About sixty seven percent.
+
+63
+00:02:02,940 --> 00:02:05,020
+Now, notice what this does and doesn't
+
+64
+00:02:05,020 --> 00:02:07,340
+mean. Both layouts keep the cashiers
+
+65
+00:02:07,500 --> 00:02:09,420
+equally busy, and both serve the same
+
+66
+00:02:09,420 --> 00:02:11,020
+sixty customers an hour.
+
+67
+00:02:11,020 --> 00:02:13,260
+The difference is who a free cashier is
+
+68
+00:02:13,260 --> 00:02:14,380
+allowed to help.
+
+69
+00:02:14,380 --> 00:02:16,460
+With separate lanes, it's only the people
+
+70
+00:02:16,460 --> 00:02:17,900
+in that one lane.
+
+71
+00:02:17,900 --> 00:02:20,220
+Now put everyone in one line.
+
+72
+00:02:20,220 --> 00:02:21,900
+The person at the front goes to whichever
+
+73
+00:02:21,900 --> 00:02:23,660
+cashier is free next.
+
+74
+00:02:23,660 --> 00:02:26,060
+With one shared line, a cashier is never
+
+75
+00:02:26,060 --> 00:02:27,660
+free while someone is waiting.
+
+76
+00:02:27,660 --> 00:02:29,660
+As soon as a cashier is free, the next
+
+77
+00:02:29,660 --> 00:02:31,260
+person can start checkout.
+
+78
+00:02:31,260 --> 00:02:33,580
+In this model, that handoff is instant.
+
+79
+00:02:33,580 --> 00:02:36,060
+The same five cashiers, the same sixty
+
+80
+00:02:36,060 --> 00:02:38,620
+customers, the same four minute average.
+
+81
+00:02:38,620 --> 00:02:40,140
+Only the line changed.
+
+82
+00:02:40,140 --> 00:02:42,380
+To get the wait for one shared line,
+
+83
+00:02:42,380 --> 00:02:44,210
+engineers use a formula published in
+
+84
+00:02:44,220 --> 00:02:45,740
+nineteen seventeen.
+
+85
+00:02:45,740 --> 00:02:48,460
+Agner Erlang, a Danish engineer, developed
+
+86
+00:02:48,460 --> 00:02:50,300
+it to analyze delays in telephone
+
+87
+00:02:50,300 --> 00:02:52,540
+exchanges. It's called the Erlang C
+
+88
+00:02:52,620 --> 00:02:54,700
+formula. It gives the probability that an
+
+89
+00:02:54,700 --> 00:02:57,020
+arriving customer has to wait at all.
+
+90
+00:02:57,020 --> 00:02:58,780
+It looks heavy, but it only needs two
+
+91
+00:02:58,780 --> 00:03:01,420
+numbers. c is the number of cashiers.
+
+92
+00:03:01,420 --> 00:03:03,900
+a is the offered load, the arrival rate
+
+93
+00:03:03,980 --> 00:03:05,900
+times the average checkout time.
+
+94
+00:03:05,950 --> 00:03:08,110
+To turn that probability into minutes, we
+
+95
+00:03:08,110 --> 00:03:09,870
+also use the checkout time.
+
+96
+00:03:09,870 --> 00:03:12,430
+For our store, sixty customers an hour is
+
+97
+00:03:12,430 --> 00:03:13,790
+one customer per minute.
+
+98
+00:03:13,790 --> 00:03:15,710
+One per minute times four minutes gives a
+
+99
+00:03:15,710 --> 00:03:16,750
+load of four.
+
+100
+00:03:16,750 --> 00:03:19,390
+Put c equals five and a equals four into
+
+101
+00:03:19,390 --> 00:03:20,308
+the formula, and you get zero point five
+
+102
+00:03:20,318 --> 00:03:24,110
+five four. So in one shared line,
+
+103
+00:03:24,110 --> 00:03:25,950
+about fifty five percent of shoppers have
+
+104
+00:03:25,950 --> 00:03:27,150
+to wait at all.
+
+105
+00:03:27,150 --> 00:03:29,310
+The average wait is that probability times
+
+106
+00:03:29,310 --> 00:03:31,870
+the checkout time, divided by c times one
+
+107
+00:03:31,870 --> 00:03:33,220
+minus rho. That's zero point five five
+
+108
+00:03:33,230 --> 00:03:36,270
+four times four, over one.
+
+109
+00:03:36,270 --> 00:03:38,990
+About two point two minutes, averaged over
+
+110
+00:03:38,990 --> 00:03:40,910
+every shopper, including those who don't
+
+111
+00:03:40,910 --> 00:03:41,630
+wait.
+
+112
+00:03:41,630 --> 00:03:43,390
+Here they are side by side.
+
+113
+00:03:43,390 --> 00:03:45,230
+With separate lines, eighty percent of
+
+114
+00:03:45,230 --> 00:03:46,430
+shoppers have to wait.
+
+115
+00:03:46,430 --> 00:03:48,670
+With one line, fifty five percent.
+
+116
+00:03:48,670 --> 00:03:50,590
+The average wait drops from sixteen
+
+117
+00:03:50,590 --> 00:03:52,510
+minutes to two point two, about one
+
+118
+00:03:52,670 --> 00:03:53,790
+seventh as long.
+
+119
+00:03:53,790 --> 00:03:55,550
+And the chance of waiting more than ten
+
+120
+00:03:55,550 --> 00:03:57,790
+minutes falls from about one in two to
+
+121
+00:03:57,790 --> 00:03:59,310
+about one in twenty two.
+
+122
+00:03:59,310 --> 00:04:01,630
+Here's the whole comparison as a graph.
+
+123
+00:04:01,630 --> 00:04:04,270
+Across the bottom is cashier utilization,
+
+124
+00:04:04,270 --> 00:04:06,110
+how busy each cashier is.
+
+125
+00:04:06,110 --> 00:04:08,190
+Up the side is the average time waiting
+
+126
+00:04:08,190 --> 00:04:08,990
+before checkout.
+
+127
+00:04:09,240 --> 00:04:11,480
+The red curve is five separate lines.
+
+128
+00:04:11,480 --> 00:04:13,960
+The blue curve is one shared line.
+
+129
+00:04:13,960 --> 00:04:16,200
+Both curves shoot up as the cashiers get
+
+130
+00:04:16,200 --> 00:04:17,160
+close to full.
+
+131
+00:04:17,160 --> 00:04:19,880
+But the red one takes off much earlier.
+
+132
+00:04:19,880 --> 00:04:21,880
+At eighty percent busy, it's already at
+
+133
+00:04:21,880 --> 00:04:24,120
+sixteen minutes, while the blue curve is
+
+134
+00:04:24,120 --> 00:04:25,400
+just over two.
+
+135
+00:04:25,400 --> 00:04:28,280
+What if the store gets busier, or quieter?
+
+136
+00:04:28,280 --> 00:04:30,680
+At fifty percent busy, separate lines
+
+137
+00:04:30,680 --> 00:04:32,600
+average four minutes, and one line
+
+138
+00:04:32,600 --> 00:04:34,280
+averages a fraction of a minute.
+
+139
+00:04:34,280 --> 00:04:36,360
+At seventy percent, about nine minutes
+
+140
+00:04:36,360 --> 00:04:38,840
+against one. At eighty percent, sixteen
+
+141
+00:04:39,000 --> 00:04:40,520
+against two point two.
+
+142
+00:04:40,520 --> 00:04:43,240
+At ninety percent, it's thirty six minutes
+
+143
+00:04:43,320 --> 00:04:44,840
+against about six.
+
+144
+00:04:44,840 --> 00:04:46,920
+At ninety five percent, seventy six
+
+145
+00:04:46,920 --> 00:04:48,440
+minutes against fourteen.
+
+146
+00:04:48,600 --> 00:04:50,920
+In this comparison, the gap in minutes
+
+147
+00:04:50,920 --> 00:04:53,640
+keeps growing as the cashiers get busier.
+
+148
+00:04:53,640 --> 00:04:55,960
+So why does one line win?
+
+149
+00:04:55,960 --> 00:04:58,120
+First, a cashier is never free while
+
+150
+00:04:58,120 --> 00:04:58,920
+someone waits.
+
+151
+00:04:59,080 --> 00:05:01,000
+Second, a slow checkout ties up one
+
+152
+00:05:01,000 --> 00:05:02,360
+cashier either way.
+
+153
+00:05:02,360 --> 00:05:04,200
+But in a separate lane, everyone behind
+
+154
+00:05:04,200 --> 00:05:06,440
+that cart has to wait for that cashier.
+
+155
+00:05:06,450 --> 00:05:08,210
+In a shared line, they can go to any of
+
+156
+00:05:08,210 --> 00:05:10,130
+the other four as they free up.
+
+157
+00:05:10,130 --> 00:05:12,610
+Third, bad luck is shared by everyone,
+
+158
+00:05:12,610 --> 00:05:14,290
+instead of landing on whoever picked the
+
+159
+00:05:14,290 --> 00:05:16,770
+wrong lane. And shoppers start checkout in
+
+160
+00:05:16,770 --> 00:05:18,130
+the order they arrived.
+
+161
+00:05:18,130 --> 00:05:20,210
+That's also why picking the shortest line
+
+162
+00:05:20,210 --> 00:05:21,410
+doesn't always work.
+
+163
+00:05:21,410 --> 00:05:23,090
+You can pick the shortest line and still
+
+164
+00:05:23,090 --> 00:05:24,690
+get stuck behind a checkout that takes
+
+165
+00:05:24,690 --> 00:05:25,890
+much longer than you expected.
+
+166
+00:05:26,450 --> 00:05:28,610
+One shared line takes that choice out of
+
+167
+00:05:28,610 --> 00:05:29,490
+the equation.
+
+168
+00:05:29,490 --> 00:05:31,250
+Once you know this, you'll see it
+
+169
+00:05:31,250 --> 00:05:33,890
+everywhere. Airport check in and security.
+
+170
+00:05:33,890 --> 00:05:35,570
+Banks and post offices.
+
+171
+00:05:35,570 --> 00:05:36,930
+Theme park rides.
+
+172
+00:05:36,930 --> 00:05:39,410
+That snaking line with ropes, feeding the
+
+173
+00:05:39,410 --> 00:05:41,650
+next free counter, is pooling.
+
+174
+00:05:41,650 --> 00:05:44,210
+Many call centers use shared queues too.
+
+175
+00:05:44,210 --> 00:05:46,290
+Calls for the same type of help wait for
+
+176
+00:05:46,290 --> 00:05:47,810
+the next available agent.
+
+177
+00:05:47,810 --> 00:05:50,370
+It's the same basic idea Erlang studied in
+
+178
+00:05:50,370 --> 00:05:51,810
+telephone exchanges.
+
+179
+00:05:51,810 --> 00:05:53,330
+There's some fine print.
+
+180
+00:05:53,330 --> 00:05:55,570
+Our model assumed shoppers pick lanes at
+
+181
+00:05:55,570 --> 00:05:57,810
+random. In real stores, shoppers often
+
+182
+00:05:57,810 --> 00:05:59,810
+pick a shorter line, or switch lanes when
+
+183
+00:05:59,810 --> 00:06:00,930
+they see an opening.
+
+184
+00:06:00,930 --> 00:06:03,410
+Both can narrow the gap in this example.
+
+185
+00:06:03,410 --> 00:06:05,170
+Walking from the front of the line to a
+
+186
+00:06:05,170 --> 00:06:06,850
+free counter can add time.
+
+187
+00:06:07,010 --> 00:06:09,170
+A single line needs a suitable layout.
+
+188
+00:06:09,400 --> 00:06:11,400
+And people may judge a line by how many
+
+189
+00:06:11,400 --> 00:06:13,720
+people they see, so a long line can look
+
+190
+00:06:13,720 --> 00:06:15,000
+slower than it is.
+
+191
+00:06:15,000 --> 00:06:17,160
+Real results depend on how shoppers choose
+
+192
+00:06:17,160 --> 00:06:19,320
+lanes and how the checkout runs.
+
+193
+00:06:19,320 --> 00:06:21,000
+So back to our store.
+
+194
+00:06:21,000 --> 00:06:22,280
+Same five cashiers.
+
+195
+00:06:22,440 --> 00:06:24,120
+Same sixty customers an hour.
+
+196
+00:06:24,120 --> 00:06:26,280
+Same four minute average checkout.
+
+197
+00:06:26,280 --> 00:06:28,920
+In our model, turning five randomly chosen
+
+198
+00:06:28,920 --> 00:06:31,160
+lanes into one shared line cuts the
+
+199
+00:06:31,160 --> 00:06:33,400
+average wait from sixteen minutes to just
+
+200
+00:06:33,400 --> 00:06:35,800
+over two. The only change is that the next
+
+201
+00:06:35,800 --> 00:06:37,800
+waiting shopper always gets the next free
+
+202
+00:06:37,800 --> 00:06:38,920
+cashier.
+
+203
+00:06:38,920 --> 00:06:39,960
+Remember this.
+
+204
+00:06:39,960 --> 00:06:42,280
+With separate lines, a cashier can be free
+
+205
+00:06:42,280 --> 00:06:44,120
+while people wait in another lane.
+
+206
+00:06:44,120 --> 00:06:46,200
+One shared line gives the next waiting
+
+207
+00:06:46,200 --> 00:06:48,040
+shopper the next free cashier.
+
+208
+00:06:48,040 --> 00:06:50,440
+The Erlang C formula gives the chance of
+
+209
+00:06:50,440 --> 00:06:52,760
+waiting in a shared line, and from it, the
+
+210
+00:06:52,760 --> 00:06:53,720
+average wait.
+
+211
+00:06:53,720 --> 00:06:55,560
+And in this comparison, the busier the
+
+212
+00:06:55,560 --> 00:06:57,800
+cashiers, the bigger the gap in minutes.
+
+213
+00:06:57,800 --> 00:06:59,880
+If you enjoyed this one, please give it a
+
+214
+00:06:59,880 --> 00:07:01,960
+like and subscribe for more everyday
+
+215
+00:07:01,960 --> 00:07:03,640
+engineering. Thanks for watching!
