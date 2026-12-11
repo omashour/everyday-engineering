@@ -1,9 +1,10 @@
 variants:
   - template: equation
-    text: ""
-    highlight: []
-    tex: ""
+    text: "THROW BREAD AWAY?"
+    highlight: ["AWAY?"]
+    tex: "\\frac{C_u}{C_u + C_o} = \\frac{3}{4}"
+    note: "on purpose!"
   - template: photo
-    image: ""
-    text: ""
-    highlight: []
+    image: bakery-closing.jpg
+    text: "Bake More Than You Sell"
+    highlight: ["More"]
