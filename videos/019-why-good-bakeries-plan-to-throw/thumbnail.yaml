@@ -1,10 +1,10 @@
 variants:
   - template: equation
-    text: "THROW BREAD AWAY?"
-    highlight: ["AWAY?"]
+    text: "BAKE 120, NOT 100"
+    highlight: ["120"]
     tex: "\\frac{C_u}{C_u + C_o} = \\frac{3}{4}"
-    note: "on purpose!"
+    note: "more profit!"
   - template: photo
     image: bakery-closing.jpg
-    text: "Bake More Than You Sell"
-    highlight: ["More"]
+    text: "Why Bake 20 Extra?"
+    highlight: ["20 Extra?"]

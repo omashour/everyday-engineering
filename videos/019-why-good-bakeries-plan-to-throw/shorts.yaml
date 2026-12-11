@@ -1,59 +1,59 @@
 shorts:
-  - title: "Why good bakeries throw bread away on purpose #shorts"
-    hook: "Bakeries throw bread away on purpose"
+  - title: "Why a bakery bakes 120 loaves for 100 customers #shorts"
+    hook: "Bake 120 when 100 want bread?"
     end: "Full video on the channel"
-    description: "Why would a bakery plan to have leftovers? Because running out costs more than one extra loaf.\n\nFull video: [paste the main video's link]"
+    description: "Why bake more than average demand? Because running out costs more than one extra loaf.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: A1
         component: photo-overlay
         say: >-
-          Good bakeries bake more bread than they expect to sell. On purpose.
+          Why would a bakery bake one hundred twenty loaves when customers want only one
+          hundred on an average day?
         params:
           src: bakery-closing.jpg
           credit: "Image: AI-generated"
           overlays:
-            - {type: label, pos: [50, 60], text: "leftovers: planned", cue: "On purpose"}
+            - {type: label, pos: [50, 60], text: "120 baked, 100 wanted", cue: "one hundred twenty loaves"}
       - id: A2
         component: equation-steps
         say: >-
-          Here's why. In our example, a loaf sells for four dollars and costs one to make. Run
-          out, and you lose three dollars of profit. Bake one too many, and you lose just one
-          dollar. So keep baking while the next loaf has at least a one in four chance of
-          selling.
+          In our example, a loaf sells for four dollars and costs one to bake. Run out, and
+          you lose three dollars of profit. Bake one too many, and you lose one dollar. So an
+          extra loaf adds profit on average if its chance of selling is more than one in four.
         params:
           lines:
             - {tex: "\\$3 \\text{ lost per missed sale}", cue: "Run out"}
             - {tex: "\\$1 \\text{ lost per leftover}", cue: "one too many"}
-            - {tex: "P(\\text{sell}) > \\tfrac{1}{4}", box: true, cue: "one in four"}
+            - {tex: "P(\\text{sell}) > \\tfrac{1}{4}", box: true, cue: "more than one in four"}
       - id: A3
         component: big-fact
         say: >-
-          With average demand of one hundred loaves, our model says bake one hundred twenty,
-          and expect some to go unsold. The full video shows the math.
+          For this model, that means baking one hundred twenty, and expecting some loaves left
+          over. The full video shows the math.
         params:
           value: "120 loaves"
           label: "for average demand of 100"
-          cue: "bake one hundred twenty"
+          cue: "baking one hundred twenty"
   - title: "Should a bakery bake the average? #shorts"
     hook: "Bake the average? Not quite."
     end: "Full video on the channel"
-    description: "If a bakery sells about 100 loaves a day, should it bake 100? In a simple model, no.\n\nFull video: [paste the main video's link]"
+    description: "If customers want about 100 loaves on an average day, should a bakery bake 100? In a simple model, no.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: B1
         component: big-fact
         say: >-
-          If a bakery sells about a hundred loaves on an average day, should it bake a
+          If customers want about a hundred loaves on an average day, should a bakery bake a
           hundred? In our model, no.
         params:
           value: "100 loaves?"
           label: "average daily demand"
-          cue: "should it bake"
+          cue: "should a bakery bake"
       - id: B2
         component: graph
         say: >-
           Here's average profit for every batch size. It peaks at one hundred twenty loaves,
-          ten dollars a day more than baking the average. That's even after throwing out more
-          bread.
+          about ten dollars a day more than baking the average. That's even with more bread
+          left over.
         params:
           x_range: [60, 140]
           y_range: [160, 290]
@@ -67,8 +67,8 @@ shorts:
       - id: B3
         component: big-fact
         say: >-
-          Over a year, that's about three thousand six hundred fifty dollars, from the same
-          oven. The full video shows why.
+          If the bakery opens every day, that's about three thousand six hundred fifty dollars
+          a year, from the same oven. The full video shows why.
         params:
           value: "$3,650"
           label: "more per year, in our model"

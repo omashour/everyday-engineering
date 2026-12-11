@@ -1,7 +1,7 @@
 video:
   id: "018"
   topic: T49
-  title: "Why Good Bakeries Plan to Throw Bread Away"
+  title: "Why Bakeries Bake More Bread Than They Expect to Sell"
   style: "B hook + C body"
   playlist: industrial-engineering
   phase: industrial
@@ -12,41 +12,42 @@ video:
 scenes:
   - id: S01
     component: photo-overlay
-    chapter: "Bread in the bin"
+    chapter: "More bread than sales"
     say: >-
       This bakery bakes more bread than it expects to sell. Every single day. Some of it
-      gets thrown out. That's not a mistake. In a simple model, it's exactly the plan that
-      makes the most money.
+      goes unsold. That's not a mistake. For this example bakery, a simple model says it's
+      exactly the plan that makes the most money.
     params:
       src: bakery-closing.jpg
       credit: "Image: AI-generated"
-      title: "Baking more than you can sell?"
+      title: "Baking more than you expect to sell?"
       overlays:
         - {type: label, pos: [72, 30], text: "baked: 120 loaves", cue: "more bread"}
         - {type: label, pos: [72, 55], text: "average demand: 100", cue: "expects to sell"}
-        - {type: callout, pos: [25, 60], text: "leftovers", side: left, cue: "thrown out"}
+        - {type: callout, pos: [25, 60], text: "unsold loaves", side: left, cue: "goes unsold"}
 
   - id: S02
     component: title-card
     say: Let's work out why, with one of the classic problems in industrial engineering.
-    params: {kicker: "Everyday Engineering · Industrial Engineering", title: "Why Good Bakeries Plan to Throw Bread Away"}
+    params: {kicker: "Everyday Engineering · Industrial Engineering", title: "Why Bakeries Bake More Than They Expect to Sell"}
 
   - id: S03
     component: bullets
     chapter: "The bakery model"
     say: >-
-      Here's our bakery. A loaf sells for four dollars and costs one dollar to make.
-      Whatever isn't sold by closing is thrown out, so it's worth nothing. The bakery bakes
-      once each morning, with no second batch. And demand is uncertain. In our model, the
-      number of customers each day is anywhere from sixty to one hundred forty, with every
-      value equally likely. That's an average of one hundred.
+      Here's our example bakery. A loaf sells for four dollars and costs one dollar to bake.
+      In the base case, anything unsold at closing is worth nothing. Profit here is just
+      sales minus baking costs. The bakery bakes once each morning, with no second batch.
+      And demand is uncertain. In our model, the bread customers want each day is spread
+      evenly between sixty and one hundred forty loaves. We'll treat it as a smooth range,
+      which keeps the math clean. That's an average of one hundred.
     params:
       heading: "The model"
       items:
-        - {text: "Sells for $\\$4$, costs $\\$1$ to make", icon: bread, cue: "four dollars"}
-        - {text: "Leftovers are worth nothing", icon: trash, cue: "worth nothing"}
+        - {text: "Sells for $\\$4$, costs $\\$1$ to bake", icon: bread, cue: "four dollars"}
+        - {text: "Unsold bread worth nothing (base case)", icon: trash, cue: "worth nothing"}
         - {text: "One batch each morning", icon: clock, cue: "once each morning"}
-        - {text: "Demand: 60 to 140, equally likely", icon: users, cue: "sixty to one hundred forty"}
+        - {text: "Demand spread evenly, 60 to 140", icon: users, cue: "spread evenly"}
         - {text: "Average demand: 100 loaves", icon: chart-bar, cue: "average of one hundred"}
 
   - id: S04
@@ -55,8 +56,8 @@ scenes:
     say: >-
       Every morning, the baker can get it wrong in two ways. Bake too few, and a customer
       walks away. That's a missed sale, worth four dollars minus one, so three dollars of
-      lost profit. Engineers call it the underage cost. Bake too many, and a loaf goes in
-      the bin. That's the one dollar it cost to make, the overage cost. Running out costs
+      lost profit. Engineers call it the underage cost. Bake too many, and a loaf goes
+      unsold. That's the one dollar it cost to bake, the overage cost. Running out costs
       three times as much as baking one too many.
     params:
       heading: "Two kinds of mistakes"
@@ -71,11 +72,11 @@ scenes:
     chapter: "Just bake the average?"
     say: >-
       So what should the baker do? The obvious answer is to bake the average, one hundred
-      loaves. But then you run out whenever more than one hundred customers show up. In our
-      model, that's half of all days.
+      loaves. But then, whenever customers want more than one hundred, some go home without
+      bread. In our model, that's about half of all days.
     params:
-      value: "50%"
-      label: "of days, you sell out"
+      value: "≈ 50%"
+      label: "of days, some customers miss out"
       sub: "if you bake the average, 100 loaves"
       cue: "half of all days"
 
@@ -86,15 +87,16 @@ scenes:
       Here's a better way to think. Ask about one extra loaf at a time. Say p is the chance
       that loaf sells. If it sells, you gain three dollars. If it doesn't, you lose one
       dollar. So the extra loaf is worth baking when p times three is more than one minus p,
-      times one. Solve that, and you get p greater than one quarter. Keep baking while the
-      next loaf has at least a one in four chance of selling.
+      times one. Solve that, and you get p greater than one quarter. At exactly one in four,
+      it breaks even. So keep baking while the next loaf has more than a one in four chance
+      of selling.
     params:
       heading: "Is one more loaf worth it?"
       lines:
         - {tex: "\\text{expected gain} = p \\times \\$3", cue: "gain three dollars"}
         - {tex: "\\text{expected loss} = (1-p) \\times \\$1", cue: "lose one dollar"}
         - {tex: "3p > 1 - p", mark: true, cue: "worth baking"}
-        - {tex: "p > \\tfrac{1}{4}", box: true, cue: "greater than one quarter"}
+        - {tex: "p > \\tfrac{1}{4}", box: true, note: "breaks even at 1/4", note_cue: "breaks even", cue: "greater than one quarter"}
 
   - id: S07
     component: equation-steps
@@ -102,16 +104,16 @@ scenes:
     say: >-
       Written in general, that rule is called the critical ratio. It's the underage cost
       divided by the underage cost plus the overage cost. Three over three plus one is three
-      quarters. So bake enough to cover demand on seventy five percent of days. Operations
-      researchers call this the newsvendor problem, after a newspaper seller deciding how
-      many papers to buy each morning.
+      quarters. So bake enough to meet all demand on seventy five percent of days.
+      Operations researchers call this the newsvendor problem, after a newspaper seller
+      deciding how many papers to buy each morning.
     params:
       heading: "The critical ratio"
       size: l
       lines:
         - {tex: "\\text{critical ratio} = \\dfrac{C_u}{C_u + C_o}", mark: true, cue: "called the critical ratio"}
         - {tex: "= \\dfrac{3}{3+1} = 0.75", box: true, note: "newsvendor problem", note_cue: "newsvendor problem", cue: "three quarters"}
-        - {text: "Cover demand on 75% of days", cue: "seventy five percent"}
+        - {text: "Meet all demand on 75% of days", cue: "seventy five percent"}
 
   - id: S08
     component: graph
@@ -121,7 +123,7 @@ scenes:
       each number. It climbs in a straight line, from zero at sixty to one at one hundred
       forty. Find seventy five percent on the side, go across to the line, and down. One
       hundred twenty loaves. On three days out of four, one hundred twenty is enough. On the
-      fourth, you sell out.
+      fourth, some customers miss out.
     params:
       heading: "Chance demand is at or below each number"
       x_range: [40, 160]
@@ -166,8 +168,8 @@ scenes:
     component: equation-steps
     chapter: "Checking the peak"
     say: >-
-      Let's check the peak. When every demand from sixty to one hundred forty is equally
-      likely, the average leftover is Q minus sixty, squared, over one hundred sixty. At one
+      Let's check the peak. When demand is spread evenly between sixty and one hundred
+      forty, the average leftover is Q minus sixty, squared, over one hundred sixty. At one
       hundred twenty loaves, that's twenty two and a half left over, so you sell ninety
       seven and a half loaves on average. Four dollars times ninety seven and a half is three
       hundred ninety dollars of sales. Subtract the one hundred twenty dollars it cost to
@@ -184,17 +186,17 @@ scenes:
     component: table
     chapter: "Side by side"
     say: >-
-      Side by side. Baking one hundred twenty instead of one hundred, you sell out on a
-      quarter of days instead of half. You sell seven and a half more loaves on average.
-      You also throw out twelve and a half more. But profit goes from two hundred sixty to
-      two hundred seventy dollars a day.
+      Side by side. Baking one hundred twenty instead of one hundred, some customers miss
+      out on a quarter of days instead of half. You sell seven and a half more loaves on
+      average. You also have twelve and a half more left over. But profit goes from two
+      hundred sixty to two hundred seventy dollars a day.
     params:
       heading: "Average day, in our model"
       headers: ["", "Bake 100", "Bake 120"]
       rows:
-        - ["Days you sell out", "50%", "25%"]
+        - ["Days some customers miss out", "50%", "25%"]
         - ["Loaves sold", "90", "97.5"]
-        - ["Loaves thrown out", "10", "22.5"]
+        - ["Loaves left over", "10", "22.5"]
         - ["Profit per day", "$\\$260$", "$\\$270$"]
       row_cues: ["quarter of days", "seven and a half more", "twelve and a half more", "two hundred sixty to"]
       highlight: {row: 3, cue: "two hundred seventy dollars"}
@@ -202,7 +204,7 @@ scenes:
   - id: S12
     component: big-fact
     say: >-
-      Ten dollars a day doesn't sound like much. But for a bakery open every day of the
+      Ten dollars a day doesn't sound like much. But if the bakery opens every day of the
       year, that's about three thousand six hundred fifty dollars, with the same oven and the
       same customers.
     params:
@@ -216,18 +218,19 @@ scenes:
     chapter: "When the costs change"
     say: >-
       The answer depends on the costs, not just the demand. If a loaf costs two dollars to
-      make, running out and over-baking cost the same, and the ratio drops to one half.
-      Then baking the average is right. If it costs three dollars, bake only eighty. And if
-      day-old loaves sell for fifty cents, a leftover only loses fifty cents. The ratio
-      rises to about eighty six percent. Bake about one hundred twenty nine.
+      bake, running out and over-baking cost the same, and the ratio drops to one half.
+      Then baking the average is right. If it costs three dollars, bake only eighty. Now go
+      back to a one dollar loaf, but say day-old loaves sell for fifty cents. A leftover
+      then loses only fifty cents. The ratio rises to about eighty six percent. Bake about
+      one hundred twenty nine.
     params:
       heading: "Same demand, different costs (price 4 dollars)"
       headers: ["Costs", "Critical ratio", "Bake"]
       rows:
-        - ["Costs $\\$1$, leftovers worth $\\$0$", "3/4 = 75%", "120"]
-        - ["Costs $\\$2$, leftovers worth $\\$0$", "2/4 = 50%", "100"]
-        - ["Costs $\\$3$, leftovers worth $\\$0$", "1/4 = 25%", "80"]
-        - ["Costs $\\$1$, day-old sells for $\\$0.50$", "3/3.5 ≈ 86%", "129"]
+        - ["Costs $\\$1$, leftover recovers $\\$0$", "3/4 = 75%", "120"]
+        - ["Costs $\\$2$, leftover recovers $\\$0$", "2/4 = 50%", "100"]
+        - ["Costs $\\$3$, leftover recovers $\\$0$", "1/4 = 25%", "80"]
+        - ["Costs $\\$1$, leftover recovers $\\$0.50$", "3/3.5 ≈ 86%", "129"]
       row_cues: ["depends on the costs", "costs two dollars", "costs three dollars", "day-old loaves"]
       highlight: {row: 3, cue: "one hundred twenty nine"}
 
@@ -235,11 +238,11 @@ scenes:
     component: bullets
     chapter: "Where engineers use this"
     say: >-
-      Once you see it, the same problem is everywhere. Anything you have to order once,
-      before you know the demand. Fresh food and flowers. Newspapers. Seasonal clothes and
-      holiday toys, ordered months ahead. Food and merchandise for a concert or a game.
-      Each time, the answer starts the same way. Compare the cost of running out with the
-      cost of having too much.
+      Once you see it, the same problem is everywhere. Anything you order once, before you
+      know the demand. Fresh food and flowers. Newspapers. Seasonal clothes and holiday toys,
+      ordered months ahead. Food and merchandise for a concert or a game. Each time, the
+      answer starts the same way. Compare the cost of running out with the cost of having
+      too much.
     params:
       heading: "One order, uncertain demand"
       items:
@@ -252,17 +255,19 @@ scenes:
     component: bullets
     chapter: "The fine print"
     say: >-
-      Some fine print. Our equally likely demand is a simplification. Real bakeries estimate
-      demand from their sales history. The rule still works for any pattern. Bake up to the
-      amount that covers demand on seventy five percent of days. If a customer who finds
-      empty shelves might not come back, running out costs more than three dollars, so the
-      bakery should bake even more. And leftovers that are donated or sold at a discount
-      change the overage cost, and cut waste too.
+      Some fine print. Our smooth, evenly spread demand is a simplification. Real bakeries
+      estimate demand from their sales history. But on days they sell out, the record misses
+      customers who wanted more, so sales can understate demand. The critical ratio rule
+      works with other demand patterns too, and the seventy five percent comes from these
+      costs. If a customer who finds empty shelves might not come back, running out costs
+      more than three dollars, so the model favors baking even more. And leftovers that are
+      donated or sold at a discount don't go to waste. If they bring money back, they lower
+      the overage cost.
     params:
       heading: "The fine print"
       items:
-        - {text: "Real demand comes from sales history", icon: chart-line, cue: "sales history"}
-        - {text: "The rule works for any demand pattern", icon: check, cue: "any pattern"}
+        - {text: "Sales history misses sold-out demand", icon: chart-line, cue: "sales history"}
+        - {text: "75% comes from these costs", icon: calculator, cue: "these costs"}
         - {text: "Lost customers can cost more", icon: user-minus, cue: "might not come back"}
         - {text: "Donating or discounting changes the math", icon: heart-handshake, cue: "donated"}
 
@@ -271,9 +276,9 @@ scenes:
     chapter: "Back to the bakery"
     say: >-
       So back to our bakery. With average demand of one hundred, the best plan in our model
-      is to bake one hundred twenty, and expect about twenty two loaves left over on an
-      average day. That leftover bread isn't a mistake. It's the price of not turning
-      customers away.
+      is to bake one hundred twenty, and expect about twenty two and a half loaves left over
+      on an average day. That leftover bread isn't a mistake. It's what it costs to turn far
+      fewer customers away, one day in four instead of one day in two.
     params:
       value: "120 loaves"
       label: "the best batch, in our model"
@@ -286,15 +291,15 @@ scenes:
     say: >-
       Remember this. Making too little and making too much are two mistakes, with two
       different costs. The critical ratio is the underage cost over the sum of both. Make
-      enough to cover that share of days. And when running out costs more than a leftover,
-      the best plan expects leftovers.
+      enough to meet all demand on that share of days. And when a missed sale costs more
+      than a leftover, the model says bake above average demand.
     params:
       heading: "Remember this"
       items:
         - {text: "Two mistakes, two different costs", icon: scale, cue: "two mistakes"}
         - {text: "Critical ratio $= C_u/(C_u+C_o)$", icon: math-function, cue: "critical ratio"}
-        - {text: "Cover demand on that share of days", icon: calendar, cue: "share of days"}
-        - {text: "The best plan expects leftovers", icon: bread, cue: "plan expects leftovers"}
+        - {text: "Meet all demand on that share of days", icon: calendar, cue: "share of days"}
+        - {text: "Missed sale costs more? Bake above average", icon: trending-up, cue: "bake above average"}
 
   - id: S18
     component: end-card
