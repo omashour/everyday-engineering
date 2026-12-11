@@ -6,5 +6,5 @@ variants:
     note: "same cashiers!"
   - template: photo
     image: serpentine-line.jpg
-    text: "One Line, 7× Shorter Wait"
-    highlight: ["7×"]
+    text: "16 Min → 2 Min"
+    highlight: ["2 Min"]
