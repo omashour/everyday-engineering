@@ -1,0 +1,17 @@
+0:00 16 minutes or 2?
+0:17 The model
+0:41 Eighty percent busy
+1:05 Five separate lines
+1:34 The free cashier
+2:17 One shared line
+2:39 The Erlang C formula
+3:09 Plugging in
+3:41 Side by side
+3:59 The two curves
+4:25 Busier and busier
+4:53 Why pooling wins
+5:17 The shortest-line trap
+5:29 Where engineers use this
+5:51 The fine print
+6:19 Back to the checkout
+6:38 Remember this
