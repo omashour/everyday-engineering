@@ -1,0 +1,402 @@
+[
+  {
+    "text": "Would",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "text": "you",
+    "start": 0.24,
+    "end": 0.4
+  },
+  {
+    "text": "get",
+    "start": 0.4,
+    "end": 0.56
+  },
+  {
+    "text": "on",
+    "start": 0.56,
+    "end": 0.64
+  },
+  {
+    "text": "a",
+    "start": 0.64,
+    "end": 0.72
+  },
+  {
+    "text": "plane",
+    "start": 0.72,
+    "end": 1.12
+  },
+  {
+    "text": "if",
+    "start": 1.12,
+    "end": 1.28
+  },
+  {
+    "text": "only",
+    "start": 1.28,
+    "end": 1.52
+  },
+  {
+    "text": "99%",
+    "start": 1.52,
+    "end": 2.16
+  },
+  {
+    "text": "of",
+    "start": 2.24,
+    "end": 2.4
+  },
+  {
+    "text": "flights",
+    "start": 2.4,
+    "end": 2.8
+  },
+  {
+    "text": "were",
+    "start": 2.8,
+    "end": 2.96
+  },
+  {
+    "text": "safe?",
+    "start": 2.96,
+    "end": 3.6
+  },
+  {
+    "text": "The",
+    "start": 3.6,
+    "end": 3.84
+  },
+  {
+    "text": "United",
+    "start": 3.84,
+    "end": 4.24
+  },
+  {
+    "text": "States",
+    "start": 4.24,
+    "end": 4.56
+  },
+  {
+    "text": "handles",
+    "start": 4.56,
+    "end": 4.96
+  },
+  {
+    "text": "roughly",
+    "start": 4.96,
+    "end": 5.36
+  },
+  {
+    "text": "44,000",
+    "start": 5.36,
+    "end": 6.48
+  },
+  {
+    "text": "flights",
+    "start": 6.48,
+    "end": 6.96
+  },
+  {
+    "text": "a",
+    "start": 6.96,
+    "end": 7.12
+  },
+  {
+    "text": "day.",
+    "start": 7.12,
+    "end": 7.6
+  },
+  {
+    "text": "If",
+    "start": 7.6,
+    "end": 7.92
+  },
+  {
+    "text": "1%",
+    "start": 7.92,
+    "end": 8.4
+  },
+  {
+    "text": "had",
+    "start": 8.56,
+    "end": 8.8
+  },
+  {
+    "text": "a",
+    "start": 8.8,
+    "end": 8.88
+  },
+  {
+    "text": "serious,",
+    "start": 8.88,
+    "end": 9.92
+  },
+  {
+    "text": "that's",
+    "start": 9.92,
+    "end": 10.24
+  },
+  {
+    "text": "440",
+    "start": 10.24,
+    "end": 11.44
+  },
+  {
+    "text": "flights",
+    "start": 11.44,
+    "end": 11.92
+  },
+  {
+    "text": "every",
+    "start": 12.08,
+    "end": 12.4
+  },
+  {
+    "text": "single",
+    "start": 12.4,
+    "end": 12.88
+  },
+  {
+    "text": "day.",
+    "start": 12.88,
+    "end": 13.52
+  },
+  {
+    "text": "Luckily,",
+    "start": 13.52,
+    "end": 14.16
+  },
+  {
+    "text": "it's",
+    "start": 14.16,
+    "end": 14.4
+  },
+  {
+    "text": "only",
+    "start": 14.4,
+    "end": 14.64
+  },
+  {
+    "text": "a",
+    "start": 14.64,
+    "end": 14.72
+  },
+  {
+    "text": "thought",
+    "start": 14.72,
+    "end": 15.12
+  },
+  {
+    "text": "experiment.",
+    "start": 15.12,
+    "end": 16
+  },
+  {
+    "text": "Some",
+    "start": 16,
+    "end": 16.24
+  },
+  {
+    "text": "factories",
+    "start": 16.24,
+    "end": 16.88
+  },
+  {
+    "text": "aim",
+    "start": 16.88,
+    "end": 17.12
+  },
+  {
+    "text": "for",
+    "start": 17.12,
+    "end": 17.28
+  },
+  {
+    "text": "six",
+    "start": 17.28,
+    "end": 17.44
+  },
+  {
+    "text": "sigma,",
+    "start": 17.6,
+    "end": 18.32
+  },
+  {
+    "text": "about",
+    "start": 18.32,
+    "end": 18.56
+  },
+  {
+    "text": "3.4",
+    "start": 18.56,
+    "end": 19.28
+  },
+  {
+    "text": "defects",
+    "start": 19.28,
+    "end": 19.92
+  },
+  {
+    "text": "per",
+    "start": 19.92,
+    "end": 20.08
+  },
+  {
+    "text": "million.",
+    "start": 20.08,
+    "end": 20.8
+  },
+  {
+    "text": "At",
+    "start": 20.8,
+    "end": 20.96
+  },
+  {
+    "text": "that",
+    "start": 20.96,
+    "end": 21.12
+  },
+  {
+    "text": "rate,",
+    "start": 21.12,
+    "end": 21.44
+  },
+  {
+    "text": "our",
+    "start": 21.52,
+    "end": 21.76
+  },
+  {
+    "text": "imaginary",
+    "start": 21.76,
+    "end": 22.24
+  },
+  {
+    "text": "flights",
+    "start": 22.24,
+    "end": 22.72
+  },
+  {
+    "text": "would",
+    "start": 22.72,
+    "end": 22.88
+  },
+  {
+    "text": "still",
+    "start": 22.88,
+    "end": 23.04
+  },
+  {
+    "text": "have",
+    "start": 23.04,
+    "end": 23.28
+  },
+  {
+    "text": "about",
+    "start": 23.28,
+    "end": 23.44
+  },
+  {
+    "text": "one",
+    "start": 23.44,
+    "end": 23.76
+  },
+  {
+    "text": "serious",
+    "start": 23.76,
+    "end": 24.16
+  },
+  {
+    "text": "failure",
+    "start": 24.16,
+    "end": 24.64
+  },
+  {
+    "text": "a",
+    "start": 24.64,
+    "end": 24.8
+  },
+  {
+    "text": "week.",
+    "start": 24.8,
+    "end": 25.44
+  },
+  {
+    "text": "Sometimes",
+    "start": 25.44,
+    "end": 25.92
+  },
+  {
+    "text": "even",
+    "start": 26,
+    "end": 26.24
+  },
+  {
+    "text": "6",
+    "start": 26.24,
+    "end": 26.56
+  },
+  {
+    "text": "sigma",
+    "start": 26.56,
+    "end": 27.04
+  },
+  {
+    "text": "isn't",
+    "start": 27.04,
+    "end": 27.36
+  },
+  {
+    "text": "enough.",
+    "start": 27.36,
+    "end": 28.08
+  },
+  {
+    "text": "The",
+    "start": 28.08,
+    "end": 28.24
+  },
+  {
+    "text": "full",
+    "start": 28.24,
+    "end": 28.56
+  },
+  {
+    "text": "video",
+    "start": 28.56,
+    "end": 28.88
+  },
+  {
+    "text": "shows",
+    "start": 28.88,
+    "end": 29.2
+  },
+  {
+    "text": "where",
+    "start": 29.2,
+    "end": 29.36
+  },
+  {
+    "text": "that",
+    "start": 29.36,
+    "end": 29.52
+  },
+  {
+    "text": "number",
+    "start": 29.52,
+    "end": 29.76
+  },
+  {
+    "text": "comes",
+    "start": 29.76,
+    "end": 29.92
+  },
+  {
+    "text": "from.",
+    "start": 29.92,
+    "end": 30.16
+  }
+]
