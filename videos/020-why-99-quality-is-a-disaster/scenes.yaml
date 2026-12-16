@@ -1,25 +1,350 @@
-# Narration (say) and visuals for every scene. Written by Claude, checked by `npm run validate -- 020`.
 video:
-  id: "020"
+  id: "017"
   topic: T25
   title: "Why 99% Quality Is a Disaster"
-  style: ""            # e.g. "B hook + A body"
-  playlist: math-for-engineers
-  voice_note: ""
-  pronounce: {}
+  style: "B hook + D body"
+  playlist: industrial-engineering
+  phase: industrial
+  series: null
+  voice_note: "Curious and a little dramatic in the story scenes, calm and steady in the number scenes."
+  pronounce: {Matsushita: mat-SOOSH-tah, Baldrige: BALL-drij}
 
 scenes:
   - id: S01
-    component: title-card
-    chapter: "Intro"
+    component: photo-overlay
+    chapter: "10,000 bad parts"
     say: >-
-      Replace me with the hook.
+      Ninety nine percent sounds like an A plus. But make a million parts at that
+      level, and ten thousand of them are bad. So how good is good enough?
     params:
+      src: parts-tray.jpg
+      credit: "Image: AI-generated"
+      title: "1,000,000 parts, 99% good"
+      overlays:
+        - {type: label, pos: [25, 35], text: "99% = A+?", cue: "A plus"}
+        - {type: callout, pos: [66, 58], text: "10,000 bad parts", side: right, cue: "ten thousand"}
+
+  - id: S02
+    component: title-card
+    say: This is the story of how one company decided that ninety nine percent was nowhere near enough.
+    params:
+      kicker: "Everyday Engineering · Quality"
       title: "Why 99% Quality Is a Disaster"
 
-  - id: S99
+  - id: S03
+    component: photo-overlay
+    chapter: "If flying were 99% right"
+    say: >-
+      Start with something you'd never accept at ninety nine percent. Air traffic
+      controllers in the United States handle roughly forty four thousand flights
+      a day. Now imagine, just as a thought experiment, that one percent of those
+      flights went wrong. That would be four hundred and forty flights. Every
+      single day. Nobody would call that an A plus. Nobody would get on a plane.
+    params:
+      src: plane-landing.jpg
+      credit: "Image: AI-generated"
+      title: "Thought experiment: 99% flights"
+      overlays:
+        - {type: label, pos: [24, 34], text: "≈ 44,000 flights a day", cue: "forty four thousand"}
+        - {type: label, pos: [24, 54], text: "1% go wrong", cue: "one percent"}
+        - {type: label, pos: [24, 74], text: "440 every day", cue: "four hundred and forty"}
+
+  - id: S04
+    component: equation-steps
+    chapter: "Counting defects per million"
+    say: >-
+      Percentages hide the problem, so quality engineers count differently. They
+      ask how many defects you'd get in a million chances. One percent of a million
+      is ten thousand. So ninety nine percent good is the same as ten thousand
+      defects per million. Add another nine, and you're down to one thousand.
+      Ninety nine point nine nine percent still leaves one hundred. Same parts,
+      same factory. But now you can see the size of the problem.
+    params:
+      heading: "Defects per million"
+      lines:
+        - {tex: "0.01 \\times 1{,}000{,}000 = 10{,}000", mark: true, note: "that's 99% good", cue: "One percent of"}
+        - {tex: "99.9\\% \\rightarrow 1{,}000", cue: "one thousand"}
+        - {tex: "99.99\\% \\rightarrow 100", cue: "one hundred"}
+
+  - id: S05
+    component: equation-steps
+    chapter: "Why products multiply defects"
+    say: >-
+      It gets worse, because most products aren't one part. Say a gadget has one
+      hundred parts, and each part has a ninety nine percent chance of being good.
+      What's the chance that every part is good? If the parts are independent, you
+      multiply. Zero point nine nine, times itself, one hundred times. The answer
+      is about thirty seven percent. So almost two out of every three gadgets have
+      at least one bad part inside.
+    params:
+      heading: "100 parts, each 99% good"
+      lines:
+        - {tex: "P(\\text{all good}) = 0.99 \\times 0.99 \\times \\cdots", cue: "you multiply"}
+        - {tex: "= 0.99^{100}", cue: "times itself"}
+        - {tex: "\\approx 0.37 = 37\\%", mark: true, box: true, note: "only 37%!", cue: "thirty seven percent"}
+
+  - id: S06
+    component: graph
+    chapter: "More parts, worse odds"
+    say: >-
+      Here's that idea as a curve. Across the bottom is the number of parts. Up the
+      side is the chance that all of them are good. With one hundred parts we're at
+      thirty seven percent. Keep adding parts and the curve sinks toward zero. At
+      five hundred parts, fewer than one product in a hundred is free of defects.
+      That's what ninety nine percent does to a complicated product.
+    params:
+      heading: "Chance every part is good"
+      x_range: [0, 500]
+      y_range: [0, 100]
+      x_label: "number of parts"
+      y_label: "all parts good (%)"
+      functions: [{expr: "100*pow(0.99,x)", label: "$0.99^n$", cue: "as a curve"}]
+      points:
+        - {x: 100, y: 36.6, label: "100 parts: 37%", cue: "With one hundred"}
+        - {x: 500, y: 0.66, label: "under 1%", cue: "five hundred parts"}
+
+  - id: S07
+    component: image
+    chapter: "A TV factory changes hands"
+    say: >-
+      In the nineteen seventies, a complicated product was a television. Motorola,
+      the American electronics company, made them under the name Quasar. And in
+      nineteen seventy four, it sold its television business to a Japanese company
+      called Matsushita, the company we now know as Panasonic. What happened next
+      became a famous lesson in quality.
+    params:
+      src: tv-workbench.jpg
+      caption: "Illustration: a 1970s television"
+      credit: "Image: AI-generated"
+      zoom: in
+
+  - id: S08
+    component: table
+    chapter: "From 150 defects to 4"
+    say: >-
+      Published accounts differ on the exact figures, but they agree on the
+      direction. One of them puts the factory under Motorola at more than one
+      hundred fifty defects for every hundred sets. That's more than one defect per
+      television. Within three years under the new owner, the same account puts it
+      below four. That's a drop of more than ninety seven percent. The product was
+      still a television. What changed was how the factory was run.
+    params:
+      heading: "One TV factory, two owners"
+      headers: ["Run by", "Defects per 100 sets"]
+      rows:
+        - ["Motorola", "more than 150"]
+        - ["Matsushita, within 3 years", "fewer than 4"]
+      row_cues: ["under Motorola", "Within three years"]
+      highlight: {row: 1, col: 1, cue: "below four"}
+
+  - id: S09
+    component: timeline
+    chapter: "Motorola fights back"
+    say: >-
+      Motorola still made radios, pagers and chips, and Japanese competitors were
+      growing fast there too. So in nineteen eighty one, it set out to make its
+      quality ten times better. Then, in nineteen eighty six, an engineer at
+      Motorola named Bill Smith introduced an even tougher target. He called it
+      Six Sigma. The goal was no more than three point four defects per million.
+    params:
+      heading: "Motorola's road to Six Sigma"
+      events:
+        - {when: "1974", text: "Sells its TV business", cue: "Motorola still made"}
+        - {when: "1981", text: "Goal: 10× better quality", cue: "nineteen eighty one"}
+        - {when: "1986", text: "Bill Smith: Six Sigma", cue: "nineteen eighty six"}
+
+  - id: S10
+    component: bullets
+    chapter: "What Bill Smith noticed"
+    say: >-
+      Smith was a reliability engineer, and he noticed a pattern. Products were
+      failing in customers' hands more often than the final factory test had
+      predicted. Testing at the end wasn't telling the whole story. So inspecting
+      harder wasn't the answer. The answer was to build things so consistently that
+      defects hardly ever happen in the first place. And to do that, you need a way
+      to measure consistency.
+    params:
+      heading: "The clue in the failures"
+      items:
+        - {text: "Products failed more than tests predicted", icon: alert-triangle, cue: "more often"}
+        - {text: "Final testing missed part of the story", icon: search, cue: "Testing at the end"}
+        - {text: "Better: ==make defects rare from the start==", icon: target, cue: "so consistently"}
+
+  - id: S11
+    component: diagram
+    chapter: "What sigma means"
+    say: >-
+      That measure is called sigma, the standard deviation. Picture a machine
+      cutting metal pins. The target is ten millimeters. No two pins come out
+      exactly the same, so the design allows a little room on each side. Those are
+      the limits. Anything outside them is a defect. Sigma tells you how far a
+      typical pin lands from the average. Small sigma means the pins are nearly
+      identical. Large sigma means they're scattered.
+    params:
+      heading: "Every pin is a little different"
+      view: [1000, 600]
+      items:
+        - {type: line, from: [100, 320], to: [900, 320], color: navy, width: 4}
+        - {type: line, from: [500, 220], to: [500, 400], color: green, width: 5, cue: "ten millimeters"}
+        - {type: text, pos: [500, 180], text: "target: 10 mm", anchor: middle, cue: "The target"}
+        - {type: line, from: [200, 220], to: [200, 400], color: red, width: 5, dashed: true, cue: "on each side"}
+        - {type: line, from: [800, 220], to: [800, 400], color: red, width: 5, dashed: true, cue: "a little room"}
+        - {type: text, pos: [200, 180], text: "lower limit", anchor: middle, color: red, cue: "Those are"}
+        - {type: text, pos: [800, 180], text: "upper limit", anchor: middle, color: red, cue: "the limits"}
+        - {type: circle, pos: [860, 320], r: 14, fill: red, cue: "outside them"}
+        - {type: circle, pos: [450, 320], r: 14, fill: blue, cue: "typical pin"}
+        - {type: circle, pos: [485, 320], r: 14, fill: blue, cue: "Small sigma"}
+        - {type: circle, pos: [525, 320], r: 14, fill: blue, cue: "nearly identical"}
+        - {type: text, pos: [500, 490], text: "sigma = typical distance from average", anchor: middle, cue: "Sigma tells"}
+
+  - id: S12
+    component: graph
+    chapter: "Three sigma vs. six sigma"
+    say: >-
+      Now watch two machines make the same pin, with the same limits. The first
+      machine is ordinary. Three of its sigmas fit between the target and each
+      limit. That's a three sigma process, and its tails just reach the edges. The
+      second machine is twice as consistent. Its curve is tall and narrow, so six
+      sigmas fit in the same space. The limits didn't move. The machine got better.
+      That's where the name Six Sigma comes from.
+    params:
+      heading: "Same limits, two machines"
+      x_range: [-8, 8]
+      y_range: [0, 1.2]
+      x_label: "distance from target (0.01 mm)"
+      y_label: "how common"
+      functions:
+        - {expr: "0.5*exp(-x*x/8)", label: "3 sigma", color: blue, cue: "three sigma process"}
+        - {expr: "exp(-x*x/2)", label: "6 sigma", color: green, cue: "tall and narrow"}
+      vlines:
+        - {x: -6, label: "limit", cue: "same limits"}
+        - {x: 6, label: "limit", cue: "each limit"}
+
+  - id: S13
+    component: graph
+    chapter: "Machines drift"
+    say: >-
+      There's a catch. Real machines don't stay centered. Tools wear, temperatures
+      change, and the whole curve slides sideways. Motorola's method allows for
+      that by assuming the average can drift by one and a half sigma. That shift is
+      a rule of thumb, and statisticians still argue about it. But look what
+      happens. Even after the drift, a Six Sigma machine has four and a half sigmas
+      of room left. And that leaves about three point four defects per million.
+    params:
+      heading: "Room to drift"
+      x_range: [-8, 8]
+      y_range: [0, 1.2]
+      x_label: "distance from target (in sigmas)"
+      y_label: "how common"
+      functions:
+        - {expr: "exp(-x*x/2)", color: grid, dashed: true, cue: "stay centered"}
+        - {expr: "exp(-(x-1.5)*(x-1.5)/2)", label: "after drift", color: blue, cue: "slides sideways"}
+      vlines:
+        - {x: 6, label: "limit", cue: "look what"}
+      side:
+        - {tex: "6 - 1.5 = 4.5", cue: "four and a half"}
+        - {tex: "\\approx 3.4 \\text{ per million}", cue: "three point four"}
+
+  - id: S14
+    component: table
+    chapter: "The sigma ladder"
+    say: >-
+      Put the levels side by side, with that drift included. Three sigma gives
+      about sixty six thousand eight hundred defects per million. Four sigma, about
+      six thousand two hundred. Five sigma, about two hundred thirty. And Six
+      Sigma, three point four. Each step up is harder to reach, and each one shrinks
+      the count by a bigger factor. So where is our ninety nine percent? Ten thousand
+      defects per million. It sits between three and four sigma.
+    params:
+      heading: "Defects per million (1.5 sigma drift)"
+      headers: ["Level", "Defects per million"]
+      rows:
+        - ["3 sigma", "≈ 66,800"]
+        - ["99% good", "10,000"]
+        - ["4 sigma", "≈ 6,200"]
+        - ["5 sigma", "≈ 230"]
+        - ["6 sigma", "3.4"]
+      row_cues: ["Three sigma gives", "our ninety nine", "six thousand two", "Five sigma", "three point four"]
+      highlight: {row: 1, cue: "It sits between"}
+
+  - id: S15
+    component: big-fact
+    chapter: "Back to the flights"
+    say: >-
+      Now go back to our forty four thousand flights. At ninety nine percent, we
+      imagined four hundred and forty going wrong every day. At three point four per
+      million, it would be about one a week. Same sky, same number of planes. That
+      is the distance between sounding good and being good.
+    params:
+      label: "Flights going wrong at 3.4 per million"
+      value: "1 a week"
+      sub: "instead of 440 a day"
+      cue: "one a week"
+
+  - id: S16
+    component: equation-steps
+    chapter: "The gadget, fixed"
+    say: >-
+      And our gadget with one hundred parts? At ninety nine percent per part, only
+      thirty seven percent came out with every part good. Give each part Six Sigma
+      quality instead, and the chance that all one hundred are good is about ninety
+      nine point nine seven percent. The gadget didn't get simpler. The parts got
+      more consistent.
+    params:
+      heading: "100 parts, all good?"
+      size: l
+      lines:
+        - {tex: "0.99^{100} \\approx 37\\%", cue: "thirty seven percent"}
+        - {tex: "0.9999966^{100} \\approx 99.97\\%", mark: true, box: true, cue: "point nine seven"}
+
+  - id: S17
+    component: timeline
+    chapter: "Did Motorola make it?"
+    say: >-
+      So did it work? In nineteen eighty eight, Motorola was one of the first
+      winners of the Baldrige Award, America's national prize for quality. But the
+      target itself was stubborn. In nineteen ninety five, a company spokeswoman
+      said Motorola was averaging about thirty defects per million. Not three point
+      four. Still, that's more than three hundred times better than ninety nine
+      percent.
+    params:
+      heading: "Close, but not there"
+      events:
+        - {when: "1988", text: "Wins a first Baldrige Award", cue: "nineteen eighty eight"}
+        - {when: "1995", text: "About 30 defects per million", cue: "nineteen ninety five"}
+
+  - id: S18
+    component: bullets
+    chapter: "When is 99% fine?"
+    say: >-
+      Does everything need Six Sigma? No. If one slice of toast in a hundred burns,
+      you make another slice. Ninety nine percent is fine when mistakes are cheap,
+      rare and easy to spot. It's a disaster when you make millions, when products
+      have many parts, or when one failure can hurt someone. Good engineers don't
+      ask for perfect. They ask what a mistake costs, and how many chances there
+      are to make one.
+    params:
+      heading: "When 99% isn't enough"
+      items:
+        - {text: "You make millions", icon: building-factory, cue: "make millions"}
+        - {text: "Products have many parts", icon: puzzle, cue: "many parts"}
+        - {text: "A failure can hurt someone", icon: alert-triangle, cue: "hurt someone"}
+
+  - id: S19
+    component: big-fact
+    chapter: "Remember this"
+    say: >-
+      So the next time something promises ninety nine percent, ask one question.
+      Ninety nine percent of how many? Because one percent of a big number is still
+      a big number.
+    params:
+      value: "99% of how many?"
+      sub: "1% of a big number is a big number"
+      cue: "of how many"
+
+  - id: S20
     component: end-card
     say: >-
-      See you in the next one.
-    params:
-      line: ""
+      If you liked this video, please give it a like and subscribe for more everyday
+      engineering. Thanks for watching!
+    params: {line: "Thanks for watching"}

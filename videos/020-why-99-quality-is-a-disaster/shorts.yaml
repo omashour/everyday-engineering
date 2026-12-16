@@ -1,5 +1,76 @@
 shorts:
-  - title: ""
-    hook: ""
-    scenes: []
+  - title: "What if flights were 99% right? #shorts"
+    hook: "99% right = 440 failures?!"
     end: "Full video on the channel"
+    description: "Ninety nine percent sounds great, until you count how many chances there are to fail.\n\nFull video: [paste the main video's link]"
+    scenes:
+      - id: A1
+        component: photo-overlay
+        say: >-
+          Ninety nine percent right would be a disaster for flying. The United
+          States handles roughly forty four thousand flights a day. Imagine one
+          percent of them going wrong.
+        params:
+          src: plane-landing.jpg
+          credit: "Image: AI-generated"
+          title: "What if 1% went wrong?"
+          overlays:
+            - {type: label, pos: [50, 62], text: "≈ 44,000 flights a day", cue: "forty four thousand"}
+      - id: A2
+        component: big-fact
+        say: >-
+          That's four hundred and forty flights, every single day. Luckily that's
+          only a thought experiment.
+        params:
+          value: "440"
+          label: "1% of 44,000 flights"
+          sub: "every day"
+          cue: "four hundred"
+      - id: A3
+        component: big-fact
+        say: >-
+          Factories face the same math, so some aim for a level called Six Sigma.
+          That's about three point four defects in a million. At that rate, you'd
+          imagine one bad flight a week. The full video shows where that number
+          comes from.
+        params:
+          value: "3.4"
+          label: "Six Sigma: defects per million"
+          sub: "about 1 flight a week"
+          cue: "three point four"
+
+  - title: "100 good parts can make a bad product #shorts"
+    hook: "99% good parts, 37% good products"
+    end: "Full video on the channel"
+    description: "Why a product built from 99% good parts is usually not defect-free.\n\nFull video: [paste the main video's link]"
+    scenes:
+      - id: B1
+        component: photo-overlay
+        say: >-
+          These parts are ninety nine percent good, and that's a problem. Build a
+          gadget from one hundred of them, and it probably has a bad part inside.
+        params:
+          src: parts-tray.jpg
+          credit: "Image: AI-generated"
+          title: "Each part: 99% good"
+          overlays:
+            - {type: label, pos: [50, 62], text: "100 parts per gadget", cue: "one hundred"}
+      - id: B2
+        component: equation-steps
+        say: >-
+          For the gadget to be perfect, every part has to be good. So you multiply
+          zero point nine nine by itself, one hundred times. You get about thirty
+          seven percent.
+        params:
+          lines:
+            - {tex: "0.99 \\times 0.99 \\times \\cdots", cue: "you multiply"}
+            - {tex: "0.99^{100} \\approx 37\\%", circle: true, cue: "thirty seven"}
+      - id: B3
+        component: big-fact
+        say: >-
+          That means almost two out of three gadgets contain at least one bad part.
+          The full video shows how engineers fixed it.
+        params:
+          value: "≈ 2 in 3"
+          label: "gadgets with a bad part"
+          cue: "two out of three"

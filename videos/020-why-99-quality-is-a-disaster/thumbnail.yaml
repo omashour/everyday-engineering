@@ -1,9 +1,10 @@
 variants:
   - template: equation
-    text: ""
-    highlight: []
-    tex: ""
+    text: "99% IS A DISASTER"
+    highlight: ["99%"]
+    tex: "0.99^{100} \\approx 37\\%"
+    note: "100 parts!"
   - template: photo
-    image: ""
-    text: ""
-    highlight: []
+    image: parts-tray.jpg
+    text: "99% Good = 10,000 Bad"
+    highlight: ["10,000"]
