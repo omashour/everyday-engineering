@@ -44,7 +44,7 @@ scenes:
     params:
       heading: "The model"
       items:
-        - {text: "Sells for $\\$4$, costs $\\$1$ to bake", icon: bread, cue: "four dollars"}
+        - {text: "Sells for 4 dollars, costs 1 dollar to bake", icon: bread, cue: "four dollars"}
         - {text: "Unsold bread worth nothing (base case)", icon: trash, cue: "worth nothing"}
         - {text: "One batch each morning", icon: clock, cue: "once each morning"}
         - {text: "Demand spread evenly, 60 to 140", icon: users, cue: "spread evenly"}
@@ -60,11 +60,11 @@ scenes:
       unsold. That's the one dollar it cost to bake, the overage cost. Running out costs
       three times as much as baking one too many.
     params:
-      heading: "Two kinds of mistakes"
+      heading: "Two kinds of mistakes (dollars per loaf)"
       size: l
       lines:
-        - {tex: "C_u = \\$4 - \\$1 = \\$3", note: "too few", cue: "underage cost"}
-        - {tex: "C_o = \\$1", note: "too many", cue: "overage cost"}
+        - {tex: "C_u = 4 - 1 = 3 \\text{ dollars}", note: "too few", cue: "underage cost"}
+        - {tex: "C_o = 1 \\text{ dollar}", note: "too many", cue: "overage cost"}
         - {tex: "C_u = 3\\,C_o", circle: true, cue: "three times as much"}
 
   - id: S05
@@ -93,8 +93,8 @@ scenes:
     params:
       heading: "Is one more loaf worth it?"
       lines:
-        - {tex: "\\text{expected gain} = p \\times \\$3", cue: "gain three dollars"}
-        - {tex: "\\text{expected loss} = (1-p) \\times \\$1", cue: "lose one dollar"}
+        - {tex: "\\text{expected gain} = p \\times 3 \\text{ dollars}", cue: "gain three dollars"}
+        - {tex: "\\text{expected loss} = (1-p) \\times 1 \\text{ dollar}", cue: "lose one dollar"}
         - {tex: "3p > 1 - p", mark: true, cue: "worth baking"}
         - {tex: "p > \\tfrac{1}{4}", box: true, note: "breaks even at 1/4", note_cue: "breaks even", cue: "greater than one quarter"}
 
@@ -128,8 +128,8 @@ scenes:
       heading: "Chance demand is at or below each number"
       x_range: [40, 160]
       y_range: [0, 1]
-      x_label: "loaves"
-      y_label: "$P(\\text{demand} \\le \\text{loaves})$"
+      x_label: "loaves, x"
+      y_label: "$P(D \\le x)$"
       functions:
         - {expr: "0", from: 40, to: 60, color: blue, cue: "straight line"}
         - {expr: "(x-60)/80", from: 60, to: 140, color: blue, cue: "straight line"}
@@ -159,10 +159,12 @@ scenes:
         - {expr: "3*x-(x-60)^2/40", label: "average profit", color: blue, cue: "average daily profit"}
       points:
         - {x: 60, y: 180, cue: "one hundred eighty"}
-        - {x: 120, y: 270, label: "$\\$270$ at 120", cue: "two hundred seventy"}
-        - {x: 100, y: 260, label: "$\\$260$ at 100", cue: "earns two hundred sixty"}
+        - {x: 120, y: 270, label: "peak: 120 loaves", cue: "two hundred seventy"}
+        - {x: 100, y: 260, label: "100 loaves", cue: "earns two hundred sixty"}
       side:
         - {tex: "3Q - \\dfrac{(Q-60)^2}{40}", cue: "rises, peaks"}
+        - {tex: "120 \\to 270 \\text{ dollars}", cue: "two hundred seventy"}
+        - {tex: "100 \\to 260 \\text{ dollars}", cue: "earns two hundred sixty"}
 
   - id: S10
     component: equation-steps
@@ -179,8 +181,8 @@ scenes:
       lines:
         - {tex: "\\text{leftover} = \\dfrac{(120-60)^2}{160} = 22.5", cue: "twenty two and a half"}
         - {tex: "\\text{sold} = 120 - 22.5 = 97.5", cue: "ninety seven and a half loaves"}
-        - {tex: "\\$4 \\times 97.5 = \\$390", cue: "three hundred ninety"}
-        - {tex: "\\$390 - \\$120 = \\$270", box: true, cue: "you get two hundred seventy"}
+        - {tex: "4 \\times 97.5 = 390 \\text{ dollars}", cue: "three hundred ninety"}
+        - {tex: "390 - 120 = 270 \\text{ dollars}", box: true, cue: "you get two hundred seventy"}
 
   - id: S11
     component: table
@@ -197,7 +199,7 @@ scenes:
         - ["Days some customers miss out", "50%", "25%"]
         - ["Loaves sold", "90", "97.5"]
         - ["Loaves left over", "10", "22.5"]
-        - ["Profit per day", "$\\$260$", "$\\$270$"]
+        - ["Profit per day (dollars)", "260", "270"]
       row_cues: ["quarter of days", "seven and a half more", "twelve and a half more", "two hundred sixty to"]
       highlight: {row: 3, cue: "two hundred seventy dollars"}
 
@@ -224,13 +226,13 @@ scenes:
       then loses only fifty cents. The ratio rises to about eighty six percent. Bake about
       one hundred twenty nine.
     params:
-      heading: "Same demand, different costs (price 4 dollars)"
-      headers: ["Costs", "Critical ratio", "Bake"]
+      heading: "Same demand, price 4 dollars"
+      headers: ["Cost / leftover value (dollars)", "Critical ratio", "Bake"]
       rows:
-        - ["Costs $\\$1$, leftover recovers $\\$0$", "3/4 = 75%", "120"]
-        - ["Costs $\\$2$, leftover recovers $\\$0$", "2/4 = 50%", "100"]
-        - ["Costs $\\$3$, leftover recovers $\\$0$", "1/4 = 25%", "80"]
-        - ["Costs $\\$1$, leftover recovers $\\$0.50$", "3/3.5 ≈ 86%", "129"]
+        - ["Cost 1, leftover 0", "3/4 = 75%", "120"]
+        - ["Cost 2, leftover 0", "2/4 = 50%", "100"]
+        - ["Cost 3, leftover 0", "1/4 = 25%", "80"]
+        - ["Cost 1, leftover 0.50", "3/3.5 ≈ 86%", "129"]
       row_cues: ["depends on the costs", "costs two dollars", "costs three dollars", "day-old loaves"]
       highlight: {row: 3, cue: "one hundred twenty nine"}
 

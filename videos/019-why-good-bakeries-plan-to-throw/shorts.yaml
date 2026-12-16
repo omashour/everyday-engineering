@@ -22,8 +22,8 @@ shorts:
           extra loaf adds profit on average if its chance of selling is more than one in four.
         params:
           lines:
-            - {tex: "\\$3 \\text{ lost per missed sale}", cue: "Run out"}
-            - {tex: "\\$1 \\text{ lost per leftover}", cue: "one too many"}
+            - {tex: "3 \\text{ dollars lost per missed sale}", cue: "Run out"}
+            - {tex: "1 \\text{ dollar lost per leftover}", cue: "one too many"}
             - {tex: "P(\\text{sell}) > \\tfrac{1}{4}", box: true, cue: "more than one in four"}
       - id: A3
         component: big-fact
