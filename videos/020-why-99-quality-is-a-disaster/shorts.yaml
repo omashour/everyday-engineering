@@ -1,66 +1,66 @@
 shorts:
-  - title: "What if flights were 99% right? #shorts"
-    hook: "99% right = 440 failures?!"
+  - title: "What if flights were 99% safe? #shorts"
+    hook: "99% safe = 440 failures?!"
     end: "Full video on the channel"
-    description: "Ninety nine percent sounds great, until you count how many chances there are to fail.\n\nFull video: [paste the main video's link]"
+    description: "A thought experiment: ninety nine percent sounds great, until you count how many chances there are to fail. These are not real aviation statistics.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: A1
         component: photo-overlay
         say: >-
-          Ninety nine percent right would be a disaster for flying. The United
-          States handles roughly forty four thousand flights a day. Imagine one
-          percent of them going wrong.
+          Would you get on a plane if only ninety nine percent of flights were safe?
+          The United States handles roughly forty four thousand flights a day.
         params:
           src: plane-landing.jpg
           credit: "Image: AI-generated"
-          title: "What if 1% went wrong?"
+          title: "Thought experiment: 99% safe"
           overlays:
             - {type: label, pos: [50, 62], text: "≈ 44,000 flights a day", cue: "forty four thousand"}
       - id: A2
         component: big-fact
         say: >-
-          That's four hundred and forty flights, every single day. Luckily that's
-          only a thought experiment.
+          If one percent had a serious failure, that's four hundred and forty flights,
+          every single day. Luckily, it's only a thought experiment.
         params:
           value: "440"
           label: "1% of 44,000 flights"
-          sub: "every day"
+          sub: "every day (hypothetical)"
           cue: "four hundred"
       - id: A3
         component: big-fact
         say: >-
-          Factories face the same math, so some aim for a level called Six Sigma.
-          That's about three point four defects in a million. At that rate, you'd
-          imagine one bad flight a week. The full video shows where that number
-          comes from.
+          Some factories aim for Six Sigma, about three point four defects per million.
+          At that rate, our imaginary flights would still have about one serious
+          failure a week. Sometimes even Six Sigma isn't enough. The full video shows
+          where that number comes from.
         params:
           value: "3.4"
           label: "Six Sigma: defects per million"
-          sub: "about 1 flight a week"
+          sub: "still about 1 failure a week"
           cue: "three point four"
 
-  - title: "100 good parts can make a bad product #shorts"
+  - title: "How 99% Quality Becomes Just 37% #shorts"
     hook: "99% good parts, 37% good products"
     end: "Full video on the channel"
-    description: "Why a product built from 99% good parts is usually not defect-free.\n\nFull video: [paste the main video's link]"
+    description: "Why a product built from 100 parts that are each 99% likely to be good is usually not defect-free.\n\nFull video: [paste the main video's link]"
     scenes:
       - id: B1
         component: photo-overlay
         say: >-
-          These parts are ninety nine percent good, and that's a problem. Build a
-          gadget from one hundred of them, and it probably has a bad part inside.
+          Ninety nine percent quality can leave you with just thirty seven percent.
+          Build a gadget from one hundred parts, each with a ninety nine percent
+          chance of being good.
         params:
           src: parts-tray.jpg
           credit: "Image: AI-generated"
-          title: "Each part: 99% good"
+          title: "Each part: 99% likely good"
           overlays:
-            - {type: label, pos: [50, 62], text: "100 parts per gadget", cue: "one hundred"}
+            - {type: label, pos: [50, 62], text: "100 parts per gadget", cue: "one hundred parts"}
       - id: B2
         component: equation-steps
         say: >-
-          For the gadget to be perfect, every part has to be good. So you multiply
-          zero point nine nine by itself, one hundred times. You get about thirty
-          seven percent.
+          For a perfect gadget, every part has to be good. If the parts are
+          independent, you multiply zero point nine nine by itself, one hundred
+          times. You get about thirty seven percent.
         params:
           lines:
             - {tex: "0.99 \\times 0.99 \\times \\cdots", cue: "you multiply"}
@@ -69,7 +69,7 @@ shorts:
         component: big-fact
         say: >-
           That means almost two out of three gadgets contain at least one bad part.
-          The full video shows how engineers fixed it.
+          The full video shows why some engineers aim much higher.
         params:
           value: "≈ 2 in 3"
           label: "gadgets with a bad part"
