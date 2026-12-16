@@ -1,0 +1,863 @@
+1
+00:00:00,000 --> 00:00:02,640
+Ninety nine percent sounds like an A plus.
+
+2
+00:00:02,640 --> 00:00:04,960
+But make a million parts at that level,
+
+3
+00:00:04,960 --> 00:00:07,120
+and you'd expect ten thousand of them to
+
+4
+00:00:07,120 --> 00:00:10,400
+be bad. So how good is good enough?
+
+5
+00:00:10,400 --> 00:00:12,240
+This is the story of how one company
+
+6
+00:00:12,240 --> 00:00:14,240
+decided that ninety nine percent was
+
+7
+00:00:14,240 --> 00:00:15,920
+nowhere near enough.
+
+8
+00:00:16,240 --> 00:00:18,160
+Start with something you'd never accept at
+
+9
+00:00:18,160 --> 00:00:19,360
+ninety nine percent.
+
+10
+00:00:19,360 --> 00:00:21,280
+Air traffic controllers in the United
+
+11
+00:00:21,280 --> 00:00:23,680
+States handle roughly forty four thousand
+
+12
+00:00:23,680 --> 00:00:24,880
+flights a day.
+
+13
+00:00:24,880 --> 00:00:26,720
+Now imagine, purely as a thought
+
+14
+00:00:26,720 --> 00:00:28,480
+experiment, that one percent of those
+
+15
+00:00:28,480 --> 00:00:30,880
+flights had a serious safety failure.
+
+16
+00:00:30,880 --> 00:00:32,800
+That would be four hundred and forty
+
+17
+00:00:32,800 --> 00:00:34,960
+flights. Every single day.
+
+18
+00:00:34,960 --> 00:00:36,720
+Nobody would call that an A plus.
+
+19
+00:00:36,720 --> 00:00:38,640
+Nobody would get on a plane.
+
+20
+00:00:38,640 --> 00:00:41,360
+Percentages hide the problem, so quality
+
+21
+00:00:41,360 --> 00:00:42,800
+engineers count differently.
+
+22
+00:00:42,800 --> 00:00:45,040
+They ask how many defects you'd expect in
+
+23
+00:00:45,040 --> 00:00:46,800
+a million chances for something to go
+
+24
+00:00:46,800 --> 00:00:49,680
+wrong. A complicated product has many
+
+25
+00:00:49,680 --> 00:00:51,840
+chances. To keep it simple, let's give
+
+26
+00:00:51,840 --> 00:00:52,630
+each part just one.
+
+27
+00:00:52,640 --> 00:00:55,680
+One percent of a million is ten thousand.
+
+28
+00:00:55,680 --> 00:00:57,670
+So ninety nine percent good means ten
+
+29
+00:00:57,680 --> 00:00:59,840
+thousand defects per million.
+
+30
+00:00:59,840 --> 00:01:01,556
+Add another nine, and you're down to one
+
+31
+00:01:01,566 --> 00:01:02,720
+thousand. Ninety nine point nine nine
+
+32
+00:01:02,720 --> 00:01:06,147
+percent still leaves one
+
+33
+00:01:06,157 --> 00:01:06,600
+hundred.
+
+34
+00:01:06,610 --> 00:01:08,610
+It gets worse, because most products
+
+35
+00:01:08,610 --> 00:01:09,810
+aren't one part.
+
+36
+00:01:09,810 --> 00:01:12,370
+Say a gadget has one hundred parts, each
+
+37
+00:01:12,370 --> 00:01:14,130
+with a ninety nine percent chance of being
+
+38
+00:01:14,130 --> 00:01:16,370
+good, and nobody screens out the bad ones
+
+39
+00:01:16,370 --> 00:01:18,690
+first. What's the chance that every part
+
+40
+00:01:18,690 --> 00:01:21,170
+is good? If the parts are independent, you
+
+41
+00:01:21,170 --> 00:01:23,810
+multiply. Zero point nine nine, times
+
+42
+00:01:23,810 --> 00:01:25,810
+itself, one hundred times.
+
+43
+00:01:25,810 --> 00:01:28,290
+The answer is about thirty seven percent.
+
+44
+00:01:28,290 --> 00:01:30,610
+So almost two out of every three gadgets
+
+45
+00:01:30,690 --> 00:01:32,850
+have at least one bad part inside.
+
+46
+00:01:32,850 --> 00:01:34,930
+Here's that idea as a curve.
+
+47
+00:01:34,930 --> 00:01:37,090
+Across the bottom is the number of parts.
+
+48
+00:01:37,090 --> 00:01:39,010
+Up the side is the chance that all of them
+
+49
+00:01:39,010 --> 00:01:41,250
+are good. With one hundred parts we're at
+
+50
+00:01:41,250 --> 00:01:42,610
+thirty seven percent.
+
+51
+00:01:42,610 --> 00:01:44,770
+Keep adding parts and the curve sinks
+
+52
+00:01:44,770 --> 00:01:47,650
+toward zero. At five hundred parts, fewer
+
+53
+00:01:47,650 --> 00:01:49,650
+than one product in a hundred is free of
+
+54
+00:01:49,650 --> 00:01:51,730
+defects. That's what ninety nine percent
+
+55
+00:01:51,890 --> 00:01:54,050
+does to a complicated product.
+
+56
+00:01:54,050 --> 00:01:56,210
+In the nineteen seventies, a complicated
+
+57
+00:01:56,210 --> 00:01:57,490
+product was a television.
+
+58
+00:01:57,490 --> 00:01:59,560
+Motorola, the American electronics
+
+59
+00:01:59,570 --> 00:02:01,890
+company, made them under the name Quasar.
+
+60
+00:02:01,890 --> 00:02:03,810
+And in nineteen seventy four, it sold its
+
+61
+00:02:03,810 --> 00:02:05,810
+Quasar television division to a Japanese
+
+62
+00:02:05,810 --> 00:02:08,220
+company called Matsushita, the company we
+
+63
+00:02:08,220 --> 00:02:09,900
+now know as Panasonic.
+
+64
+00:02:09,900 --> 00:02:12,220
+What happened next became a famous lesson
+
+65
+00:02:12,220 --> 00:02:13,420
+in quality.
+
+66
+00:02:13,420 --> 00:02:15,100
+Published accounts differ on the exact
+
+67
+00:02:15,100 --> 00:02:17,420
+figures, but they agree on the direction.
+
+68
+00:02:17,420 --> 00:02:18,860
+One of them puts the factory under
+
+69
+00:02:18,860 --> 00:02:21,020
+Motorola at more than one hundred fifty
+
+70
+00:02:21,020 --> 00:02:22,940
+defects for every hundred sets.
+
+71
+00:02:22,940 --> 00:02:24,620
+That's more than one defect per
+
+72
+00:02:24,620 --> 00:02:26,700
+television. Within three years under the
+
+73
+00:02:26,700 --> 00:02:28,700
+new owner, the same account puts it below
+
+74
+00:02:28,700 --> 00:02:30,397
+four. That's a drop of more than ninety
+
+75
+00:02:30,407 --> 00:02:31,820
+seven percent.
+
+76
+00:02:31,820 --> 00:02:33,580
+There wasn't one magic fix.
+
+77
+00:02:33,580 --> 00:02:35,900
+The sets were redesigned with fewer parts,
+
+78
+00:02:35,900 --> 00:02:38,140
+and the factory was run differently.
+
+79
+00:02:38,140 --> 00:02:40,700
+Motorola still made radios, pagers and
+
+80
+00:02:40,700 --> 00:02:42,620
+chips, and Japanese competitors were
+
+81
+00:02:42,620 --> 00:02:44,060
+growing fast there too.
+
+82
+00:02:44,060 --> 00:02:46,140
+So in nineteen eighty one, it set out to
+
+83
+00:02:46,140 --> 00:02:48,460
+make its quality ten times better in five
+
+84
+00:02:48,460 --> 00:02:50,700
+years. Then, in nineteen eighty six, a
+
+85
+00:02:50,700 --> 00:02:52,860
+Motorola engineer named Bill Smith
+
+86
+00:02:52,860 --> 00:02:54,860
+introduced an even tougher idea, called
+
+87
+00:02:54,860 --> 00:02:57,500
+Six Sigma. The next year it became a goal
+
+88
+00:02:57,500 --> 00:02:58,700
+for the whole company.
+
+89
+00:02:58,700 --> 00:03:00,940
+No more than three point four defects per
+
+90
+00:03:00,940 --> 00:03:02,860
+million chances, by nineteen ninety two.
+
+91
+00:03:03,110 --> 00:03:05,030
+Smith had studied products that were
+
+92
+00:03:05,030 --> 00:03:06,950
+repaired on the production line, and what
+
+93
+00:03:06,950 --> 00:03:08,710
+happened once customers had them.
+
+94
+00:03:08,870 --> 00:03:10,230
+He found a pattern.
+
+95
+00:03:10,230 --> 00:03:12,470
+When one defect was caught and fixed,
+
+96
+00:03:12,470 --> 00:03:14,310
+others tended to slip through, and
+
+97
+00:03:14,310 --> 00:03:16,150
+customers found them early.
+
+98
+00:03:16,150 --> 00:03:18,070
+Products that were built right the first
+
+99
+00:03:18,070 --> 00:03:20,230
+time rarely failed early.
+
+100
+00:03:20,230 --> 00:03:22,870
+So inspecting and repairing wasn't enough.
+
+101
+00:03:22,870 --> 00:03:25,030
+The goal had to be preventing defects in
+
+102
+00:03:25,030 --> 00:03:25,990
+the first place.
+
+103
+00:03:25,990 --> 00:03:28,230
+And to do that, you need a way to measure
+
+104
+00:03:28,230 --> 00:03:29,430
+consistency.
+
+105
+00:03:29,430 --> 00:03:31,990
+That measure is called sigma, the standard
+
+106
+00:03:31,990 --> 00:03:34,950
+deviation. Picture a machine cutting metal
+
+107
+00:03:34,950 --> 00:03:37,510
+pins. The target is ten millimeters, but
+
+108
+00:03:37,510 --> 00:03:39,830
+the lengths vary slightly, so the design
+
+109
+00:03:39,830 --> 00:03:41,830
+allows a little room on each side.
+
+110
+00:03:41,830 --> 00:03:43,830
+Those are the specification limits.
+
+111
+00:03:43,830 --> 00:03:46,310
+Anything outside them is a defect.
+
+112
+00:03:46,310 --> 00:03:48,790
+Sigma tells you how spread out the pins
+
+113
+00:03:48,790 --> 00:03:50,310
+are around their average.
+
+114
+00:03:50,310 --> 00:03:51,990
+Small sigma means they're nearly
+
+115
+00:03:51,990 --> 00:03:54,150
+identical. Large sigma means they're
+
+116
+00:03:54,150 --> 00:03:56,790
+scattered. But consistent isn't enough.
+
+117
+00:03:56,790 --> 00:03:59,190
+The average has to be on target too.
+
+118
+00:03:59,400 --> 00:04:02,040
+Now watch two machines make the same pin,
+
+119
+00:04:02,040 --> 00:04:03,240
+with the same limits.
+
+120
+00:04:03,240 --> 00:04:05,080
+Both are centered on the target, and both
+
+121
+00:04:05,080 --> 00:04:06,520
+follow a bell curve.
+
+122
+00:04:06,520 --> 00:04:08,920
+On the first machine, three sigmas fit
+
+123
+00:04:08,920 --> 00:04:10,600
+between the target and each limit.
+
+124
+00:04:10,600 --> 00:04:13,000
+That's a three sigma process, and a small
+
+125
+00:04:13,000 --> 00:04:15,240
+slice of its tails falls outside.
+
+126
+00:04:15,240 --> 00:04:17,880
+The second machine is twice as consistent.
+
+127
+00:04:17,880 --> 00:04:19,880
+Its curve is tall and narrow, so six
+
+128
+00:04:19,880 --> 00:04:21,720
+sigmas fit in the same space.
+
+129
+00:04:21,720 --> 00:04:23,240
+The limits didn't move.
+
+130
+00:04:23,240 --> 00:04:24,680
+The machine got better.
+
+131
+00:04:24,680 --> 00:04:26,600
+That's where the name Six Sigma comes
+
+132
+00:04:26,600 --> 00:04:26,990
+from.
+
+133
+00:04:27,000 --> 00:04:28,120
+There's a catch.
+
+134
+00:04:28,120 --> 00:04:31,080
+Real processes don't always stay centered.
+
+135
+00:04:31,080 --> 00:04:33,560
+Tools wear, temperatures change, and the
+
+136
+00:04:33,560 --> 00:04:35,800
+whole curve slides sideways.
+
+137
+00:04:35,800 --> 00:04:38,200
+So Six Sigma uses a convention.
+
+138
+00:04:38,200 --> 00:04:40,120
+It allows for a drift of one and a half
+
+139
+00:04:40,120 --> 00:04:42,840
+sigma. That's a rule of thumb, not a law
+
+140
+00:04:42,840 --> 00:04:45,000
+of nature, and real machines can drift
+
+141
+00:04:45,000 --> 00:04:46,120
+more or less.
+
+142
+00:04:46,120 --> 00:04:47,640
+But look what happens.
+
+143
+00:04:47,640 --> 00:04:50,120
+Even after the drift, the nearest limit is
+
+144
+00:04:50,120 --> 00:04:52,360
+still four and a half sigmas away.
+
+145
+00:04:52,360 --> 00:04:53,880
+And that leaves about three point four
+
+146
+00:04:54,040 --> 00:04:55,240
+defects per million.
+
+147
+00:04:55,730 --> 00:04:57,730
+Put the levels side by side, with that
+
+148
+00:04:57,730 --> 00:04:58,930
+drift included.
+
+149
+00:04:58,930 --> 00:05:00,392
+Three sigma gives about sixty six thousand
+
+150
+00:05:00,402 --> 00:05:03,330
+eight hundred defects per million.
+
+151
+00:05:03,330 --> 00:05:04,520
+Four sigma, about six thousand two
+
+152
+00:05:04,530 --> 00:05:07,400
+hundred. Five sigma, about two hundred
+
+153
+00:05:07,410 --> 00:05:11,090
+thirty. And Six Sigma, three point four.
+
+154
+00:05:11,090 --> 00:05:13,650
+Each step up shrinks the count by a bigger
+
+155
+00:05:13,650 --> 00:05:15,330
+factor than the one before.
+
+156
+00:05:15,330 --> 00:05:16,280
+So where is our ninety nine percent?
+
+157
+00:05:16,290 --> 00:05:19,810
+Ten thousand defects per million.
+
+158
+00:05:19,810 --> 00:05:22,050
+That's about three point eight sigma, not
+
+159
+00:05:22,130 --> 00:05:23,410
+even a four.
+
+160
+00:05:23,410 --> 00:05:25,890
+Now go back to our imaginary flights.
+
+161
+00:05:25,890 --> 00:05:27,520
+At ninety nine percent, we had four
+
+162
+00:05:27,530 --> 00:05:30,050
+hundred and forty serious failures every
+
+163
+00:05:30,050 --> 00:05:32,690
+day. At three point four per million, we'd
+
+164
+00:05:32,690 --> 00:05:34,290
+expect about one a week.
+
+165
+00:05:34,290 --> 00:05:36,210
+That's an enormous improvement.
+
+166
+00:05:36,210 --> 00:05:39,090
+But would you accept one serious failure
+
+167
+00:05:39,090 --> 00:05:41,010
+every week? Of course not.
+
+168
+00:05:41,010 --> 00:05:43,650
+For some jobs, even Six Sigma isn't good
+
+169
+00:05:43,650 --> 00:05:44,200
+enough.
+
+170
+00:05:44,210 --> 00:05:46,370
+And our gadget with one hundred parts?
+
+171
+00:05:46,370 --> 00:05:48,733
+At ninety nine percent per part, only
+
+172
+00:05:48,743 --> 00:05:51,010
+thirty seven percent came out with every
+
+173
+00:05:51,010 --> 00:05:53,800
+part good. Give each part Six Sigma
+
+174
+00:05:53,800 --> 00:05:55,640
+quality instead, and that climbs to about
+
+175
+00:05:55,640 --> 00:05:58,040
+ninety nine point nine seven percent.
+
+176
+00:05:58,040 --> 00:05:59,640
+But here's the surprise.
+
+177
+00:05:59,640 --> 00:06:01,590
+Out of a million gadgets, about three
+
+178
+00:06:01,600 --> 00:06:04,120
+hundred and forty would still have a bad
+
+179
+00:06:04,120 --> 00:06:07,160
+part. Six Sigma parts don't automatically
+
+180
+00:06:07,160 --> 00:06:09,160
+make a Six Sigma product.
+
+181
+00:06:09,160 --> 00:06:10,760
+So did it work?
+
+182
+00:06:10,760 --> 00:06:12,920
+In nineteen eighty eight, Motorola was one
+
+183
+00:06:12,920 --> 00:06:14,280
+of the first winners of the Baldrige
+
+184
+00:06:14,280 --> 00:06:16,040
+Award, America's national prize for
+
+185
+00:06:16,040 --> 00:06:18,360
+quality. But the target itself was
+
+186
+00:06:18,360 --> 00:06:21,000
+stubborn. In January nineteen ninety five,
+
+187
+00:06:21,000 --> 00:06:22,920
+years after the deadline, a company
+
+188
+00:06:22,920 --> 00:06:24,920
+spokeswoman said Motorola was averaging
+
+189
+00:06:24,920 --> 00:06:26,840
+about thirty defects per million.
+
+190
+00:06:26,840 --> 00:06:28,440
+Not three point four.
+
+191
+00:06:28,440 --> 00:06:30,840
+Still, put thirty next to the ten thousand
+
+192
+00:06:30,840 --> 00:06:32,680
+you'd get at ninety nine percent, and
+
+193
+00:06:32,680 --> 00:06:34,840
+that's an extraordinary improvement.
+
+194
+00:06:34,840 --> 00:06:37,080
+Does everything need Six Sigma?
+
+195
+00:06:37,080 --> 00:06:39,160
+No. If one slice of toast in a hundred
+
+196
+00:06:39,400 --> 00:06:41,480
+burns, you make another slice.
+
+197
+00:06:41,480 --> 00:06:43,240
+Ninety nine percent can be fine when
+
+198
+00:06:43,240 --> 00:06:45,400
+mistakes are cheap and easy to catch, even
+
+199
+00:06:45,400 --> 00:06:46,840
+if you make a lot of something.
+
+200
+00:06:46,840 --> 00:06:49,240
+It turns into a disaster when bad parts
+
+201
+00:06:49,240 --> 00:06:51,240
+slip through by the thousands, when
+
+202
+00:06:51,240 --> 00:06:53,240
+products have many parts, or when one
+
+203
+00:06:53,240 --> 00:06:55,000
+failure can hurt someone.
+
+204
+00:06:55,210 --> 00:06:57,210
+Good engineers ask how often it could go
+
+205
+00:06:57,210 --> 00:06:59,370
+wrong, what that would cost, and what it
+
+206
+00:06:59,370 --> 00:07:00,890
+would take to prevent it.
+
+207
+00:07:00,890 --> 00:07:02,667
+So the next time something promises ninety
+
+208
+00:07:02,677 --> 00:07:05,147
+nine percent, ask two questions.
+
+209
+00:07:05,157 --> 00:07:07,850
+Ninety nine percent of how many?
+
+210
+00:07:07,850 --> 00:07:09,360
+And what happens when the other one
+
+211
+00:07:09,370 --> 00:07:11,050
+percent goes wrong?
+
+212
+00:07:11,050 --> 00:07:13,450
+Because one percent of a big number is
+
+213
+00:07:13,450 --> 00:07:14,730
+still a big number.
+
+214
+00:07:14,730 --> 00:07:16,650
+If you liked this video, please give it a
+
+215
+00:07:16,650 --> 00:07:18,810
+like and subscribe for more everyday
+
+216
+00:07:18,810 --> 00:07:20,410
+engineering. Thanks for watching!
